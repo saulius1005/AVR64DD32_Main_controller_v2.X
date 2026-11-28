@@ -3,6 +3,8 @@
 
 void show_window(){
     
+    //need to add screen sleep
+    
     screen_write_formatted_text("%s  T%s", 0, ALIGN_RIGHT, Joystick.Button ? "Manual mode": " Auto mode ", ws_data.Device_ID);
     
     screen_write_formatted_text("---------------------", 1, ALIGN_CENTER);

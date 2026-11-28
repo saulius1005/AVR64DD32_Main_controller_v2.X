@@ -13,6 +13,8 @@ int main(void) {
     CLOCK_INHF_clock_init();
     GPIO_init();
     ADC0_init();
+    USART0_init();
+    USART1_init();
     I2C_init();  
     
     TCB0_init(); //initiate us timer module (I2c timeout)
