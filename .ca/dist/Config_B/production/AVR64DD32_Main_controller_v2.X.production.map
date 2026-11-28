@@ -1,0 +1,2477 @@
+Archive member included to satisfy reference by file (symbol)
+
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(addsf3.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o (__subsf3)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(cmpsf2.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o (__eqsf2)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(divsf3.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o (__divsf3)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fixsfsi.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o (__fixsfsi)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(floorf.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o (floorf)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_cmp.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(cmpsf2.o) (__fp_cmp)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_inf.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libm_a_mulsf3x.o (__fp_inf)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_nan.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libm_a_mulsf3x.o (__fp_nan)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_pscA.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libm_a_mulsf3x.o (__fp_pscA)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_pscB.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libm_a_mulsf3x.o (__fp_pscB)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_round.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(addsf3.o) (__fp_round)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_split3.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libm_a_mulsf3x.o (__fp_split3)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_zero.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libm_a_fixunssfsi.o (__fp_zero)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(gesf2.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o (__gesf2)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(mulsf3.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o (__mulsf3)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodhi4.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/timers.o (__udivmodhi4)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_divmodhi4.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o (__divmodhi4)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodsi4.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/timers.o (__udivmodsi4)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_copy_data.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o (__do_copy_data)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_umulhisi3.o)
+                              .ca/build/Config_B/production/ADC.o (__umulhisi3)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/timers.o (__muldi3)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3_6.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3.o) (__muldi3_6)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivdi3.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o (__umoddi3)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmod64.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivdi3.o) (__udivmod64)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_negdi2.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o (__negdi2)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_prologue.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o (__prologue_saves__)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_epilogue.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o (__epilogue_restores__)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_ashrdi3.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o (__lshrdi3)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_cmpdi2_with_0.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o (__cmpdi2_with_0)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(toupper.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o (toupper)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(exit.o)
+                              C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o (exit)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o (__pad)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(fputc.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o (fputc)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vsnprintf.o)
+                              .ca/build/Config_B/production/USART.o (vsnprintf)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vfprintf.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vsnprintf.o) (vfprintf)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(memset.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o (memset)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strcpy.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o (strcpy)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strlen.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o (strlen)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strncmp.o)
+                              .ca/dist/Config_B/production/__pa_temp_19976/Communication.o (strncmp)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(errno.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o) (__errno_val)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(_Exit.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(exit.o) (_Exit)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__io_fmt_needed.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vfprintf.o) (__io_fmt_needed)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_int.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__io_fmt_needed.o) (__pop_int_needed)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_ptr.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__io_fmt_needed.o) (__pop_ptr_needed)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_float.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__io_fmt_needed.o) (__pop_float_needed)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_d.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__io_fmt_needed.o) (__fmt_d_needed)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_o.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__io_fmt_needed.o) (__fmt_o_needed)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_s.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__io_fmt_needed.o) (__fmt_s_needed)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_u.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__io_fmt_needed.o) (__fmt_u_needed)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_x.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__io_fmt_needed.o) (__fmt_x_needed)
+C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped\libavr64dd32.a(ccp_write.o)
+                              .ca/build/Config_B/production/CLK.o (ccp_write_io)
+c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_exit.o)
+                              c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(_Exit.o) (_exit)
+
+Allocating common symbols
+Common symbol       size              file
+
+__errno_val         0x2               c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(errno.o)
+
+Discarded input sections
+
+ .data          0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_mulsf3x.o
+ .bss           0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_mulsf3x.o
+ .stack.descriptors
+                0x0000000000000000       0x31 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_mulsf3x.o
+ .data          0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_floatsisf.o
+ .bss           0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_floatsisf.o
+ .stack.descriptors
+                0x0000000000000000       0x34 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_floatsisf.o
+ .data          0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_fixunssfsi.o
+ .bss           0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_fixunssfsi.o
+ .stack.descriptors
+                0x0000000000000000       0x1a .ca/dist/Config_B/production/__pa_temp_19976/libm_a_fixunssfsi.o
+ .data          0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_divsf3x.o
+ .bss           0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_divsf3x.o
+ .stack.descriptors
+                0x0000000000000000       0x31 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_divsf3x.o
+ .data          0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_addsf3x.o
+ .bss           0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_addsf3x.o
+ .stack.descriptors
+                0x0000000000000000       0x17 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_addsf3x.o
+ .text          0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libc_a_tolower.o
+ .data          0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libc_a_tolower.o
+ .bss           0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libc_a_tolower.o
+ .stack.descriptors
+                0x0000000000000000       0x2e .ca/dist/Config_B/production/__pa_temp_19976/libc_a_tolower.o
+ .text.__tolower_l
+                0x0000000000000000        0x6 .ca/dist/Config_B/production/__pa_temp_19976/libc_a_tolower.o
+ .text          0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+ .data          0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+ .bss           0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+ .stack.descriptors
+                0x0000000000000000       0xfb .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+ .text.__need_printf_64bit_arg_support
+                0x0000000000000000        0x2 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+ .text          0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o
+ .data          0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o
+ .bss           0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o
+ .stack.descriptors
+                0x0000000000000000       0x16 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o
+ .text          0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_a.o
+ .data          0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_a.o
+ .bss           0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_a.o
+ .stack.descriptors
+                0x0000000000000000       0x15 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_a.o
+ .data          0x0000000000000000        0x0 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
+ .bss           0x0000000000000000        0x0 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
+ .text          0x0000000000000000        0x0 .ca/build/Config_B/production/main.o
+ .data          0x0000000000000000        0x0 .ca/build/Config_B/production/main.o
+ .bss           0x0000000000000000        0x0 .ca/build/Config_B/production/main.o
+ .text          0x0000000000000000        0x0 .ca/build/Config_B/production/CLK.o
+ .data          0x0000000000000000        0x0 .ca/build/Config_B/production/CLK.o
+ .bss           0x0000000000000000        0x0 .ca/build/Config_B/production/CLK.o
+ .text.CLOCK_XOSCHF_clock_init
+                0x0000000000000000       0x1e .ca/build/Config_B/production/CLK.o
+ .text          0x0000000000000000        0x0 .ca/build/Config_B/production/crc8.o
+ .data          0x0000000000000000        0x0 .ca/build/Config_B/production/crc8.o
+ .bss           0x0000000000000000        0x0 .ca/build/Config_B/production/crc8.o
+ .text.crc8_cdma2000
+                0x0000000000000000       0x20 .ca/build/Config_B/production/crc8.o
+ .text.crc_packer
+                0x0000000000000000       0x24 .ca/build/Config_B/production/crc8.o
+ .text          0x0000000000000000        0x0 .ca/build/Config_B/production/USART.o
+ .data          0x0000000000000000        0x0 .ca/build/Config_B/production/USART.o
+ .bss           0x0000000000000000        0x0 .ca/build/Config_B/production/USART.o
+ .text.USART0_init
+                0x0000000000000000       0x1a .ca/build/Config_B/production/USART.o
+ .text.USART0_sendChar
+                0x0000000000000000        0xe .ca/build/Config_B/production/USART.o
+ .text.USART0_sendString
+                0x0000000000000000       0x3c .ca/build/Config_B/production/USART.o
+ .text.USART1_init
+                0x0000000000000000       0x16 .ca/build/Config_B/production/USART.o
+ .text.USART1_sendChar
+                0x0000000000000000        0xe .ca/build/Config_B/production/USART.o
+ .text.USART1_sendString
+                0x0000000000000000       0x3c .ca/build/Config_B/production/USART.o
+ .text.USART_printf
+                0x0000000000000000       0x54 .ca/build/Config_B/production/USART.o
+ .text          0x0000000000000000        0x0 .ca/build/Config_B/production/GPIO.o
+ .data          0x0000000000000000        0x0 .ca/build/Config_B/production/GPIO.o
+ .bss           0x0000000000000000        0x0 .ca/build/Config_B/production/GPIO.o
+ .text          0x0000000000000000        0x0 .ca/build/Config_B/production/ADC.o
+ .data          0x0000000000000000        0x0 .ca/build/Config_B/production/ADC.o
+ .bss           0x0000000000000000        0x0 .ca/build/Config_B/production/ADC.o
+ .text.ADC0_init
+                0x0000000000000000       0x1a .ca/build/Config_B/production/ADC.o
+ .text.ADC0_read
+                0x0000000000000000       0xc0 .ca/build/Config_B/production/ADC.o
+ .text.ADC_read_all
+                0x0000000000000000      0x138 .ca/build/Config_B/production/ADC.o
+ .data.ADC0_sensors
+                0x0000000000000000        0xe .ca/build/Config_B/production/ADC.o
+ .data.AnalogSensors
+                0x0000000000000000       0x2a .ca/build/Config_B/production/ADC.o
+ .debug_info    0x0000000000000000     0x81a9 .ca/build/Config_B/production/ADC.o
+ .debug_abbrev  0x0000000000000000      0x1b7 .ca/build/Config_B/production/ADC.o
+ .debug_loc     0x0000000000000000       0xa3 .ca/build/Config_B/production/ADC.o
+ .debug_aranges
+                0x0000000000000000       0x30 .ca/build/Config_B/production/ADC.o
+ .debug_ranges  0x0000000000000000       0x20 .ca/build/Config_B/production/ADC.o
+ .debug_line    0x0000000000000000      0x1dc .ca/build/Config_B/production/ADC.o
+ .debug_str     0x0000000000000000       0x16 .ca/build/Config_B/production/ADC.o
+ .comment       0x0000000000000000       0x30 .ca/build/Config_B/production/ADC.o
+ .debug_frame   0x0000000000000000       0x64 .ca/build/Config_B/production/ADC.o
+ .text          0x0000000000000000        0x0 .ca/build/Config_B/production/motors.o
+ .data          0x0000000000000000        0x0 .ca/build/Config_B/production/motors.o
+ .bss           0x0000000000000000        0x0 .ca/build/Config_B/production/motors.o
+ .text.Stepper_Disable
+                0x0000000000000000        0xa .ca/build/Config_B/production/motors.o
+ .text.Linear_Disable
+                0x0000000000000000        0xa .ca/build/Config_B/production/motors.o
+ .text          0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+ .data          0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+ .bss           0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+ .text.TCB2_init
+                0x0000000000000000        0xc .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+ .text.TCB2_OFF
+                0x0000000000000000        0xc .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+ .text          0x0000000000000000        0x0 .ca/build/Config_B/production/Joystick.o
+ .data          0x0000000000000000        0x0 .ca/build/Config_B/production/Joystick.o
+ .bss           0x0000000000000000        0x0 .ca/build/Config_B/production/Joystick.o
+ .text.ReadButton
+                0x0000000000000000        0xe .ca/build/Config_B/production/Joystick.o
+ .text.LatchSwitcher
+                0x0000000000000000       0x2e .ca/build/Config_B/production/Joystick.o
+ .text          0x0000000000000000        0x0 .ca/build/Config_B/production/i2c.o
+ .data          0x0000000000000000        0x0 .ca/build/Config_B/production/i2c.o
+ .bss           0x0000000000000000        0x0 .ca/build/Config_B/production/i2c.o
+ .text.I2C_recover
+                0x0000000000000000       0x16 .ca/build/Config_B/production/i2c.o
+ .text.I2C_read
+                0x0000000000000000       0x9e .ca/build/Config_B/production/i2c.o
+ .text          0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+ .data          0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+ .bss           0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+ .text.screen_contrast
+                0x0000000000000000       0x18 .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+ .text          0x0000000000000000        0x0 .ca/build/Config_B/production/windows.o
+ .data          0x0000000000000000        0x0 .ca/build/Config_B/production/windows.o
+ .bss           0x0000000000000000        0x0 .ca/build/Config_B/production/windows.o
+ .text          0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+ .data          0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+ .bss           0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+ .text.SendAnswerToWeatherStation
+                0x0000000000000000        0x2 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+ .text.UART_Receive
+                0x0000000000000000       0xb8 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+ .text          0x0000000000000000        0x0 .ca/build/Config_B/production/tracker.o
+ .data          0x0000000000000000        0x0 .ca/build/Config_B/production/tracker.o
+ .bss           0x0000000000000000        0x0 .ca/build/Config_B/production/tracker.o
+ .text.below_tolerance
+                0x0000000000000000       0x48 .ca/build/Config_B/production/tracker.o
+ .text.above_tolerance
+                0x0000000000000000       0x48 .ca/build/Config_B/production/tracker.o
+ .text.within_tolerance
+                0x0000000000000000       0x1e .ca/build/Config_B/production/tracker.o
+ .text.below_wakeup_threshold
+                0x0000000000000000       0x48 .ca/build/Config_B/production/tracker.o
+ .text.above_wakeup_threshold
+                0x0000000000000000       0x48 .ca/build/Config_B/production/tracker.o
+ .text.should_wake_up
+                0x0000000000000000       0x1e .ca/build/Config_B/production/tracker.o
+ .text.error_found
+                0x0000000000000000       0x46 .ca/build/Config_B/production/tracker.o
+ .text.target_out_of_range
+                0x0000000000000000       0x38 .ca/build/Config_B/production/tracker.o
+ .text.auto_tracker
+                0x0000000000000000       0xe8 .ca/build/Config_B/production/tracker.o
+ .data.tracker  0x0000000000000000        0x9 .ca/build/Config_B/production/tracker.o
+ .debug_info    0x0000000000000000     0x80e3 .ca/build/Config_B/production/tracker.o
+ .debug_abbrev  0x0000000000000000      0x21f .ca/build/Config_B/production/tracker.o
+ .debug_loc     0x0000000000000000      0x197 .ca/build/Config_B/production/tracker.o
+ .debug_aranges
+                0x0000000000000000       0x60 .ca/build/Config_B/production/tracker.o
+ .debug_ranges  0x0000000000000000       0xb0 .ca/build/Config_B/production/tracker.o
+ .debug_line    0x0000000000000000      0x387 .ca/build/Config_B/production/tracker.o
+ .debug_str     0x0000000000000000       0x43 .ca/build/Config_B/production/tracker.o
+ .comment       0x0000000000000000       0x30 .ca/build/Config_B/production/tracker.o
+ .debug_frame   0x0000000000000000       0xc4 .ca/build/Config_B/production/tracker.o
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(addsf3.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(addsf3.o)
+ .stack.descriptors
+                0x0000000000000000       0x2c c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(addsf3.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(cmpsf2.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(cmpsf2.o)
+ .stack.descriptors
+                0x0000000000000000       0x6a c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(cmpsf2.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(divsf3.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(divsf3.o)
+ .stack.descriptors
+                0x0000000000000000       0x16 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(divsf3.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fixsfsi.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fixsfsi.o)
+ .stack.descriptors
+                0x0000000000000000       0x17 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fixsfsi.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(floorf.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(floorf.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(floorf.o)
+ .stack.descriptors
+                0x0000000000000000       0x14 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(floorf.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_cmp.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_cmp.o)
+ .stack.descriptors
+                0x0000000000000000       0x16 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_cmp.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_inf.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_inf.o)
+ .stack.descriptors
+                0x0000000000000000       0x16 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_inf.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_nan.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_nan.o)
+ .stack.descriptors
+                0x0000000000000000       0x16 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_nan.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_pscA.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_pscA.o)
+ .stack.descriptors
+                0x0000000000000000       0x17 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_pscA.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_pscB.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_pscB.o)
+ .stack.descriptors
+                0x0000000000000000       0x17 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_pscB.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_round.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_round.o)
+ .stack.descriptors
+                0x0000000000000000       0x18 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_round.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_split3.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_split3.o)
+ .stack.descriptors
+                0x0000000000000000       0x32 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_split3.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_zero.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_zero.o)
+ .stack.descriptors
+                0x0000000000000000       0x2f c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_zero.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(gesf2.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(gesf2.o)
+ .stack.descriptors
+                0x0000000000000000       0x2a c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(gesf2.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(mulsf3.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(mulsf3.o)
+ .stack.descriptors
+                0x0000000000000000       0x16 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(mulsf3.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodhi4.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodhi4.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodhi4.o)
+ .stack.descriptors
+                0x0000000000000000       0x1a c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodhi4.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodhi4.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_divmodhi4.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_divmodhi4.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_divmodhi4.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_divmodhi4.o)
+ .stack.descriptors
+                0x0000000000000000       0x19 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_divmodhi4.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_divmodhi4.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_divmodhi4.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_divmodhi4.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_divmodhi4.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_divmodhi4.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodsi4.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodsi4.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodsi4.o)
+ .stack.descriptors
+                0x0000000000000000       0x1a c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodsi4.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodsi4.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_copy_data.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_copy_data.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_copy_data.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_copy_data.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_copy_data.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_copy_data.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_copy_data.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_copy_data.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_copy_data.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_copy_data.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_umulhisi3.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_umulhisi3.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_umulhisi3.o)
+ .stack.descriptors
+                0x0000000000000000       0x19 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_umulhisi3.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_umulhisi3.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_umulhisi3.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_umulhisi3.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_umulhisi3.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_umulhisi3.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_umulhisi3.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3.o)
+ .stack.descriptors
+                0x0000000000000000       0x16 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3_6.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3_6.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3_6.o)
+ .stack.descriptors
+                0x0000000000000000       0x18 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3_6.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3_6.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3_6.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3_6.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3_6.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3_6.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3_6.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivdi3.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivdi3.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivdi3.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivdi3.o)
+ .stack.descriptors
+                0x0000000000000000       0x4d c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivdi3.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivdi3.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivdi3.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivdi3.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivdi3.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivdi3.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmod64.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmod64.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmod64.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmod64.o)
+ .stack.descriptors
+                0x0000000000000000       0x19 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmod64.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmod64.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmod64.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmod64.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmod64.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmod64.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_negdi2.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_negdi2.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_negdi2.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_negdi2.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_negdi2.o)
+ .stack.descriptors
+                0x0000000000000000       0x16 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_negdi2.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_negdi2.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_negdi2.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_negdi2.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_negdi2.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_prologue.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_prologue.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_prologue.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_prologue.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_prologue.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_prologue.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_prologue.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_prologue.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_prologue.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_epilogue.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_epilogue.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_epilogue.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_epilogue.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_epilogue.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_epilogue.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_epilogue.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_epilogue.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_epilogue.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_ashrdi3.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_ashrdi3.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_ashrdi3.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_ashrdi3.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_ashrdi3.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_ashrdi3.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_ashrdi3.o)
+ .stack.descriptors
+                0x0000000000000000       0x2e c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_ashrdi3.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_ashrdi3.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_ashrdi3.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_cmpdi2_with_0.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_cmpdi2_with_0.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_cmpdi2_with_0.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_cmpdi2_with_0.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_cmpdi2_with_0.o)
+ .stack.descriptors
+                0x0000000000000000       0x1d c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_cmpdi2_with_0.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_cmpdi2_with_0.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_cmpdi2_with_0.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_cmpdi2_with_0.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_cmpdi2_with_0.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(toupper.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(toupper.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(toupper.o)
+ .stack.descriptors
+                0x0000000000000000       0x2e c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(toupper.o)
+ .text.__toupper_l
+                0x0000000000000000        0x6 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(toupper.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(exit.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(exit.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(exit.o)
+ .stack.descriptors
+                0x0000000000000000       0x73 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(exit.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
+ .stack.descriptors
+                0x0000000000000000       0x91 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
+ .text.read_prec_or_width
+                0x0000000000000000       0x5c c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
+ .text.vfpfcnvrt
+                0x0000000000000000      0x3fc c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
+ .rodata.nilstr.2962
+                0x0000000000000000        0x6 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(fputc.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(fputc.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(fputc.o)
+ .stack.descriptors
+                0x0000000000000000       0x13 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(fputc.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vsnprintf.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vsnprintf.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vsnprintf.o)
+ .stack.descriptors
+                0x0000000000000000       0x17 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vsnprintf.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vfprintf.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vfprintf.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vfprintf.o)
+ .stack.descriptors
+                0x0000000000000000       0x38 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vfprintf.o)
+ __xc_reference_data
+                0x0000000000000000        0x6 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vfprintf.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(memset.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(memset.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(memset.o)
+ .stack.descriptors
+                0x0000000000000000       0x14 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(memset.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strcpy.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strcpy.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strcpy.o)
+ .stack.descriptors
+                0x0000000000000000       0x14 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strcpy.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strlen.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strlen.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strlen.o)
+ .stack.descriptors
+                0x0000000000000000       0x14 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strlen.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strncmp.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strncmp.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strncmp.o)
+ .stack.descriptors
+                0x0000000000000000       0x15 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strncmp.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(errno.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(errno.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(errno.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(_Exit.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(_Exit.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(_Exit.o)
+ .stack.descriptors
+                0x0000000000000000       0x13 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(_Exit.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__io_fmt_needed.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__io_fmt_needed.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__io_fmt_needed.o)
+ .stack.descriptors
+                0x0000000000000000       0x1d c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__io_fmt_needed.o)
+ __xc_reference_data
+                0x0000000000000000       0x2e c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__io_fmt_needed.o)
+ .comment       0x0000000000000000       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__io_fmt_needed.o)
+ .stack.descriptors.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__io_fmt_needed.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__io_fmt_needed.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_int.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_int.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_int.o)
+ .stack.descriptors
+                0x0000000000000000       0x17 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_int.o)
+ .text.__pop_int
+                0x0000000000000000       0xd0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_int.o)
+ .comment       0x0000000000000000       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_int.o)
+ .stack.descriptors.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_int.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_int.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_ptr.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_ptr.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_ptr.o)
+ .stack.descriptors
+                0x0000000000000000       0x17 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_ptr.o)
+ .text.__pop_ptr
+                0x0000000000000000       0x94 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_ptr.o)
+ .comment       0x0000000000000000       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_ptr.o)
+ .stack.descriptors.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_ptr.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_ptr.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_float.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_float.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_float.o)
+ .stack.descriptors
+                0x0000000000000000       0x19 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_float.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_d.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_d.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_d.o)
+ .stack.descriptors
+                0x0000000000000000       0x15 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_d.o)
+ .text.__fmt_d  0x0000000000000000       0xe4 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_d.o)
+ .comment       0x0000000000000000       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_d.o)
+ .stack.descriptors.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_d.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_d.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_o.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_o.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_o.o)
+ .stack.descriptors
+                0x0000000000000000       0x15 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_o.o)
+ .text.__fmt_o  0x0000000000000000       0xb2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_o.o)
+ .comment       0x0000000000000000       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_o.o)
+ .stack.descriptors.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_o.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_o.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_s.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_s.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_s.o)
+ .stack.descriptors
+                0x0000000000000000       0x15 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_s.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_u.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_u.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_u.o)
+ .stack.descriptors
+                0x0000000000000000       0x2a c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_u.o)
+ .text.__cvt_u  0x0000000000000000       0xca c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_u.o)
+ .text.__fmt_u  0x0000000000000000       0x8e c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_u.o)
+ .comment       0x0000000000000000       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_u.o)
+ .stack.descriptors.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_u.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_u.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_x.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_x.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_x.o)
+ .stack.descriptors
+                0x0000000000000000       0x15 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_x.o)
+ .text.__fmt_x  0x0000000000000000      0x1dc c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_x.o)
+ .comment       0x0000000000000000       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_x.o)
+ .stack.descriptors.hdr
+                0x0000000000000000        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_x.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_x.o)
+ .text          0x0000000000000000        0x0 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped\libavr64dd32.a(ccp_write.o)
+ .data          0x0000000000000000        0x0 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped\libavr64dd32.a(ccp_write.o)
+ .bss           0x0000000000000000        0x0 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped\libavr64dd32.a(ccp_write.o)
+ .stack.descriptors
+                0x0000000000000000       0x1a C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped\libavr64dd32.a(ccp_write.o)
+ .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_exit.o)
+ .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_exit.o)
+ .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_exit.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_exit.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_exit.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_exit.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_exit.o)
+ .stack.descriptors
+                0x0000000000000000       0x13 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_exit.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_exit.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_exit.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_exit.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+text             0x0000000000000000 0x0000000000010000 xr
+data             0x0000000000806000 0x0000000000002000 rw !x
+eeprom           0x0000000000810000 0x0000000000000100 rw !x
+fuse             0x0000000000820000 0x0000000000000010 rw !x
+lock             0x0000000000830000 0x0000000000000400 rw !x
+signature        0x0000000000840000 0x0000000000000400 rw !x
+user_signatures  0x0000000000850000 0x0000000000000400 rw !x
+bootrow          0x0000000000860000 0x0000000000000400 rw !x
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD .ca/dist/Config_B/production/__pa_temp_19976/libm_a_mulsf3x.o
+LOAD .ca/dist/Config_B/production/__pa_temp_19976/libm_a_floatsisf.o
+LOAD .ca/dist/Config_B/production/__pa_temp_19976/libm_a_fixunssfsi.o
+LOAD .ca/dist/Config_B/production/__pa_temp_19976/libm_a_divsf3x.o
+LOAD .ca/dist/Config_B/production/__pa_temp_19976/libm_a_addsf3x.o
+LOAD .ca/dist/Config_B/production/__pa_temp_19976/libc_a_tolower.o
+LOAD .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+LOAD .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o
+LOAD .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_a.o
+Address of section .data set to 0x806000
+                0x0000000000008000                __RODATA_PM_OFFSET__ = 0x8000
+LOAD C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
+                0x0000000000000001                __MPLAB_BUILD = 0x1
+LOAD .ca/build/Config_B/production/main.o
+LOAD .ca/build/Config_B/production/CLK.o
+LOAD .ca/build/Config_B/production/crc8.o
+LOAD .ca/build/Config_B/production/USART.o
+LOAD .ca/build/Config_B/production/GPIO.o
+LOAD .ca/build/Config_B/production/ADC.o
+LOAD .ca/build/Config_B/production/motors.o
+LOAD .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+LOAD .ca/build/Config_B/production/Joystick.o
+LOAD .ca/build/Config_B/production/i2c.o
+LOAD .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+LOAD .ca/build/Config_B/production/windows.o
+LOAD .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+LOAD .ca/build/Config_B/production/tracker.o
+START GROUP
+LOAD c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a
+END GROUP
+START GROUP
+LOAD c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a
+LOAD c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a
+LOAD c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a
+LOAD C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped\libavr64dd32.a
+END GROUP
+                [0x0000000000000000]                __TEXT_REGION_ORIGIN__ = DEFINED (__TEXT_REGION_ORIGIN__)?__TEXT_REGION_ORIGIN__:0x0
+                [0x0000000000806000]                __DATA_REGION_ORIGIN__ = DEFINED (__DATA_REGION_ORIGIN__)?__DATA_REGION_ORIGIN__:0x802000
+                [0x0000000000010000]                __TEXT_REGION_LENGTH__ = DEFINED (__TEXT_REGION_LENGTH__)?__TEXT_REGION_LENGTH__:0x100000
+                [0x0000000000002000]                __DATA_REGION_LENGTH__ = DEFINED (__DATA_REGION_LENGTH__)?__DATA_REGION_LENGTH__:0xffa0
+                [0x0000000000000100]                __EEPROM_REGION_LENGTH__ = DEFINED (__EEPROM_REGION_LENGTH__)?__EEPROM_REGION_LENGTH__:0x10000
+                [0x0000000000000010]                __FUSE_REGION_LENGTH__ = DEFINED (__FUSE_REGION_LENGTH__)?__FUSE_REGION_LENGTH__:0x400
+                0x0000000000000400                __LOCK_REGION_LENGTH__ = DEFINED (__LOCK_REGION_LENGTH__)?__LOCK_REGION_LENGTH__:0x400
+                0x0000000000000400                __SIGNATURE_REGION_LENGTH__ = DEFINED (__SIGNATURE_REGION_LENGTH__)?__SIGNATURE_REGION_LENGTH__:0x400
+                0x0000000000000400                __USER_SIGNATURE_REGION_LENGTH__ = DEFINED (__USER_SIGNATURE_REGION_LENGTH__)?__USER_SIGNATURE_REGION_LENGTH__:0x400
+                0x0000000000000400                __BOOTROW_REGION_LENGTH__ = DEFINED (__BOOTROW_REGION_LENGTH__)?__BOOTROW_REGION_LENGTH__:0x400
+
+.hash
+ *(.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rela.init
+ *(.rela.init)
+
+.rel.text
+ *(.rel.text)
+ *(.rel.text.*)
+ *(.rel.gnu.linkonce.t*)
+
+.rela.text
+ *(.rela.text)
+ *(.rela.text.*)
+ *(.rela.gnu.linkonce.t*)
+
+.rel.fini
+ *(.rel.fini)
+
+.rela.fini
+ *(.rela.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+ *(.rel.rodata.*)
+ *(.rel.gnu.linkonce.r*)
+
+.rela.rodata
+ *(.rela.rodata)
+ *(.rela.rodata.*)
+ *(.rela.gnu.linkonce.r*)
+
+.rel.data
+ *(.rel.data)
+ *(.rel.data.*)
+ *(.rel.gnu.linkonce.d*)
+
+.rela.data
+ *(.rela.data)
+ *(.rela.data.*)
+ *(.rela.gnu.linkonce.d*)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rela.ctors
+ *(.rela.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rela.dtors
+ *(.rela.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rela.got
+ *(.rela.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rela.bss
+ *(.rela.bss)
+
+.rel.plt
+ *(.rel.plt)
+
+.rela.plt
+ *(.rela.plt)
+
+.text           0x0000000000000000      0x126
+ *(.vectors)
+ .vectors       0x0000000000000000       0x90 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
+                0x0000000000000000                __vector_default
+                0x0000000000000000                __vectors
+ *(.vectors)
+ *(.progmem.gcc*)
+ *(.dinit)
+ .dinit         0x0000000000000090       0x30 data_init
+                0x00000000000000c0                . = ALIGN (0x2)
+                0x00000000000000c0                __trampolines_start = .
+ *(.trampolines)
+ .trampolines   0x00000000000000c0        0x0 linker stubs
+ *(.trampolines*)
+                0x00000000000000c0                __trampolines_end = .
+ *libprintf_flt.a:*(.progmem.data)
+ *libc.a:*(.progmem.data)
+                0x00000000000000c0                . = ALIGN (0x2)
+ *(.jumptables)
+ *(.jumptables*)
+ *(.lowtext)
+ *(.lowtext*)
+                0x00000000000000c0                __ctors_start = .
+ *(.ctors)
+                0x00000000000000c0                __ctors_end = .
+                0x00000000000000c0                __dtors_start = .
+ *(.dtors)
+                0x00000000000000c0                __dtors_end = .
+ SORT(*)(.ctors)
+ SORT(*)(.dtors)
+ *(.init0)
+ .init0         0x00000000000000c0        0x0 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
+                0x00000000000000c0                __init
+ *(.init0)
+ *(.init1)
+ .init1         0x00000000000000c0       0x12 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
+ *(.init1)
+ *(.init2)
+ .init2         0x00000000000000d2        0xc C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
+ *(.init2)
+ *(.init3)
+ *(.init3)
+ *(.init4)
+ .init4         0x00000000000000de       0x3c c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_copy_data.o)
+                0x00000000000000de                __do_copy_data
+                0x000000000000010c                __do_clear_bss
+ *(.init4)
+ *(.init5)
+ *(.init5)
+ *(.init6)
+ *(.init6)
+ *(.init7)
+ *(.init7)
+ *(.init8)
+ *(.init8)
+ *(.init9)
+ .init9         0x000000000000011a        0x8 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
+ *(.init9)
+                0x0000000000000122                . = ALIGN (0x2)
+ *(.fini9)
+ .fini9         0x0000000000000122        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_exit.o)
+                0x0000000000000122                _exit
+ *(.fini9)
+ *(.fini8)
+ *(.fini8)
+ *(.fini7)
+ *(.fini7)
+ *(.fini6)
+ *(.fini6)
+ *(.fini5)
+ *(.fini5)
+ *(.fini4)
+ *(.fini4)
+ *(.fini3)
+ *(.fini3)
+ *(.fini2)
+ *(.fini2)
+ *(.fini1)
+ *(.fini1)
+ *(.fini0)
+ .fini0         0x0000000000000122        0x4 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_exit.o)
+ *(.fini0)
+                0x0000000000000126                _etext = .
+
+.data           0x0000000000806000        0x0 load address 0x0000000000000126
+                [!provide]                        PROVIDE (__data_start, .)
+ *(.gnu.linkonce.d*)
+ *(.gnu.linkonce.r*)
+                0x0000000000806000                . = ALIGN (0x2)
+                0x0000000000806000                _edata = .
+                [!provide]                        PROVIDE (__data_end, .)
+
+.bss            0x0000000000806000        0x2
+                [!provide]                        PROVIDE (__bss_start, .)
+ *(COMMON)
+ COMMON         0x0000000000806000        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(errno.o)
+                0x0000000000806000                __errno_val
+                [!provide]                        PROVIDE (__bss_end, .)
+                0x0000000000000126                __data_load_start = LOADADDR (.data)
+                0x0000000000000126                __data_load_end = (__data_load_start + SIZEOF (.data))
+
+.noinit         0x0000000000806002        0x0
+                [!provide]                        PROVIDE (__noinit_start, .)
+ *(.noinit*)
+                [!provide]                        PROVIDE (__noinit_end, .)
+                0x0000000000806002                _end = .
+
+.eeprom         0x0000000000810000        0x0
+ *(.eeprom*)
+                0x0000000000810000                __eeprom_end = .
+
+.fuse           0x0000000000820000        0x9
+ *(.fuse)
+ .fuse          0x0000000000820000        0x9 .ca/build/Config_B/production/main.o
+                0x0000000000820000                __fuse
+ *(.lfuse)
+ *(.hfuse)
+ *(.efuse)
+
+.lock           0x0000000000830000        0x4
+ *(.lock*)
+ .lock          0x0000000000830000        0x4 .ca/build/Config_B/production/main.o
+                0x0000000000830000                __lock
+
+.signature
+ *(.signature*)
+
+.user_signatures
+ *(.user_signatures*)
+
+.bootrow
+ *(.bootrow*)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x0000000000000000       0x2f
+ *(.comment)
+ .comment       0x0000000000000000       0x2f .ca/dist/Config_B/production/__pa_temp_19976/libc_a_tolower.o
+                                         0x30 (size before relaxing)
+ .comment       0x000000000000002f       0x30 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+ .comment       0x000000000000002f       0x30 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o
+ .comment       0x000000000000002f       0x30 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_a.o
+ .comment       0x000000000000002f       0x30 .ca/build/Config_B/production/main.o
+ .comment       0x000000000000002f       0x30 .ca/build/Config_B/production/CLK.o
+ .comment       0x000000000000002f       0x30 .ca/build/Config_B/production/crc8.o
+ .comment       0x000000000000002f       0x30 .ca/build/Config_B/production/USART.o
+ .comment       0x000000000000002f       0x30 .ca/build/Config_B/production/GPIO.o
+ .comment       0x000000000000002f       0x30 .ca/build/Config_B/production/motors.o
+ .comment       0x000000000000002f       0x30 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+ .comment       0x000000000000002f       0x30 .ca/build/Config_B/production/Joystick.o
+ .comment       0x000000000000002f       0x30 .ca/build/Config_B/production/i2c.o
+ .comment       0x000000000000002f       0x30 .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+ .comment       0x000000000000002f       0x30 .ca/build/Config_B/production/windows.o
+ .comment       0x000000000000002f       0x30 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(floorf.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(toupper.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(exit.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(fputc.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vsnprintf.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vfprintf.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(memset.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strcpy.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strlen.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strncmp.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(errno.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(_Exit.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_float.o)
+ .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_s.o)
+
+.stack.descriptors.hdr
+                0x0000000000000000      0x2ca
+ .stack.descriptors.hdr
+                0x0000000000000000        0xe .ca/dist/Config_B/production/__pa_temp_19976/libm_a_mulsf3x.o
+ .stack.descriptors.hdr
+                0x000000000000000e        0xe .ca/dist/Config_B/production/__pa_temp_19976/libm_a_floatsisf.o
+ .stack.descriptors.hdr
+                0x000000000000001c        0xe .ca/dist/Config_B/production/__pa_temp_19976/libm_a_fixunssfsi.o
+ .stack.descriptors.hdr
+                0x000000000000002a        0xe .ca/dist/Config_B/production/__pa_temp_19976/libm_a_divsf3x.o
+ .stack.descriptors.hdr
+                0x0000000000000038        0xe .ca/dist/Config_B/production/__pa_temp_19976/libm_a_addsf3x.o
+ .stack.descriptors.hdr
+                0x0000000000000046        0xe .ca/dist/Config_B/production/__pa_temp_19976/libc_a_tolower.o
+ .stack.descriptors.hdr
+                0x0000000000000054        0xe .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+ .stack.descriptors.hdr
+                0x0000000000000062        0xe .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o
+ .stack.descriptors.hdr
+                0x0000000000000070        0xe .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_a.o
+ .stack.descriptors.hdr
+                0x000000000000007e        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(addsf3.o)
+ .stack.descriptors.hdr
+                0x000000000000008c        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(cmpsf2.o)
+ .stack.descriptors.hdr
+                0x000000000000009a        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(divsf3.o)
+ .stack.descriptors.hdr
+                0x00000000000000a8        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fixsfsi.o)
+ .stack.descriptors.hdr
+                0x00000000000000b6        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(floorf.o)
+ .stack.descriptors.hdr
+                0x00000000000000c4        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_cmp.o)
+ .stack.descriptors.hdr
+                0x00000000000000d2        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_inf.o)
+ .stack.descriptors.hdr
+                0x00000000000000e0        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_nan.o)
+ .stack.descriptors.hdr
+                0x00000000000000ee        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_pscA.o)
+ .stack.descriptors.hdr
+                0x00000000000000fc        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_pscB.o)
+ .stack.descriptors.hdr
+                0x000000000000010a        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_round.o)
+ .stack.descriptors.hdr
+                0x0000000000000118        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_split3.o)
+ .stack.descriptors.hdr
+                0x0000000000000126        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_zero.o)
+ .stack.descriptors.hdr
+                0x0000000000000134        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(gesf2.o)
+ .stack.descriptors.hdr
+                0x0000000000000142        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(mulsf3.o)
+ .stack.descriptors.hdr
+                0x0000000000000150        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodhi4.o)
+ .stack.descriptors.hdr
+                0x000000000000015e        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_divmodhi4.o)
+ .stack.descriptors.hdr
+                0x000000000000016c        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodsi4.o)
+ .stack.descriptors.hdr
+                0x000000000000017a        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_umulhisi3.o)
+ .stack.descriptors.hdr
+                0x0000000000000188        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3.o)
+ .stack.descriptors.hdr
+                0x0000000000000196        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3_6.o)
+ .stack.descriptors.hdr
+                0x00000000000001a4        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivdi3.o)
+ .stack.descriptors.hdr
+                0x00000000000001b2        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmod64.o)
+ .stack.descriptors.hdr
+                0x00000000000001c0        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_negdi2.o)
+ .stack.descriptors.hdr
+                0x00000000000001ce        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_ashrdi3.o)
+ .stack.descriptors.hdr
+                0x00000000000001dc        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_cmpdi2_with_0.o)
+ .stack.descriptors.hdr
+                0x00000000000001ea        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(toupper.o)
+ .stack.descriptors.hdr
+                0x00000000000001f8        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(exit.o)
+ .stack.descriptors.hdr
+                0x0000000000000206        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
+ .stack.descriptors.hdr
+                0x0000000000000214        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(fputc.o)
+ .stack.descriptors.hdr
+                0x0000000000000222        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vsnprintf.o)
+ .stack.descriptors.hdr
+                0x0000000000000230        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vfprintf.o)
+ .stack.descriptors.hdr
+                0x000000000000023e        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(memset.o)
+ .stack.descriptors.hdr
+                0x000000000000024c        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strcpy.o)
+ .stack.descriptors.hdr
+                0x000000000000025a        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strlen.o)
+ .stack.descriptors.hdr
+                0x0000000000000268        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strncmp.o)
+ .stack.descriptors.hdr
+                0x0000000000000276        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(errno.o)
+ .stack.descriptors.hdr
+                0x0000000000000284        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(_Exit.o)
+ .stack.descriptors.hdr
+                0x0000000000000292        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_float.o)
+ .stack.descriptors.hdr
+                0x00000000000002a0        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_s.o)
+ .stack.descriptors.hdr
+                0x00000000000002ae        0xe C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped\libavr64dd32.a(ccp_write.o)
+ .stack.descriptors.hdr
+                0x00000000000002bc        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_exit.o)
+
+.note.GNU-stack
+                0x0000000000000000        0x0
+ .note.GNU-stack
+                0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_mulsf3x.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_floatsisf.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_fixunssfsi.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_divsf3x.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_addsf3x.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libc_a_tolower.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_a.o
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(addsf3.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(cmpsf2.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(divsf3.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fixsfsi.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(floorf.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_cmp.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_inf.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_nan.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_pscA.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_pscB.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_round.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_split3.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_zero.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(gesf2.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(mulsf3.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(toupper.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(exit.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(fputc.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vsnprintf.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vfprintf.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(memset.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strcpy.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strlen.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strncmp.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(errno.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(_Exit.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_float.o)
+ .note.GNU-stack
+                0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_s.o)
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x0000000000000000      0x3d0
+ *(.debug_aranges)
+ .debug_aranges
+                0x0000000000000000       0x20 .ca/build/Config_B/production/main.o
+ .debug_aranges
+                0x0000000000000020       0x28 .ca/build/Config_B/production/CLK.o
+ .debug_aranges
+                0x0000000000000048       0x30 .ca/build/Config_B/production/crc8.o
+ .debug_aranges
+                0x0000000000000078       0x60 .ca/build/Config_B/production/USART.o
+ .debug_aranges
+                0x00000000000000d8       0x20 .ca/build/Config_B/production/GPIO.o
+ .debug_aranges
+                0x00000000000000f8       0xb0 .ca/build/Config_B/production/motors.o
+ .debug_aranges
+                0x00000000000001a8       0xa0 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+ .debug_aranges
+                0x0000000000000248       0x28 .ca/build/Config_B/production/Joystick.o
+ .debug_aranges
+                0x0000000000000270       0x48 .ca/build/Config_B/production/i2c.o
+ .debug_aranges
+                0x00000000000002b8       0x70 .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+ .debug_aranges
+                0x0000000000000328       0x20 .ca/build/Config_B/production/windows.o
+ .debug_aranges
+                0x0000000000000348       0x68 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+ .debug_aranges
+                0x00000000000003b0       0x20 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped\libavr64dd32.a(ccp_write.o)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x0000000000000000    0x3c625
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x0000000000000000     0x2057 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
+ .debug_info    0x0000000000002057     0x7b76 .ca/build/Config_B/production/main.o
+ .debug_info    0x0000000000009bcd      0x7da .ca/build/Config_B/production/CLK.o
+ .debug_info    0x000000000000a3a7     0x75b7 .ca/build/Config_B/production/crc8.o
+ .debug_info    0x000000000001195e      0xbc0 .ca/build/Config_B/production/USART.o
+ .debug_info    0x000000000001251e      0x8f1 .ca/build/Config_B/production/GPIO.o
+ .debug_info    0x0000000000012e0f     0x8842 .ca/build/Config_B/production/motors.o
+ .debug_info    0x000000000001b651     0x1b2c .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+ .debug_info    0x000000000001d17d     0x770c .ca/build/Config_B/production/Joystick.o
+ .debug_info    0x0000000000024889     0x7abb .ca/build/Config_B/production/i2c.o
+ .debug_info    0x000000000002c344     0x7bb4 .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+ .debug_info    0x0000000000033ef8      0x6fc .ca/build/Config_B/production/windows.o
+ .debug_info    0x00000000000345f4     0x7f6d .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+ .debug_info    0x000000000003c561       0xc4 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped\libavr64dd32.a(ccp_write.o)
+
+.debug_abbrev   0x0000000000000000     0x3097
+ *(.debug_abbrev)
+ .debug_abbrev  0x0000000000000000     0x1ea0 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
+ .debug_abbrev  0x0000000000001ea0      0x190 .ca/build/Config_B/production/main.o
+ .debug_abbrev  0x0000000000002030       0xda .ca/build/Config_B/production/CLK.o
+ .debug_abbrev  0x000000000000210a      0x114 .ca/build/Config_B/production/crc8.o
+ .debug_abbrev  0x000000000000221e      0x218 .ca/build/Config_B/production/USART.o
+ .debug_abbrev  0x0000000000002436       0xb1 .ca/build/Config_B/production/GPIO.o
+ .debug_abbrev  0x00000000000024e7      0x234 .ca/build/Config_B/production/motors.o
+ .debug_abbrev  0x000000000000271b      0x1b8 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+ .debug_abbrev  0x00000000000028d3       0xfd .ca/build/Config_B/production/Joystick.o
+ .debug_abbrev  0x00000000000029d0      0x173 .ca/build/Config_B/production/i2c.o
+ .debug_abbrev  0x0000000000002b43      0x1c9 .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+ .debug_abbrev  0x0000000000002d0c       0xee .ca/build/Config_B/production/windows.o
+ .debug_abbrev  0x0000000000002dfa      0x289 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+ .debug_abbrev  0x0000000000003083       0x14 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped\libavr64dd32.a(ccp_write.o)
+
+.debug_line     0x0000000000000000     0x2152
+ *(.debug_line .debug_line.* .debug_line_end)
+ .debug_line    0x0000000000000000      0x1aa C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
+ .debug_line    0x00000000000001aa      0x204 .ca/build/Config_B/production/main.o
+ .debug_line    0x00000000000003ae      0x177 .ca/build/Config_B/production/CLK.o
+ .debug_line    0x0000000000000525      0x17d .ca/build/Config_B/production/crc8.o
+ .debug_line    0x00000000000006a2      0x2ca .ca/build/Config_B/production/USART.o
+ .debug_line    0x000000000000096c      0x162 .ca/build/Config_B/production/GPIO.o
+ .debug_line    0x0000000000000ace      0x3d4 .ca/build/Config_B/production/motors.o
+ .debug_line    0x0000000000000ea2      0x3f3 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+ .debug_line    0x0000000000001295      0x15b .ca/build/Config_B/production/Joystick.o
+ .debug_line    0x00000000000013f0      0x3f5 .ca/build/Config_B/production/i2c.o
+ .debug_line    0x00000000000017e5      0x3d8 .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+ .debug_line    0x0000000000001bbd      0x135 .ca/build/Config_B/production/windows.o
+ .debug_line    0x0000000000001cf2      0x3f3 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+ .debug_line    0x00000000000020e5       0x6d C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped\libavr64dd32.a(ccp_write.o)
+
+.debug_frame    0x0000000000000000      0x974
+ *(.debug_frame)
+ .debug_frame   0x0000000000000000       0x24 .ca/build/Config_B/production/main.o
+ .debug_frame   0x0000000000000024       0x34 .ca/build/Config_B/production/CLK.o
+ .debug_frame   0x0000000000000058       0x54 .ca/build/Config_B/production/crc8.o
+ .debug_frame   0x00000000000000ac       0xdc .ca/build/Config_B/production/USART.o
+ .debug_frame   0x0000000000000188       0x24 .ca/build/Config_B/production/GPIO.o
+ .debug_frame   0x00000000000001ac      0x150 .ca/build/Config_B/production/motors.o
+ .debug_frame   0x00000000000002fc      0x214 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+ .debug_frame   0x0000000000000510       0x34 .ca/build/Config_B/production/Joystick.o
+ .debug_frame   0x0000000000000544       0xa8 .ca/build/Config_B/production/i2c.o
+ .debug_frame   0x00000000000005ec      0x150 .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+ .debug_frame   0x000000000000073c      0x110 .ca/build/Config_B/production/windows.o
+ .debug_frame   0x000000000000084c      0x128 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+
+.debug_str      0x0000000000000000     0x104a
+ *(.debug_str)
+ .debug_str     0x0000000000000000      0xdcd C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
+ .debug_str     0x0000000000000dcd       0x7a .ca/build/Config_B/production/main.o
+ .debug_str     0x0000000000000e47        0xd .ca/build/Config_B/production/CLK.o
+ .debug_str     0x0000000000000e54        0x0 .ca/build/Config_B/production/crc8.o
+ .debug_str     0x0000000000000e54       0x16 .ca/build/Config_B/production/USART.o
+ .debug_str     0x0000000000000e6a       0x16 .ca/build/Config_B/production/GPIO.o
+ .debug_str     0x0000000000000e80       0x98 .ca/build/Config_B/production/motors.o
+ .debug_str     0x0000000000000f18       0xa4 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+ .debug_str     0x0000000000000fbc        0x0 .ca/build/Config_B/production/Joystick.o
+ .debug_str     0x0000000000000fbc       0x1e .ca/build/Config_B/production/i2c.o
+ .debug_str     0x0000000000000fda       0x3f .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+ .debug_str     0x0000000000001019       0x1c .ca/build/Config_B/production/windows.o
+ .debug_str     0x0000000000001035       0x15 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+
+.debug_loc      0x0000000000000000     0x1134
+ *(.debug_loc)
+ .debug_loc     0x0000000000000000       0x42 .ca/build/Config_B/production/main.o
+ .debug_loc     0x0000000000000042      0x150 .ca/build/Config_B/production/crc8.o
+ .debug_loc     0x0000000000000192      0x16b .ca/build/Config_B/production/USART.o
+ .debug_loc     0x00000000000002fd       0xf1 .ca/build/Config_B/production/motors.o
+ .debug_loc     0x00000000000003ee      0x1d6 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+ .debug_loc     0x00000000000005c4      0x2bf .ca/build/Config_B/production/i2c.o
+ .debug_loc     0x0000000000000883      0x4bd .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+ .debug_loc     0x0000000000000d40      0x3f4 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges   0x0000000000000000      0x350
+ *(.debug_ranges)
+ .debug_ranges  0x0000000000000000       0x10 .ca/build/Config_B/production/main.o
+ .debug_ranges  0x0000000000000010       0x18 .ca/build/Config_B/production/CLK.o
+ .debug_ranges  0x0000000000000028       0x50 .ca/build/Config_B/production/crc8.o
+ .debug_ranges  0x0000000000000078       0x50 .ca/build/Config_B/production/USART.o
+ .debug_ranges  0x00000000000000c8       0x10 .ca/build/Config_B/production/GPIO.o
+ .debug_ranges  0x00000000000000d8       0xa0 .ca/build/Config_B/production/motors.o
+ .debug_ranges  0x0000000000000178       0x90 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+ .debug_ranges  0x0000000000000208       0x18 .ca/build/Config_B/production/Joystick.o
+ .debug_ranges  0x0000000000000220       0x38 .ca/build/Config_B/production/i2c.o
+ .debug_ranges  0x0000000000000258       0x60 .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+ .debug_ranges  0x00000000000002b8       0x10 .ca/build/Config_B/production/windows.o
+ .debug_ranges  0x00000000000002c8       0x88 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+
+.debug_macro
+ *(.debug_macro)
+OUTPUT(.ca/dist/Config_B/production/AVR64DD32_Main_controller_v2.X.production.elf elf32-avr)
+LOAD linker stubs
+LOAD data_init
+
+.note.gnu.avr.deviceinfo
+                0x0000000000000000       0x3c
+ .note.gnu.avr.deviceinfo
+                0x0000000000000000       0x3c C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
+
+.bss.Joystick   0x0000000000806423        0x7
+ .bss.Joystick  0x0000000000806423        0x7 .ca/build/Config_B/production/Joystick.o
+                0x0000000000806423                Joystick
+
+.bss.ws_buffer  0x00000000008063cb       0x11
+ .bss.ws_buffer
+                0x00000000008063cb       0x11 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+                0x00000000008063cb                ws_buffer
+
+.bss.top_buffer
+                0x00000000008063fc       0x10
+ .bss.top_buffer
+                0x00000000008063fc       0x10 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+                0x00000000008063fc                top_buffer
+
+.rodata.crc8_table
+                0x0000000000808126      0x100 load address 0x0000000000000126
+ .rodata.crc8_table
+                0x0000000000808126      0x100 .ca/build/Config_B/production/crc8.o
+                0x0000000000808126                crc8_table
+
+.rodata         0x0000000000808226       0x7f load address 0x0000000000000226
+ .rodata        0x0000000000808226       0x7f .ca/build/Config_B/production/windows.o
+
+.text.__fmt_fp  0x00000000000002a6      0x690
+ .text.__fmt_fp
+                0x00000000000002a6      0x690 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o
+                0x00000000000002a6                __fmt_f_needed
+                0x00000000000002a6                __fmt_fp
+
+.text.__fmt_a   0x0000000000000936      0x596
+ .text.__fmt_a  0x0000000000000936      0x596 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_a.o
+                0x0000000000000936                __fmt_a_needed
+                0x0000000000000936                __fmt_a
+
+.text.vfpfcnvrt
+                0x0000000000000ecc      0x2d4
+ .text.vfpfcnvrt
+                0x0000000000000ecc      0x2d4 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x0000000000000ecc                vfpfcnvrt
+
+.text.__fmt_x   0x00000000000011a0      0x1fe
+ .text.__fmt_x  0x00000000000011a0      0x1fe .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x00000000000011a0                __fmt_x
+
+.text.show_window
+                0x000000000000139e      0x162
+ .text.show_window
+                0x000000000000139e      0x162 .ca/build/Config_B/production/windows.o
+                0x000000000000139e                show_window
+
+.text.__fmt_d   0x0000000000001500      0x14c
+ .text.__fmt_d  0x0000000000001500      0x14c .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x0000000000001500                __fmt_d
+
+.text.__pop_int
+                0x000000000000164c      0x142
+ .text.__pop_int
+                0x000000000000164c      0x142 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x000000000000164c                __pop_int
+
+.text.__cvt_u   0x000000000000178e      0x122
+ .text.__cvt_u  0x000000000000178e      0x122 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x000000000000178e                __cvt_u
+
+.text.floorf    0x00000000000018b0       0xe8
+ .text.floorf   0x00000000000018b0       0xe8 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(floorf.o)
+                0x00000000000018b0                floorf
+
+.text           0x0000000000001998       0xda
+ .text          0x0000000000001998       0xda .ca/dist/Config_B/production/__pa_temp_19976/libm_a_divsf3x.o
+                0x0000000000001998                __divsf3x
+                0x00000000000019c0                __divsf3_pse
+
+.text           0x0000000000001a72       0xd0
+ .text          0x0000000000001a72       0xd0 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_mulsf3x.o
+                0x0000000000001a72                __mulsf3x
+                0x0000000000001a98                __mulsf3_pse
+
+.text           0x0000000000001b42       0xca
+ .text          0x0000000000001b42       0xca .ca/dist/Config_B/production/__pa_temp_19976/libm_a_addsf3x.o
+                0x0000000000001b42                __addsf3x
+
+.text.startup.main
+                0x0000000000001c0c       0xca
+ .text.startup.main
+                0x0000000000001c0c       0xca .ca/build/Config_B/production/main.o
+                0x0000000000001c0c                main
+
+.text.TCD0_init_stepper_PWM
+                0x0000000000001cd6       0xc8
+ .text.TCD0_init_stepper_PWM
+                0x0000000000001cd6       0xc8 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+                0x0000000000001cd6                TCD0_init_stepper_PWM
+
+.text.I2C_address
+                0x0000000000001d9e       0xb6
+ .text.I2C_address
+                0x0000000000001d9e       0xb6 .ca/build/Config_B/production/i2c.o
+                0x0000000000001d9e                I2C_address
+
+.text.UART_VerifyCRC
+                0x0000000000001e54       0xa6
+ .text.UART_VerifyCRC
+                0x0000000000001e54       0xa6 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+                0x0000000000001e54                UART_VerifyCRC
+
+.text.libgcc.div
+                0x0000000000001efa       0xa2
+ .text.libgcc.div
+                0x0000000000001efa       0xa2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmod64.o)
+                0x0000000000001efa                __udivmod64
+
+.text.libgcc.mul
+                0x0000000000001f9c       0xa0
+ .text.libgcc.mul
+                0x0000000000001f9c       0xa0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3.o)
+                0x0000000000001f9c                __muldi3
+
+.text.I2C_write
+                0x000000000000203c       0x9a
+ .text.I2C_write
+                0x000000000000203c       0x9a .ca/build/Config_B/production/i2c.o
+                0x000000000000203c                I2C_write
+
+.text.fputc     0x00000000000020d6       0x98
+ .text.fputc    0x00000000000020d6       0x98 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(fputc.o)
+                0x00000000000020d6                fputc
+                0x00000000000020d6                putc
+
+.text.TopDataParser
+                0x000000000000216e       0x96
+ .text.TopDataParser
+                0x000000000000216e       0x96 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+                0x000000000000216e                TopDataParser
+
+.text.__pop_ptr
+                0x0000000000002204       0x92
+ .text.__pop_ptr
+                0x0000000000002204       0x92 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x0000000000002204                __pop_ptr
+
+.text.vsnprintf
+                0x0000000000002296       0x84
+ .text.vsnprintf
+                0x0000000000002296       0x84 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vsnprintf.o)
+                0x0000000000002296                vsnprintf
+
+.text.__fmt_o   0x000000000000231a       0x80
+ .text.__fmt_o  0x000000000000231a       0x80 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x000000000000231a                __fmt_o
+
+.text.I2C_stop  0x000000000000239a       0x76
+ .text.I2C_stop
+                0x000000000000239a       0x76 .ca/build/Config_B/production/i2c.o
+                0x000000000000239a                I2C_stop
+
+.text.WS_RequestParser
+                0x0000000000002410       0x76
+ .text.WS_RequestParser
+                0x0000000000002410       0x76 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+                0x0000000000002410                WS_RequestParser
+
+.text.__pad     0x0000000000002486       0x72
+ .text.__pad    0x0000000000002486       0x72 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
+                0x0000000000002486                __pad
+
+.text           0x00000000000024f8       0x70
+ .text          0x00000000000024f8       0x70 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_floatsisf.o
+                0x00000000000024f8                __floatunsisf
+                0x00000000000024fc                __floatsisf
+
+.text.GPIO_init
+                0x0000000000002568       0x68
+ .text.GPIO_init
+                0x0000000000002568       0x68 .ca/build/Config_B/production/GPIO.o
+                0x0000000000002568                GPIO_init
+
+.text.__printf_core
+                0x00000000000025d0       0x68
+ .text.__printf_core
+                0x00000000000025d0       0x68 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
+                0x00000000000025d0                __printf_core
+
+.text.screen_draw_char
+                0x0000000000002638       0x62
+ .text.screen_draw_char
+                0x0000000000002638       0x62 .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+                0x0000000000002638                screen_draw_char
+
+.text.__fmt_u   0x000000000000269a       0x5c
+ .text.__fmt_u  0x000000000000269a       0x5c .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x000000000000269a                __fmt_u
+
+.text.Motor_SetEnable
+                0x00000000000026f6       0x5c
+ .text.Motor_SetEnable
+                0x00000000000026f6       0x5c .ca/build/Config_B/production/motors.o
+                0x00000000000026f6                Motor_SetEnable
+
+.text           0x0000000000002752       0x54
+ .text          0x0000000000002752       0x54 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_fixunssfsi.o
+                0x0000000000002752                __fixunssfsi
+
+.text.__fmt_s   0x00000000000027a6       0x54
+ .text.__fmt_s  0x00000000000027a6       0x54 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_s.o)
+                0x00000000000027a6                __fmt_s
+                0x00000000000027a6                __fmt_0_needed
+                0x00000000000027a6                __fmt_s_needed
+
+.text.read_prec_or_width
+                0x00000000000027fa       0x52
+ .text.read_prec_or_width
+                0x00000000000027fa       0x52 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+
+.text.fast_atoi_hex
+                0x000000000000284c       0x52
+ .text.fast_atoi_hex
+                0x000000000000284c       0x52 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+                0x000000000000284c                fast_atoi_hex
+
+.text.RTC_ON    0x000000000000289e       0x50
+ .text.RTC_ON   0x000000000000289e       0x50 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+                0x000000000000289e                RTC_ON
+
+.text           0x00000000000028ee       0x48
+ .text          0x00000000000028ee       0x48 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_cmp.o)
+                0x00000000000028ee                __fp_cmp
+
+.text.Motor_SetDir
+                0x0000000000002936       0x46
+ .text.Motor_SetDir
+                0x0000000000002936       0x46 .ca/build/Config_B/production/motors.o
+                0x0000000000002936                Motor_SetDir
+
+.text           0x000000000000297c       0x44
+ .text          0x000000000000297c       0x44 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_split3.o)
+                0x000000000000297c                __fp_split3
+                0x000000000000298c                __fp_splitA
+
+.text.libgcc.div
+                0x00000000000029c0       0x44
+ .text.libgcc.div
+                0x00000000000029c0       0x44 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodsi4.o)
+                0x00000000000029c0                __udivmodsi4
+
+.text.screen_write_text
+                0x0000000000002a04       0x42
+ .text.screen_write_text
+                0x0000000000002a04       0x42 .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+                0x0000000000002a04                screen_write_text
+
+.text.calculate_start_pixel
+                0x0000000000002a46       0x42
+ .text.calculate_start_pixel
+                0x0000000000002a46       0x42 .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+                0x0000000000002a46                calculate_start_pixel
+
+.text.TCA0_init_linear_PWM
+                0x0000000000002a88       0x40
+ .text.TCA0_init_linear_PWM
+                0x0000000000002a88       0x40 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+                0x0000000000002a88                TCA0_init_linear_PWM
+
+.text.__fmt_state
+                0x0000000000002ac8       0x40
+ .text.__fmt_state
+                0x0000000000002ac8       0x40 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
+                0x0000000000002ac8                __fmt_state
+
+.text.__pop_float
+                0x0000000000002b08       0x40
+ .text.__pop_float
+                0x0000000000002b08       0x40 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_float.o)
+                0x0000000000002b08                __pop_float_needed
+                0x0000000000002b08                __pop_float
+
+.text.strncmp   0x0000000000002b48       0x3e
+ .text.strncmp  0x0000000000002b48       0x3e c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strncmp.o)
+                0x0000000000002b48                strncmp
+
+.text.screen_draw_text
+                0x0000000000002b86       0x3c
+ .text.screen_draw_text
+                0x0000000000002b86       0x3c .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+                0x0000000000002b86                screen_draw_text
+
+.text.screen_write_formatted_text
+                0x0000000000002bc2       0x3c
+ .text.screen_write_formatted_text
+                0x0000000000002bc2       0x3c .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+                0x0000000000002bc2                screen_write_formatted_text
+
+.text.libgcc.builtins
+                0x0000000000002bfe       0x3c
+ .text.libgcc.builtins
+                0x0000000000002bfe       0x3c c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_ashrdi3.o)
+                0x0000000000002bfe                __ashrdi3
+                0x0000000000002c02                __lshrdi3
+
+.text.__out     0x0000000000002c3a       0x3a
+ .text.__out    0x0000000000002c3a       0x3a c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
+                0x0000000000002c3a                __out
+
+.__pa__0_e      0x0000000000002c74       0x38
+ .__pa__0_e     0x0000000000002c74       0x38 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+                0x0000000000002c74                __pa__0_e
+
+.text.screen_clear
+                0x0000000000002cac       0x38
+ .text.screen_clear
+                0x0000000000002cac       0x38 .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+                0x0000000000002cac                screen_clear
+
+.text.TCB0_ON   0x0000000000002ce4       0x34
+ .text.TCB0_ON  0x0000000000002ce4       0x34 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+                0x0000000000002ce4                TCB0_ON
+
+.text.TCB1_ON   0x0000000000002d18       0x34
+ .text.TCB1_ON  0x0000000000002d18       0x34 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+                0x0000000000002d18                TCB1_ON
+
+.text.TCB2_ON   0x0000000000002d4c       0x34
+ .text.TCB2_ON  0x0000000000002d4c       0x34 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+                0x0000000000002d4c                TCB2_ON
+
+.text.libgcc.prologue
+                0x0000000000002d80       0x32
+ .text.libgcc.prologue
+                0x0000000000002d80       0x32 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_prologue.o)
+                0x0000000000002d80                __prologue_saves__
+
+.text.libgcc.prologue
+                0x0000000000002db2       0x30
+ .text.libgcc.prologue
+                0x0000000000002db2       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_epilogue.o)
+                0x0000000000002db2                __epilogue_restores__
+
+.text.vfprintf  0x0000000000002de2       0x30
+ .text.vfprintf
+                0x0000000000002de2       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vfprintf.o)
+                0x0000000000002de2                vfprintf
+
+.text.verify_crc8_cdma2000
+                0x0000000000002e12       0x2a
+ .text.verify_crc8_cdma2000
+                0x0000000000002e12       0x2a .ca/build/Config_B/production/crc8.o
+                0x0000000000002e12                verify_crc8_cdma2000
+
+.text.Stepper_Run
+                0x0000000000002e3c       0x2a
+ .text.Stepper_Run
+                0x0000000000002e3c       0x2a .ca/build/Config_B/production/motors.o
+                0x0000000000002e3c                Stepper_Run
+
+.__pa__0_22     0x0000000000002e66       0x28
+ .__pa__0_22    0x0000000000002e66       0x28 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x0000000000002e66                __pa__0_22
+
+.text.Stepper_Stop
+                0x0000000000002e8e       0x28
+ .text.Stepper_Stop
+                0x0000000000002e8e       0x28 .ca/build/Config_B/production/motors.o
+                0x0000000000002e8e                Stepper_Stop
+
+.text.libgcc.div
+                0x0000000000002eb6       0x28
+ .text.libgcc.div
+                0x0000000000002eb6       0x28 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodhi4.o)
+                0x0000000000002eb6                __udivmodhi4
+
+.text.libgcc.div
+                0x0000000000002ede       0x28
+ .text.libgcc.div
+                0x0000000000002ede       0x28 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_divmodhi4.o)
+                0x0000000000002ede                _div
+                0x0000000000002ede                __divmodhi4
+
+.text.USART0_readChar
+                0x0000000000002f06       0x26
+ .text.USART0_readChar
+                0x0000000000002f06       0x26 .ca/build/Config_B/production/USART.o
+                0x0000000000002f06                USART0_readChar
+
+.text.USART1_readChar
+                0x0000000000002f2c       0x26
+ .text.USART1_readChar
+                0x0000000000002f2c       0x26 .ca/build/Config_B/production/USART.o
+                0x0000000000002f2c                USART1_readChar
+
+.__pa__0_a      0x0000000000002f52       0x24
+ .__pa__0_a     0x0000000000002f52       0x24 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x0000000000002f52                __pa__0_a
+
+.text.Stepper_init
+                0x0000000000002f76       0x24
+ .text.Stepper_init
+                0x0000000000002f76       0x24 .ca/build/Config_B/production/motors.o
+                0x0000000000002f76                Stepper_init
+
+.text.screen_init
+                0x0000000000002f9a       0x24
+ .text.screen_init
+                0x0000000000002f9a       0x24 .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+                0x0000000000002f9a                screen_init
+
+.text.Linear_Run
+                0x0000000000002fbe       0x22
+ .text.Linear_Run
+                0x0000000000002fbe       0x22 .ca/build/Config_B/production/motors.o
+                0x0000000000002fbe                Linear_Run
+
+.text           0x0000000000002fe0       0x22
+ .text          0x0000000000002fe0       0x22 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_round.o)
+                0x0000000000002fe0                __fp_round
+
+.text.Linear_Stop
+                0x0000000000003002       0x20
+ .text.Linear_Stop
+                0x0000000000003002       0x20 .ca/build/Config_B/production/motors.o
+                0x0000000000003002                Linear_Stop
+
+.text.Linear_init
+                0x0000000000003022       0x20
+ .text.Linear_init
+                0x0000000000003022       0x20 .ca/build/Config_B/production/motors.o
+                0x0000000000003022                Linear_init
+
+.text.screen_write_text_aligned
+                0x0000000000003042       0x20
+ .text.screen_write_text_aligned
+                0x0000000000003042       0x20 .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+                0x0000000000003042                screen_write_text_aligned
+
+.text.libgcc    0x0000000000003062       0x20
+ .text.libgcc   0x0000000000003062       0x20 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_negdi2.o)
+                0x0000000000003062                __negdi2
+
+.text.CLOCK_INHF_clock_init
+                0x0000000000003082       0x1e
+ .text.CLOCK_INHF_clock_init
+                0x0000000000003082       0x1e .ca/build/Config_B/production/CLK.o
+                0x0000000000003082                CLOCK_INHF_clock_init
+
+.text.libgcc.mul
+                0x00000000000030a0       0x1e
+ .text.libgcc.mul
+                0x00000000000030a0       0x1e c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_umulhisi3.o)
+                0x00000000000030a0                __umulhisi3
+
+.text.libgcc.div
+                0x00000000000030be       0x1c
+ .text.libgcc.div
+                0x00000000000030be       0x1c c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivdi3.o)
+                0x00000000000030be                __umoddi3
+                0x00000000000030c2                __udivdi3
+                0x00000000000030c4                __udivdi3_umoddi3
+
+.text.strlen    0x00000000000030da       0x1c
+ .text.strlen   0x00000000000030da       0x1c c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strlen.o)
+                0x00000000000030da                strlen
+
+.__pa__0_18     0x00000000000030f6       0x18
+ .__pa__0_18    0x00000000000030f6       0x18 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x00000000000030f6                __pa__0_18
+
+.text.WS_Filter
+                0x000000000000310e       0x18
+ .text.WS_Filter
+                0x000000000000310e       0x18 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+                0x000000000000310e                WS_Filter
+
+.__pa__1_8      0x0000000000003126       0x16
+ .__pa__1_8     0x0000000000003126       0x16 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x0000000000003126                __pa__1_8
+
+.__pa__0_15     0x000000000000313c       0x16
+ .__pa__0_15    0x000000000000313c       0x16 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o
+                0x000000000000313c                __pa__0_15
+
+.text.RTC_Checker
+                0x0000000000003152       0x16
+ .text.RTC_Checker
+                0x0000000000003152       0x16 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+                0x0000000000003152                RTC_Checker
+
+.text.TCB0_Checker
+                0x0000000000003168       0x16
+ .text.TCB0_Checker
+                0x0000000000003168       0x16 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+                0x0000000000003168                TCB0_Checker
+
+.text.TCB1_Checker
+                0x000000000000317e       0x16
+ .text.TCB1_Checker
+                0x000000000000317e       0x16 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+                0x000000000000317e                TCB1_Checker
+
+.text.TCB2_Checker
+                0x0000000000003194       0x16
+ .text.TCB2_Checker
+                0x0000000000003194       0x16 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+                0x0000000000003194                TCB2_Checker
+
+.text.screen_command
+                0x00000000000031aa       0x16
+ .text.screen_command
+                0x00000000000031aa       0x16 .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+                0x00000000000031aa                screen_command
+
+.text.screen_data
+                0x00000000000031c0       0x16
+ .text.screen_data
+                0x00000000000031c0       0x16 .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+                0x00000000000031c0                screen_data
+
+.text.exit      0x00000000000031d6       0x16
+ .text.exit     0x00000000000031d6       0x16 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(exit.o)
+                0x00000000000031d6                exit
+
+.__pa__1_0      0x00000000000031ec       0x14
+ .__pa__1_0     0x00000000000031ec       0x14 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x00000000000031ec                __pa__1_0
+
+.__pa__0_12     0x0000000000003200       0x14
+ .__pa__0_12    0x0000000000003200       0x14 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o
+                0x0000000000003200                __pa__0_12
+
+.text.RTC_OFF   0x0000000000003214       0x14
+ .text.RTC_OFF  0x0000000000003214       0x14 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+                0x0000000000003214                RTC_OFF
+
+.text.I2C_init  0x0000000000003228       0x14
+ .text.I2C_init
+                0x0000000000003228       0x14 .ca/build/Config_B/production/i2c.o
+                0x0000000000003228                I2C_init
+
+.__pa__0_11     0x000000000000323c       0x12
+ .__pa__0_11    0x000000000000323c       0x12 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x000000000000323c                __pa__0_11
+
+.__pa__0_26     0x000000000000324e       0x12
+ .__pa__0_26    0x000000000000324e       0x12 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x000000000000324e                __pa__0_26
+
+.__pa__0_1c     0x0000000000003260       0x12
+ .__pa__0_1c    0x0000000000003260       0x12 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_a.o
+                0x0000000000003260                __pa__0_1c
+
+.__pa__0_d      0x0000000000003272       0x12
+ .__pa__0_d     0x0000000000003272       0x12 .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+                0x0000000000003272                __pa__0_d
+
+.text.libgcc.mul
+                0x0000000000003284       0x12
+ .text.libgcc.mul
+                0x0000000000003284       0x12 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3_6.o)
+                0x0000000000003284                __muldi3_6
+
+.text.libgcc    0x0000000000003296       0x12
+ .text.libgcc   0x0000000000003296       0x12 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_cmpdi2_with_0.o)
+                0x0000000000003296                __cmpdi2_with_0
+
+.text.toupper   0x00000000000032a8       0x12
+ .text.toupper  0x00000000000032a8       0x12 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(toupper.o)
+                0x00000000000032a8                toupper
+
+.text.memset    0x00000000000032ba       0x12
+ .text.memset   0x00000000000032ba       0x12 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(memset.o)
+                0x00000000000032ba                memset
+
+.__pa__0_13     0x00000000000032cc       0x10
+ .__pa__0_13    0x00000000000032cc       0x10 .ca/dist/Config_B/production/__pa_temp_19976/libm_a_fixunssfsi.o
+                0x00000000000032cc                __pa__0_13
+
+.__pa__0_2      0x00000000000032dc       0x10
+ .__pa__0_2     0x00000000000032dc       0x10 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x00000000000032dc                __pa__0_2
+
+.__pa__0_20     0x00000000000032ec       0x10
+ .__pa__0_20    0x00000000000032ec       0x10 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x00000000000032ec                __pa__0_20
+
+.__pa__1_1      0x00000000000032fc       0x10
+ .__pa__1_1     0x00000000000032fc       0x10 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x00000000000032fc                __pa__1_1
+
+.__pa__1_5      0x000000000000330c       0x10
+ .__pa__1_5     0x000000000000330c       0x10 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x000000000000330c                __pa__1_5
+
+.text.Read_Stepper_PEND
+                0x000000000000331c       0x10
+ .text.Read_Stepper_PEND
+                0x000000000000331c       0x10 .ca/build/Config_B/production/motors.o
+                0x000000000000331c                Read_Stepper_PEND
+
+.text.strcpy    0x000000000000332c       0x10
+ .text.strcpy   0x000000000000332c       0x10 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strcpy.o)
+                0x000000000000332c                strcpy
+
+.__pa__0_0      0x000000000000333c        0xe
+ .__pa__0_0     0x000000000000333c        0xe .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x000000000000333c                __pa__0_0
+
+.__pa__0_1a     0x000000000000334a        0xe
+ .__pa__0_1a    0x000000000000334a        0xe .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x000000000000334a                __pa__0_1a
+
+.__pa__0_1f     0x0000000000003358        0xe
+ .__pa__0_1f    0x0000000000003358        0xe .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x0000000000003358                __pa__0_1f
+
+.__pa__0_27     0x0000000000003366        0xe
+ .__pa__0_27    0x0000000000003366        0xe .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x0000000000003366                __pa__0_27
+
+.__pa__1_4      0x0000000000003374        0xe
+ .__pa__1_4     0x0000000000003374        0xe .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x0000000000003374                __pa__1_4
+
+.__pa__1_9      0x0000000000003382        0xe
+ .__pa__1_9     0x0000000000003382        0xe .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x0000000000003382                __pa__1_9
+
+.__pa__1_a      0x0000000000003390        0xe
+ .__pa__1_a     0x0000000000003390        0xe .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x0000000000003390                __pa__1_a
+
+.__pa__0_16     0x000000000000339e        0xe
+ .__pa__0_16    0x000000000000339e        0xe .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o
+                0x000000000000339e                __pa__0_16
+
+.__pa__0_5      0x00000000000033ac        0xe
+ .__pa__0_5     0x00000000000033ac        0xe .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_a.o
+                0x00000000000033ac                __pa__0_5
+
+.__pa__0_b      0x00000000000033ba        0xe
+ .__pa__0_b     0x00000000000033ba        0xe .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_a.o
+                0x00000000000033ba                __pa__0_b
+
+.text.Read_Stepper_ALM
+                0x00000000000033c8        0xe
+ .text.Read_Stepper_ALM
+                0x00000000000033c8        0xe .ca/build/Config_B/production/motors.o
+                0x00000000000033c8                Read_Stepper_ALM
+
+.__pa__0_4      0x00000000000033d6        0xe
+ .__pa__0_4     0x00000000000033d6        0xe .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+                0x00000000000033d6                __pa__0_4
+
+.text           0x00000000000033e4        0xe
+ .text          0x00000000000033e4        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(addsf3.o)
+                0x00000000000033e4                __subsf3
+                0x00000000000033e6                __addsf3
+
+.text           0x00000000000033f2        0xe
+ .text          0x00000000000033f2        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fixsfsi.o)
+                0x00000000000033f2                __fixsfsi
+
+.text           0x0000000000003400        0xe
+ .text          0x0000000000003400        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_pscA.o)
+                0x0000000000003400                __fp_pscA
+
+.text           0x000000000000340e        0xe
+ .text          0x000000000000340e        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_pscB.o)
+                0x000000000000340e                __fp_pscB
+
+.text           0x000000000000341c        0xe
+ .text          0x000000000000341c        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_zero.o)
+                0x000000000000341c                __fp_zero
+                0x000000000000341e                __fp_szero
+
+.text.tolower   0x000000000000342a        0xc
+ .text.tolower  0x000000000000342a        0xc .ca/dist/Config_B/production/__pa_temp_19976/libc_a_tolower.o
+                0x000000000000342a                tolower
+
+.__pa__0_1d     0x0000000000003436        0xc
+ .__pa__0_1d    0x0000000000003436        0xc .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x0000000000003436                __pa__0_1d
+
+.__pa__0_23     0x0000000000003442        0xc
+ .__pa__0_23    0x0000000000003442        0xc .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x0000000000003442                __pa__0_23
+
+.text.TCB0_init
+                0x000000000000344e        0xc
+ .text.TCB0_init
+                0x000000000000344e        0xc .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+                0x000000000000344e                TCB0_init
+
+.text.TCB0_OFF  0x000000000000345a        0xc
+ .text.TCB0_OFF
+                0x000000000000345a        0xc .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+                0x000000000000345a                TCB0_OFF
+
+.text.TCB1_init
+                0x0000000000003466        0xc
+ .text.TCB1_init
+                0x0000000000003466        0xc .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+                0x0000000000003466                TCB1_init
+
+.text.TCB1_OFF  0x0000000000003472        0xc
+ .text.TCB1_OFF
+                0x0000000000003472        0xc .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+                0x0000000000003472                TCB1_OFF
+
+.text           0x000000000000347e        0xc
+ .text          0x000000000000347e        0xc c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_inf.o)
+                0x000000000000347e                __fp_inf
+
+.text.avrlibc   0x000000000000348a        0xc
+ .text.avrlibc  0x000000000000348a        0xc C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped\libavr64dd32.a(ccp_write.o)
+                0x000000000000348a                ccp_write_io
+
+.__pa__0_28     0x0000000000003496        0xa
+ .__pa__0_28    0x0000000000003496        0xa .ca/dist/Config_B/production/__pa_temp_19976/libm_a_addsf3x.o
+                0x0000000000003496                __pa__0_28
+
+.__pa__0_10     0x00000000000034a0        0xa
+ .__pa__0_10    0x00000000000034a0        0xa .ca/dist/Config_B/production/__pa_temp_19976/libc_a_tolower.o
+                0x00000000000034a0                __pa__0_10
+
+.__pa__0_1      0x00000000000034aa        0xa
+ .__pa__0_1     0x00000000000034aa        0xa .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x00000000000034aa                __pa__0_1
+
+.__pa__0_24     0x00000000000034b4        0xa
+ .__pa__0_24    0x00000000000034b4        0xa .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x00000000000034b4                __pa__0_24
+
+.__pa__1_7      0x00000000000034be        0xa
+ .__pa__1_7     0x00000000000034be        0xa .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x00000000000034be                __pa__1_7
+
+.__pa__0_6      0x00000000000034c8        0xa
+ .__pa__0_6     0x00000000000034c8        0xa .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o
+                0x00000000000034c8                __pa__0_6
+
+.__pa__0_8      0x00000000000034d2        0xa
+ .__pa__0_8     0x00000000000034d2        0xa .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o
+                0x00000000000034d2                __pa__0_8
+
+.__pa__0_9      0x00000000000034dc        0xa
+ .__pa__0_9     0x00000000000034dc        0xa .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o
+                0x00000000000034dc                __pa__0_9
+
+.__pa__0_c      0x00000000000034e6        0xa
+ .__pa__0_c     0x00000000000034e6        0xa .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o
+                0x00000000000034e6                __pa__0_c
+
+.__pa__0_17     0x00000000000034f0        0xa
+ .__pa__0_17    0x00000000000034f0        0xa .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o
+                0x00000000000034f0                __pa__0_17
+
+.__pa__1_3      0x00000000000034fa        0xa
+ .__pa__1_3     0x00000000000034fa        0xa .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o
+                0x00000000000034fa                __pa__1_3
+
+.__pa__0_14     0x0000000000003504        0xa
+ .__pa__0_14    0x0000000000003504        0xa .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_a.o
+                0x0000000000003504                __pa__0_14
+
+.__pa__0_1b     0x000000000000350e        0xa
+ .__pa__0_1b    0x000000000000350e        0xa .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_a.o
+                0x000000000000350e                __pa__0_1b
+
+.__pa__1_6      0x0000000000003518        0xa
+ .__pa__1_6     0x0000000000003518        0xa .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_a.o
+                0x0000000000003518                __pa__1_6
+
+.text.Read_LinearMotor_EF
+                0x0000000000003522        0xa
+ .text.Read_LinearMotor_EF
+                0x0000000000003522        0xa .ca/build/Config_B/production/motors.o
+                0x0000000000003522                Read_LinearMotor_EF
+
+.text.Stepper_Enable
+                0x000000000000352c        0xa
+ .text.Stepper_Enable
+                0x000000000000352c        0xa .ca/build/Config_B/production/motors.o
+                0x000000000000352c                Stepper_Enable
+
+.text.Linear_Enable
+                0x0000000000003536        0xa
+ .text.Linear_Enable
+                0x0000000000003536        0xa .ca/build/Config_B/production/motors.o
+                0x0000000000003536                Linear_Enable
+
+.text.Stepper_Set_Dir_F
+                0x0000000000003540        0xa
+ .text.Stepper_Set_Dir_F
+                0x0000000000003540        0xa .ca/build/Config_B/production/motors.o
+                0x0000000000003540                Stepper_Set_Dir_F
+
+.text.Stepper_Set_Dir_B
+                0x000000000000354a        0xa
+ .text.Stepper_Set_Dir_B
+                0x000000000000354a        0xa .ca/build/Config_B/production/motors.o
+                0x000000000000354a                Stepper_Set_Dir_B
+
+.text.Linear_Set_Dir_F
+                0x0000000000003554        0xa
+ .text.Linear_Set_Dir_F
+                0x0000000000003554        0xa .ca/build/Config_B/production/motors.o
+                0x0000000000003554                Linear_Set_Dir_F
+
+.text.Linear_Set_Dir_B
+                0x000000000000355e        0xa
+ .text.Linear_Set_Dir_B
+                0x000000000000355e        0xa .ca/build/Config_B/production/motors.o
+                0x000000000000355e                Linear_Set_Dir_B
+
+.__pa__1_2      0x0000000000003568        0xa
+ .__pa__1_2     0x0000000000003568        0xa .ca/dist/Config_B/production/__pa_temp_19976/timers.o
+                0x0000000000003568                __pa__1_2
+
+.__pa__0_3      0x0000000000003572        0xa
+ .__pa__0_3     0x0000000000003572        0xa .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+                0x0000000000003572                __pa__0_3
+
+.text           0x000000000000357c        0xa
+ .text          0x000000000000357c        0xa c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(cmpsf2.o)
+                0x000000000000357c                __nesf2
+                0x000000000000357c                __eqsf2
+                0x000000000000357c                __cmpsf2
+                0x000000000000357c                __ltsf2
+                0x000000000000357c                __lesf2
+
+.text           0x0000000000003586        0xa
+ .text          0x0000000000003586        0xa c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(gesf2.o)
+                0x0000000000003586                __gesf2
+                0x0000000000003586                __gtsf2
+
+.__pa__0_1e     0x0000000000003590        0x8
+ .__pa__0_1e    0x0000000000003590        0x8 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x0000000000003590                __pa__0_1e
+
+.__pa__0_7      0x0000000000003598        0x8
+ .__pa__0_7     0x0000000000003598        0x8 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o
+                0x0000000000003598                __pa__0_7
+
+.text.WS_OnStart
+                0x00000000000035a0        0x8
+ .text.WS_OnStart
+                0x00000000000035a0        0x8 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+                0x00000000000035a0                WS_OnStart
+
+.text.WS_OnEnd  0x00000000000035a8        0x8
+ .text.WS_OnEnd
+                0x00000000000035a8        0x8 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+                0x00000000000035a8                WS_OnEnd
+
+.__pa__0_f      0x00000000000035b0        0x8
+ .__pa__0_f     0x00000000000035b0        0x8 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+                0x00000000000035b0                __pa__0_f
+
+.text           0x00000000000035b8        0x8
+ .text          0x00000000000035b8        0x8 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(divsf3.o)
+                0x00000000000035b8                __divsf3
+
+.text           0x00000000000035c0        0x8
+ .text          0x00000000000035c0        0x8 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(mulsf3.o)
+                0x00000000000035c0                __mulsf3
+
+.__pa__0_19     0x00000000000035c8        0x6
+ .__pa__0_19    0x00000000000035c8        0x6 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x00000000000035c8                __pa__0_19
+
+.__pa__0_21     0x00000000000035ce        0x6
+ .__pa__0_21    0x00000000000035ce        0x6 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x00000000000035ce                __pa__0_21
+
+.__pa__0_25     0x00000000000035d4        0x6
+ .__pa__0_25    0x00000000000035d4        0x6 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+                0x00000000000035d4                __pa__0_25
+
+.text           0x00000000000035da        0x6
+ .text          0x00000000000035da        0x6 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_nan.o)
+                0x00000000000035da                __fp_nan
+
+.text           0x00000000000035e0        0x4
+ .text          0x00000000000035e0        0x4 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
+                0x00000000000035e0                __vector_22
+                0x00000000000035e0                __vector_28
+                0x00000000000035e0                __vector_1
+                0x00000000000035e0                __vector_32
+                0x00000000000035e0                __vector_34
+                0x00000000000035e0                __vector_24
+                0x00000000000035e0                __vector_12
+                0x00000000000035e0                __bad_interrupt
+                0x00000000000035e0                __vector_6
+                0x00000000000035e0                __vector_31
+                0x00000000000035e0                __vector_35
+                0x00000000000035e0                __vector_3
+                0x00000000000035e0                __vector_23
+                0x00000000000035e0                __vector_30
+                0x00000000000035e0                __vector_25
+                0x00000000000035e0                __vector_11
+                0x00000000000035e0                __vector_13
+                0x00000000000035e0                __vector_17
+                0x00000000000035e0                __vector_19
+                0x00000000000035e0                __vector_7
+                0x00000000000035e0                __vector_27
+                0x00000000000035e0                __vector_5
+                0x00000000000035e0                __vector_33
+                0x00000000000035e0                __vector_4
+                0x00000000000035e0                __vector_9
+                0x00000000000035e0                __vector_2
+                0x00000000000035e0                __vector_21
+                0x00000000000035e0                __vector_15
+                0x00000000000035e0                __vector_29
+                0x00000000000035e0                __vector_8
+                0x00000000000035e0                __vector_26
+                0x00000000000035e0                __vector_14
+                0x00000000000035e0                __vector_10
+                0x00000000000035e0                __vector_16
+                0x00000000000035e0                __vector_18
+                0x00000000000035e0                __vector_20
+
+.text.Top_Filter
+                0x00000000000035e4        0x4
+ .text.Top_Filter
+                0x00000000000035e4        0x4 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+                0x00000000000035e4                Top_Filter
+
+.text._Exit     0x00000000000035e8        0x4
+ .text._Exit    0x00000000000035e8        0x4 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(_Exit.o)
+                0x00000000000035e8                _Exit
+
+.text.__dummy_fini
+                0x00000000000035ec        0x2
+ .text.__dummy_fini
+                0x00000000000035ec        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(exit.o)
+                0x00000000000035ec                _fini
+
+.text.__dummy_funcs_on_exit
+                0x00000000000035ee        0x2
+ .text.__dummy_funcs_on_exit
+                0x00000000000035ee        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(exit.o)
+                0x00000000000035ee                __funcs_on_exit
+
+.text.__dummy_simulator_exit
+                0x00000000000035f0        0x2
+ .text.__dummy_simulator_exit
+                0x00000000000035f0        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(exit.o)
+                0x00000000000035f0                __simulator_exit
+
+.data.font      0x0000000000806002      0x325 load address 0x00000000000035f2
+ .data.font     0x0000000000806002      0x325 .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+                0x0000000000806002                font
+
+.data.linear    0x0000000000806327       0x25 load address 0x0000000000003917
+ .data.linear   0x0000000000806327       0x25 .ca/build/Config_B/production/motors.o
+                0x0000000000806327                linear
+
+.data.stepper   0x000000000080634c       0x25 load address 0x000000000000393c
+ .data.stepper  0x000000000080634c       0x25 .ca/build/Config_B/production/motors.o
+                0x000000000080634c                stepper
+
+.data.ssd1306Commands
+                0x0000000000806371       0x1a load address 0x0000000000003961
+ .data.ssd1306Commands
+                0x0000000000806371       0x1a .ca/dist/Config_B/production/__pa_temp_19976/SSD1306.o
+                0x0000000000806371                ssd1306Commands
+
+.rodata.state_table
+                0x000000000080638b       0x16 load address 0x000000000000397b
+ .rodata.state_table
+                0x000000000080638b       0x16 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
+
+.data.weather_station
+                0x00000000008063a1       0x15 load address 0x0000000000003991
+ .data.weather_station
+                0x00000000008063a1       0x15 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+                0x00000000008063a1                weather_station
+
+.data.top_controller
+                0x00000000008063b6       0x15 load address 0x00000000000039a6
+ .data.top_controller
+                0x00000000008063b6       0x15 .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+                0x00000000008063b6                top_controller
+
+.rodata         0x00000000008063dc       0x10 load address 0x00000000000039bb
+ .rodata        0x00000000008063dc       0x10 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_fp.o
+
+.rodata         0x00000000008063ec       0x10 load address 0x00000000000039cb
+ .rodata        0x00000000008063ec       0x10 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___fmt_a.o
+
+.data.sensor_data
+                0x000000000080640c        0xc load address 0x00000000000039db
+ .data.sensor_data
+                0x000000000080640c        0xc .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+                0x000000000080640c                sensor_data
+
+.data.ws_data   0x0000000000806418        0xb load address 0x00000000000039e7
+ .data.ws_data  0x0000000000806418        0xb .ca/dist/Config_B/production/__pa_temp_19976/Communication.o
+                0x0000000000806418                ws_data
+
+.rodata.nuls.2781
+                0x000000000080642a        0x7 load address 0x00000000000039f2
+ .rodata.nuls.2781
+                0x000000000080642a        0x7 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_s.o)
+
+.rodata.nilstr.3022
+                0x0000000000806431        0x6 load address 0x00000000000039f9
+ .rodata.nilstr.3022
+                0x0000000000806431        0x6 .ca/dist/Config_B/production/__pa_temp_19976/libc_a___printf_64bit_arg_support.o
+
+.data.I2C       0x0000000000806437        0x5 load address 0x00000000000039ff
+ .data.I2C      0x0000000000806437        0x5 .ca/build/Config_B/production/i2c.o
+                0x0000000000806437                I2C

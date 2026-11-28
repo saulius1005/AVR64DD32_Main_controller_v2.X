@@ -50,6 +50,7 @@ typedef struct { //calback for both motors are the same
 } motor_callbacks_t;
 
 typedef struct {
+    MotorType_t type;
     uint16_t wait_time;    
     MotorEnablingState_t enstate;
     ChangeDirState_t dirstate;

@@ -92,6 +92,7 @@ bool Top_Filter(char *cmd);
 bool WS_Filter(char *cmd);
 void WS_OnStart(void);
 void WS_OnEnd(void);
+void UART_Receive(uart_receiver_t *uart);
 
 
 #ifdef	__cplusplus

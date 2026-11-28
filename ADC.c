@@ -35,8 +35,8 @@ void ADC_read_all(){ // all measurements should take: 97.75kHz / ((7*16) + (0.62
     }
     
     //Joystick calculations
-    ADC0_sensors[JX_ch]->out = (int16_t)(ADC0_sensors[JX_ch]->result - 2048) * Joystick_steps;//12bit ad middle is 2048. How many of one direction swing had different options for actions 4096/819 = 5 of full range 2 for right, one neutral, and 2 for left
-    ADC0_sensors[JY_ch]->out = (int16_t)(ADC0_sensors[JY_ch]->result - 2048) * Joystick_steps;//same for y axis 2 top, 1 in middle neutral, and 2 for bottom 
+    /*ADC0_sensors[JX_ch]->out*/Joystick.X_Axis = (int16_t)(ADC0_sensors[JX_ch]->result - 2048) * Joystick_steps;//12bit ad middle is 2048. How many of one direction swing had different options for actions 4096/819 = 5 of full range 2 for right, one neutral, and 2 for left
+    /*ADC0_sensors[JY_ch]->out*/Joystick.Y_Axis = (int16_t)(ADC0_sensors[JY_ch]->result - 2048) * Joystick_steps;//same for y axis 2 top, 1 in middle neutral, and 2 for bottom 
     
     //Motors voltage calculations
     ADC0_sensors[SU_ch]->out = ((double)ADC0_sensors[SU_ch]->result * 0.1775) + 0.5; //AMC1131 full range is 2.0V, so 4000ADC (2V at ref 2.048V) meaning 71V(710k) (stepper) and if we want use one digit after point, interpretate it as 4000 == 710, then 710/4000 = 0.1775. EXMP adc reads 3000 * 0.1775 = 532,5 + 0.5 = 533 or 53.3V

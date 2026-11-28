@@ -9,6 +9,7 @@
 #define	JOYSTICKVAR_H
 
 #include "Joystick.h"
+#include "ADC.h"
 
 
 #ifdef	__cplusplus
@@ -18,6 +19,9 @@ extern "C" {
 ADCJoy_t Joystick = {
     .X_Axis = 0,
     .Y_Axis = 0,
+    .Button = false,
+    .LastState = false,
+    .LatchSwitch =false
 };
 
 

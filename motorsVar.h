@@ -8,15 +8,12 @@
 #ifndef MOTORSVAR_H
 #define	MOTORSVAR_H
 
-#include "motors.h"
-#include "timers.h"
-
-
 #ifdef	__cplusplus
 extern "C" {
 #endif
 
 both_motor_t stepper = {
+    .type = MOTOR_STEPPER,
     .wait_time = 300, //200ms at least according to datasheet
     .enstate = EN_SET,
     .dirstate = DIR_SET,
@@ -48,6 +45,7 @@ both_motor_t stepper = {
 };
 
 both_motor_t linear = {
+    .type = MOTOR_LINEAR,
     .wait_time = 5000, //5ms
     .enstate = EN_SET,
     .dirstate = DIR_SET,

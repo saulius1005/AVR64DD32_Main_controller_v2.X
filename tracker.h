@@ -14,6 +14,10 @@ extern "C" {
     
 #define POSITION_TOLERANCE 20 // 0.20 degree near to target is "good enough"
 #define WAKEUP_THRESHOLD 100 // 1.00 degree. Change angle if current angle is above this
+#define MIN_AZIMUTH 4400 //44.00
+#define MAX_AZIMUTH 31600 //316.00
+#define MIN_ELEVATION 500 //5.00
+#define MAX_ELEVATION 6000 //60.00   
 
 typedef enum {    
     T_SLEEP = 0,
@@ -35,6 +39,7 @@ typedef struct{
 
 extern tracking_t tracker;
 
+void LatchSwitcher();
 
 #ifdef	__cplusplus
 }
