@@ -24,27 +24,25 @@ typedef enum {
     
 
 typedef struct {
-    ADC_MUXPOS_t channel;
+    ADC_CH_name_t ch_name;
+    ADC_MUXPOS_t adc_channel;
     VREF_REFSEL_t reference;
     uint16_t result;
     uint16_t out;
 } analog_t;
 
-typedef struct{
-    analog_t JX; //Joystick X
-    analog_t JY; //Joystick Y
-    analog_t SU; //Stepper Voltage
-    analog_t SI; //Stepper Current
-    analog_t LU; //Linear Voltage
-    analog_t LI; //Linear Current
-    analog_t MCU;
-}analog_sensors_t;
-
-extern analog_sensors_t AnalogSensors;
-extern analog_t *ADC0_sensors[7]; //same but different
+extern analog_t JX; //Joystick X
+extern analog_t JY; //Joystick Y
+extern analog_t SU; //Stepper Voltage
+extern analog_t SI; //Stepper Current
+extern analog_t LU; //Linear Voltage
+extern analog_t LI; //Linear Current
+extern analog_t MCU;
 
 void ADC0_init(); //adc settings
-void ADC_read_all(); //read all analog voltage channels
+void ADC_read_joystick_XY(); //read all analog voltage channels
+void ADC_read_stepper_UI();
+void ADC_read_linear_UI();
 
 #ifdef	__cplusplus
 }

@@ -7,14 +7,14 @@ void show_window(){
     
     screen_write_formatted_text("---------------------", 1, ALIGN_CENTER);
 
-    screen_write_formatted_text("W.S: crc ", 2, ALIGN_LEFT, weather_station.status);
+    screen_write_formatted_text("W.S: %s ", 2, ALIGN_LEFT, weather_station.status == CRC_ERROR ? "crc" : weather_station.status == TIMEOUT_ERROR ? "tmo" : "   ");
 
-    screen_write_formatted_text(" T.C: noa", 2, ALIGN_RIGHT, top_controller.status);
+    screen_write_formatted_text(" T.C: %s", 2, ALIGN_RIGHT, top_controller.status == CRC_ERROR ? "crc" : top_controller.status == TIMEOUT_ERROR ? "tmo" : "   ");
 
     screen_write_formatted_text("---------------------", 3, ALIGN_CENTER);
 
-    screen_write_formatted_text("Am 60V 0A ", 4, ALIGN_LEFT);
-    screen_write_formatted_text(" Em 23V 3A", 4, ALIGN_RIGHT);
+    screen_write_formatted_text("Am %2dV %dA ", 4, ALIGN_LEFT, SU.out / 10, SI.out / 100);
+    screen_write_formatted_text(" Em %2dV %dA", 4, ALIGN_RIGHT, LU.out / 10, LI.out / 100);
 
     screen_write_formatted_text("---------------------", 5, ALIGN_CENTER);
     

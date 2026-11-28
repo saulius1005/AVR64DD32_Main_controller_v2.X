@@ -15,6 +15,7 @@ extern "C" {
 #endif
 
 tracking_t tracker = {
+    .error_code = 0,
     .CurrentAZ = &sensor_data.AZ,
     .CurrentEL = &sensor_data.EL,
     .TargetAZ = &ws_data.AZ,

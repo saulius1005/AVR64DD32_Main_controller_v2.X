@@ -8,6 +8,9 @@
 #ifndef MOTORSVAR_H
 #define	MOTORSVAR_H
 
+#include "motors.h"
+
+
 #ifdef	__cplusplus
 extern "C" {
 #endif
@@ -34,7 +37,8 @@ both_motor_t stepper = {
         .read_position = Read_Stepper_PEND, //not used but still i keep it
         .timer_set = RTC_ON, //use ms timer
         .time_checker = RTC_Checker,
-        .time_stop = RTC_OFF
+        .time_stop = RTC_OFF,
+        .read_UI = ADC_read_stepper_UI
     },
 
     .init = false, //not initialized
@@ -66,7 +70,8 @@ both_motor_t linear = {
         .read_position = NULL, //no position reaching flag function for linear
         .timer_set = TCB1_ON, //use us timer
         .time_checker = TCB1_Checker,
-        .time_stop = TCB1_OFF
+        .time_stop = TCB1_OFF,
+        .read_UI = ADC_read_linear_UI
     },
 
     .init = false,

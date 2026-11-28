@@ -24,9 +24,9 @@ extern "C" {
     
 typedef enum {
     READY = 0,
-    BUSY,
     CRC_ERROR,
-    TIMEOUT_ERROR
+    TIMEOUT_ERROR,
+    BUSY           
 } device_status_t; 
 
 typedef struct {
@@ -86,6 +86,7 @@ extern char ws_buffer[RS485_CMD_LENGTH + 1];
 extern uart_receiver_t top_controller;
 extern uart_receiver_t weather_station;
 
+uint16_t fast_atoi_hex(const char *p, uint8_t digits);
 void TopDataParser(char *buf);
 void WS_RequestParser(char* buf);
 bool Top_Filter(char *cmd);
@@ -93,6 +94,7 @@ bool WS_Filter(char *cmd);
 void WS_OnStart(void);
 void WS_OnEnd(void);
 void UART_Receive(uart_receiver_t *uart);
+void SendAnswerToWeatherStation();
 
 
 #ifdef	__cplusplus

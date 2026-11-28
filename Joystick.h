@@ -24,6 +24,8 @@ typedef struct {
 
 extern ADCJoy_t Joystick; //Joke for nerds "ADC JOY"
 
+void LatchSwitcher();
+
 
 #ifdef	__cplusplus
 }

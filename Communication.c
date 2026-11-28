@@ -50,9 +50,9 @@ void TopDataParser(char *buf){
     sensor_data.PVI         = fast_atoi_hex(&buf[i], 3); i += 3; //11-13
     endSwitches             = fast_atoi_hex(&buf[i], 1);         //14
     
-    sensor_data.ElMin = endSwitches & 0x01;// extracting each end swith value
-	sensor_data.ElMax = endSwitches & 0x02;
-	sensor_data.AzMin = endSwitches & 0x04;
+    sensor_data.ElMin = endSwitches & 0x01;// extracting each end switch value and don't use them at all :D
+	sensor_data.ElMax = endSwitches & 0x02; //elevation already integrated into hardware and cut off power for linear motor
+	sensor_data.AzMin = endSwitches & 0x04; //azimuth wires just hanging around
 	sensor_data.AzMax = endSwitches & 0x08;
     
     top_controller.status = READY; //all ok
@@ -60,7 +60,22 @@ void TopDataParser(char *buf){
 }
 
 void SendAnswerToWeatherStation() {   
-        
+    TX_LED_ON(); //sending answer
+    uint8_t DEVICE_ID_NUMBER = fast_atoi_hex(ws_data.Device_ID, 2);
+	USART_printf(0, "[%02x%04x%04x%03x%03x%02x%03x%03x%03x%03x%02x]\r\n",
+	(uint8_t)DEVICE_ID_NUMBER,
+	(uint16_t)sensor_data.EL,
+	(uint16_t)sensor_data.AZ,
+	(uint16_t)sensor_data.PVU,
+	(uint16_t)sensor_data.PVI,
+	(uint8_t)tracker.error_code, //send back error code instead of endswitches value
+	(uint16_t)SU.out,
+	(uint16_t)abs(SI.out),
+	(uint16_t)LU.out,
+	(uint16_t)abs(LI.out),
+	(uint8_t)crc8_cdma2000_packer()
+	);
+	TX_LED_OFF();   
 }
 
 void WS_RequestParser(char* buf){
@@ -105,7 +120,7 @@ void UART_Receive(uart_receiver_t *uart) {
     uart->status = BUSY; //set flag to busy
     RTC_ON(uart->timeout); //start timer
     
-    while(uart->status) { //do until timeout or...
+    while(uart->status == BUSY) { //do until timeout or...
         char c = uart->callbacks.read_char();
         if(uart->start) { //if start condition
             if(c == uart->end_symbol) { //if received message end symbol

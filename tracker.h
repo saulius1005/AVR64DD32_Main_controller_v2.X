@@ -30,6 +30,7 @@ typedef enum {
     
     
 typedef struct{
+    uint8_t error_code;
     tracking_states_t State;
     uint16_t *CurrentAZ;
     int16_t *CurrentEL;
@@ -39,7 +40,7 @@ typedef struct{
 
 extern tracking_t tracker;
 
-void LatchSwitcher();
+void auto_tracker(both_motor_t *motor);
 
 #ifdef	__cplusplus
 }

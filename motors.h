@@ -47,6 +47,7 @@ typedef struct { //calback for both motors are the same
     void (*timer_set)(uint16_t);
     bool (*time_checker) (void);
     void (*time_stop) (void);
+    void (*read_UI) (void);
 } motor_callbacks_t;
 
 typedef struct {
