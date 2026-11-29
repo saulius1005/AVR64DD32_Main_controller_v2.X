@@ -90,7 +90,7 @@ void auto_tracker(both_motor_t *motor){
 
             ADC_read_joystick_XY(); //Reading Joystick
             LatchSwitcher(); //Reading Joystick button if selected auto or manual mode  ,
-            
+            motor->callbacks.read_UI();
             show_window();//show data //easy ssd1306
             
             if(should_wake_up(motor->type) && !error_found() && !target_out_of_range(motor->type)) //checking if current position +- wakeup in range and no errors found
@@ -107,45 +107,37 @@ void manual_tracker(both_motor_t *motor){
             tracker.State = T_DIR_PREP;
         break;
         case T_DIR_PREP:
-            if (below_wakeup_threshold(motor->type))
+            if ( ((motor->type == MOTOR_STEPPER) && (Joystick.X_Axis > 0)) || ((motor->type == MOTOR_LINEAR) && (Joystick.Y_Axis > 0)))
                 motor->callbacks.dir_forward(); //same. skip if not changed
-            else if (above_wakeup_threshold(motor->type))
+            else if ( ((motor->type == MOTOR_STEPPER) && (Joystick.X_Axis < 0)) || ((motor->type == MOTOR_LINEAR) && (Joystick.Y_Axis < 0)))
                 motor->callbacks.dir_backward();
             tracker.State = T_SPIN;
         break;
         case T_SPIN:
+            if(Joystick.X_Axis != 0 || Joystick.Y_Axis != 0){
             motor->callbacks.run(); //spin little
             motor->callbacks.read_UI();//meanwhile read voltage and current and send last known value before stop
+            }
             tracker.State = T_STOP;
         break;
         case T_STOP: //add dead time in actual spinning. Delay time depends if data from top controller received fast, how fast processed an so on
             motor->callbacks.stop(); //stop after spin                
-            UART_Receive(&top_controller); // Read current position from top controller          
-            if(error_found()) //if error occurs
-               tracker.State = T_DISABLE; 
-            if (within_tolerance(motor->type)){ //if target is reached +- tolerance
-                tracker.State = T_DISABLE;
-            }
-            else
-                tracker.State = T_DIR_PREP; //if not change direction accordingly
+
+            tracker.State = T_DISABLE;
+
         break;
         case T_DISABLE:
             motor->callbacks.disable(); //disable driver
-            SendAnswerToWeatherStation(); //send answer to weather station
             tracker.State = T_SLEEP; //go back to checking target and current positions
         break;        
         case T_SLEEP: //in sleep checking 
-            
-            UART_Receive(&weather_station);// Read target position from weather station
             UART_Receive(&top_controller);// Read current position from top controller
 
             ADC_read_joystick_XY(); //Reading Joystick
             LatchSwitcher(); //Reading Joystick button if selected auto or manual mode  ,
             
             show_window();//show data //easy ssd1306
-            
-            if(should_wake_up(motor->type) && !error_found() && !target_out_of_range(motor->type)) //checking if current position +- wakeup in range and no errors found
-                tracker.State = T_ENABLE; //if above or below enable driver
+            tracker.State = T_ENABLE; //if above or below enable driver
         break;
 
     }      

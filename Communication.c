@@ -47,7 +47,7 @@ void TopDataParser(char *buf){
     sensor_data.EL = fast_atoi_hex(&buf[i], 4); i += 4; //0-3
     sensor_data.AZ   = fast_atoi_hex(&buf[i], 4); i += 4; //4-7
     sensor_data.PVU         = fast_atoi_hex(&buf[i], 3); i += 3; //8-10
-    sensor_data.PVI         = fast_atoi_hex(&buf[i], 3); i += 3; //11-13
+    sensor_data.PVI         = (int16_t)fast_atoi_hex(&buf[i], 3); i += 3; //11-13
     endSwitches             = fast_atoi_hex(&buf[i], 1);         //14
     
     sensor_data.ElMin = endSwitches & 0x01;// extracting each end switch value and don't use them at all :D
