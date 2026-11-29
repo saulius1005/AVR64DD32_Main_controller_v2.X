@@ -18,11 +18,14 @@ int main(void) {
     I2C_init();  
     
     TCB0_init(); //initiate us timer module (I2c timeout)
-    TCB1_init();
+    TCB1_init(); 
+    TCB2_init();
+    
+    wait_TC_boot(); //give time for top controller to boot
     
     screen_init();   
-    screen_clear();
-
+    screen_clear();    
+    
     stepper.callbacks.init();
     linear.callbacks.init();
 

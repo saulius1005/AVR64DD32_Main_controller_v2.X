@@ -11,7 +11,7 @@
 #ifdef	__cplusplus
 extern "C" {
 #endif
-
+    
 void TCA0_init();
 void TCA0_init_linear_PWM(uint16_t freq_hz, uint8_t duty_percent);
 
@@ -36,6 +36,7 @@ void RTC_ON(uint16_t period_ms); //WS, TC, SM, LM timer for ms
 bool RTC_Checker();
 void RTC_OFF();
 
+void wait_TC_boot();
 
 #ifdef	__cplusplus
 }

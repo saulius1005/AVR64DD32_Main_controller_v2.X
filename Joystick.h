@@ -15,11 +15,12 @@ extern "C" {
 #define Joystick_steps 819
     
 typedef struct {
-	int16_t X_Axis;
-	int16_t Y_Axis;
+	int8_t X_Axis;
+	int8_t Y_Axis;
 	bool Button;
     bool LastState;
     bool LatchSwitch;
+    
 } ADCJoy_t;
 
 extern ADCJoy_t Joystick; //Joke for nerds "ADC JOY"

@@ -28,9 +28,9 @@ typedef enum {
     ALIGN_RIGHT  
 } alignment_t;
 
-
 void screen_init();
 void screen_clear();
+void screen_sleep(bool sleep);
 void screen_write_formatted_text(const char *format, uint8_t line, alignment_t alignment, ...);
 
 

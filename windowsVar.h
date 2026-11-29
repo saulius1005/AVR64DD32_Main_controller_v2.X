@@ -12,7 +12,10 @@
 extern "C" {
 #endif
 
-
+sleep_t screen_timer = {
+    .seconds = SLEEP_AFTER, //83min or 4?3?2min when working?
+    .sleep = false
+};
 
 
 #ifdef	__cplusplus

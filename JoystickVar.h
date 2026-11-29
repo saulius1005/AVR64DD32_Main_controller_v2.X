@@ -8,10 +8,6 @@
 #ifndef JOYSTICKVAR_H
 #define	JOYSTICKVAR_H
 
-#include "Joystick.h"
-#include "ADC.h"
-
-
 #ifdef	__cplusplus
 extern "C" {
 #endif
@@ -21,7 +17,7 @@ ADCJoy_t Joystick = {
     .Y_Axis = 0,
     .Button = false,
     .LastState = false,
-    .LatchSwitch =false
+    .LatchSwitch = false
 };
 
 

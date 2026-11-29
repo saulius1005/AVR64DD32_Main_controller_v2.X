@@ -125,3 +125,13 @@ bool TCB2_Checker(){
     }
     return true;
 }
+
+void wait_TC_boot(){
+    TCB2_ON(5000); //5ms
+    uint16_t boot_time = 60; //5*60 = ~300ms
+    while(boot_time){
+        if(!TCB2_Checker())
+            boot_time--;
+    }
+    TCB2_OFF();
+}

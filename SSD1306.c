@@ -25,6 +25,14 @@ void screen_init() {
     I2C_stop();
 }
 
+void screen_sleep(bool sleep){ //true sleep, false //wakeup
+    I2C_address(SSD1306_ADD, I2C_WRITE);
+    for (uint8_t i = 0; i < 4; i++) {
+        I2C_write(sleep ? ssd1306Sleep[i] : ssd1306Wake[i], 0);
+    }
+    I2C_stop();
+}
+
 
 void screen_draw_char(char c) {
     if ((c < 32 || c > 127) && (c != 176) && (c < 192)) {

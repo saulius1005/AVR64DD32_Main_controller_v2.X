@@ -40,6 +40,7 @@ extern analog_t LI; //Linear Current
 extern analog_t MCU;
 
 void ADC0_init(); //adc settings
+void ADC0_read(analog_t *read_device);
 void ADC_read_joystick_XY(); //read all analog voltage channels
 void ADC_read_stepper_UI();
 void ADC_read_linear_UI();

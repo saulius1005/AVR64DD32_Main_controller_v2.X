@@ -6,14 +6,11 @@ bool ReadButton(){
 }
 
 void LatchSwitcher(){
-    
-    Joystick.Button = ReadButton();
-    
-    if(Joystick.Button && !Joystick.LastState){
+    if(ReadButton() && !Joystick.LastState){
         Joystick.LatchSwitch ^= 1;
         Joystick.LastState = true;
     }
-    else if(!Joystick.Button && Joystick.LastState)
+    else if(!ReadButton() && Joystick.LastState)
         Joystick.LastState = false;
 }
 

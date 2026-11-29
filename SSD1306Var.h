@@ -41,6 +41,20 @@ uint8_t ssd1306Commands[26]={
 	0xAF  // Display ON in normal mode
 };
 
+uint8_t ssd1306Sleep[] = {
+    0x00,
+    0xAE,   // Display OFF
+    0x8D,   // Charge Pump setting
+    0x10    // Disable Charge Pump
+};
+
+uint8_t ssd1306Wake[] = {
+    0x00,
+    0x8D,
+    0x14,   // Enable Charge Pump
+    0xAF    // Display ON
+};
+
 uint8_t font[161][5] = {
 	// Pirmasis simbolis ' ' (tarpas)
 	//............................
