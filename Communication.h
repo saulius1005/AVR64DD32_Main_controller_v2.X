@@ -79,7 +79,6 @@ typedef struct {
 extern top_cont_t sensor_data;
 extern ws_t ws_data;
 
-
 extern char top_buffer[TOP_MESSAGE_LENGTH + 1];
 extern char ws_buffer[RS485_CMD_LENGTH + 1];
 

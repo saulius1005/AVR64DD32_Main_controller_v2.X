@@ -25,7 +25,7 @@ bool should_wake_up(MotorType_t type){
     return below_wakeup_threshold(type) || above_wakeup_threshold(type); //target 40, BACKLASH 1, current 38, 39, 40, 41, 42: true, false, false, false, true
 }
 
-bool az_error(){
+bool az_error(){//if az current sensor value reach max or min
     return (*tracker.CurrentAZ < MIN_AZIMUTH) || (*tracker.CurrentAZ > MAX_AZIMUTH);
 }
 
@@ -37,7 +37,7 @@ bool error_found(){ //if any error it will return 1. If no errors return 0
     bool azerror = az_error();
     bool elerror = el_error();
     //only one error
-    tracker.error_code = weather_station.status ? weather_station.status //0- all ok, ws 1-crc, 2-timeout | tp 3-crc, 4-timeout | 5-az min/max | 6-el min max | 7- not used for now
+    tracker.error_code = weather_station.status ? weather_station.status //0- all ok, ws 1-crc, 2-timeout | tc 3-crc, 4-timeout | 5-az min/max | 6-el min max | 7- not used for now
                    : top_controller.status ? top_controller.status + 2
                    : azerror ? 5
                    : elerror ? 6
@@ -89,7 +89,7 @@ void tracker_control(both_motor_t *motor){
             tracker.State = T_SLEEP;
         break;
         case T_SLEEP:
-            if(!Joystick.ModeSelect) UART_Receive(&weather_station);//AUTO MODE additionally reads weather station                          
+            if(!Joystick.ModeSelect) UART_Receive(&weather_station);//auto mode additionally reads weather station                          
             UART_Receive(&top_controller); //in auto and manual read top controller         
             ADC_read_joystick_XY(); //read xy (wake up from sleep in auto mode and controll in manual mode)
             LatchSwitcher();

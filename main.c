@@ -12,14 +12,13 @@
 int main(void) {
     CLOCK_INHF_clock_init();
     GPIO_init();
-    ADC0_init();
-    USART0_init();
-    USART1_init();
-    I2C_init();  
+    ADC0_init(); //SU, SI, LU, LI JX, JY, MCU voltage
+    USART0_init(); //for RS485 weather station
+    USART1_init(); //for top controller USART
+    I2C_init();  //for lcd screen 128x64 ssd1306
     
     TCB0_init(); //initiate us timer module (I2c timeout)
-    TCB1_init(); 
-    TCB2_init();
+    TCB1_init(); //linear motor time delay
     
     wait_TC_boot(); //give time for top controller to boot
     
@@ -28,7 +27,6 @@ int main(void) {
     
     stepper.callbacks.init();
     linear.callbacks.init();
-
 
     while (1) {
         tracker_control(&stepper);
