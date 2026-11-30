@@ -19,7 +19,7 @@ typedef struct {
 	int8_t Y_Axis;
 	bool Button;
     bool LastState;
-    bool LatchSwitch;
+    bool ModeSelect;
     
 } ADCJoy_t;
 

@@ -40,7 +40,7 @@ typedef struct{
 
 extern tracking_t tracker;
 
-void auto_tracker(both_motor_t *motor);
+void tracker_control(both_motor_t *motor);
 
 #ifdef	__cplusplus
 }

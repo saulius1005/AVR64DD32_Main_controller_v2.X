@@ -17,7 +17,7 @@ ADCJoy_t Joystick = {
     .Y_Axis = 0,
     .Button = false,
     .LastState = false,
-    .LatchSwitch = false
+    .ModeSelect = false
 };
 
 

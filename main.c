@@ -31,7 +31,7 @@ int main(void) {
 
 
     while (1) {
-        auto_tracker(&stepper);
-        auto_tracker(&linear);
+        tracker_control(&stepper);
+        tracker_control(&linear);
     }
 }

@@ -7,7 +7,7 @@ bool ReadButton(){
 
 void LatchSwitcher(){
     if(ReadButton() && !Joystick.LastState){
-        Joystick.LatchSwitch ^= 1;
+        Joystick.ModeSelect ^= 1;
         Joystick.LastState = true;
     }
     else if(!ReadButton() && Joystick.LastState)

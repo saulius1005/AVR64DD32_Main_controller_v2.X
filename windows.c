@@ -12,7 +12,7 @@ void screen_saver(){
     static int8_t last_X = 0;
     static int8_t last_Y = 0;
     
-    if((Joystick.LatchSwitch != last_latch) || (Joystick.X_Axis != last_X) || (Joystick.Y_Axis != last_Y)){
+    if((Joystick.ModeSelect != last_latch) || (Joystick.X_Axis != last_X) || (Joystick.Y_Axis != last_Y)){
         screen_timer.seconds = SLEEP_AFTER; //resseting sleep timer every time when use button, or xy analog
         if(screen_timer.sleep){ //if sleeping wake up
             screen_sleep(false);
@@ -24,7 +24,7 @@ void screen_saver(){
         screen_timer.sleep = true;
     }
     
-    last_latch = Joystick.LatchSwitch;
+    last_latch = Joystick.ModeSelect;
     last_X = Joystick.X_Axis;
     last_Y = Joystick.Y_Axis;
 }
@@ -40,7 +40,7 @@ void show_window(){
     
     screen_write_formatted_text("%d", 0, ALIGN_LEFT, screen_timer.seconds); //keeping sleep timer
     
-    screen_write_formatted_text("%s  ID%s", 0, ALIGN_RIGHT, Joystick.LatchSwitch ? "Manual mode": " Auto mode ", ws_data.Device_ID);
+    screen_write_formatted_text("%s  ID%s", 0, ALIGN_RIGHT, Joystick.ModeSelect ? "Manual mode": " Auto mode ", ws_data.Device_ID);
 
     screen_write_formatted_text("Wthr st:", 1, ALIGN_LEFT);   
     screen_write_formatted_text("%s", 1, ALIGN_RIGHT, weather_station.status == CRC_ERROR ? "crc8 err" : weather_station.status == TIMEOUT_ERROR ? "time out" : "normal w");
