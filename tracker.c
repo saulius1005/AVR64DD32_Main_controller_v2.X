@@ -83,7 +83,9 @@ void tracker_control(both_motor_t *motor){
                     LatchSwitcher(); //check if button was pressed when holding any of X or Y (better to use this option if exmpl as emergency stop, when analog stuck not in 0 position)
                     if(*motor->JoysticAxis != 0){
                         motor->callbacks.run();
+                        UART_Receive(&top_controller);
                         motor->callbacks.read_UI();
+                        show_window();
                     }
                     if(*motor->JoysticAxis == 0 || !Joystick.ModeSelect) 
                         motor->TrackerState = T_STOP;                   
@@ -100,21 +102,20 @@ void tracker_control(both_motor_t *motor){
             motor->TrackerState = T_SLEEP;
         break;
         case T_SLEEP:
-            if(!Joystick.ModeSelect) 
-                UART_Receive(&weather_station);//auto mode additionally reads weather station     
-            //if(motor->type == MOTOR_STEPPER ? linear.TrackerState != T_ENABLE : stepper.TrackerState != T_ENABLE) //if other motor is not in tracker enabling state
-                UART_Receive(&top_controller); //in auto and manual read top controller         
-            ADC_read_joystick_XY(); //read xy (wake up from sleep in auto mode and controll in manual mode)
-            LatchSwitcher();
-            motor->callbacks.read_UI();
-            show_window();
+            //if(!Joystick.ModeSelect) 
+            //    UART_Receive(&weather_station);//auto mode additionally reads weather station     
+            //UART_Receive(&top_controller); //in auto and manual read top controller         
+            //ADC_read_joystick_XY(); //read xy (wake up from sleep in auto mode and controll in manual mode)
+            //LatchSwitcher();
+            //motor->callbacks.read_UI();
+            //show_window();
             if(!Joystick.ModeSelect){ //if auto mode
                 if(should_wake_up(motor->type) && !error_found() && !target_out_of_range(motor->type)){ //check if ready to wake up and no errors
                     motor->TrackerState = T_ENABLE;
                 }
             }
             else { // manual mode
-                if(*motor->JoysticAxis < 0) //not enable if xy is at 0 position
+                if(*motor->JoysticAxis != 0) //not enable if xy is at 0 position
                     motor->TrackerState = T_ENABLE; //in manual enable
             }
         break;

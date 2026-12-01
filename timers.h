@@ -12,6 +12,13 @@
 extern "C" {
 #endif
     
+typedef struct{
+    uint16_t set_value;
+    uint16_t mili_seconds_ticks;
+}dummy_timer_t;    
+
+extern dummy_timer_t TCB2_ms;
+    
 void TCA0_init();
 void TCA0_init_linear_PWM(uint16_t freq_hz, uint8_t duty_percent);
 
@@ -32,6 +39,11 @@ bool RTC_Checker();
 void RTC_OFF();
 
 void wait_TC_boot();
+
+void TCB2_init(); 
+void TCB2_ON(uint16_t period_ms);
+void TCB2_OFF();
+bool TCB2_Checker();
 
 #ifdef	__cplusplus
 }

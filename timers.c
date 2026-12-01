@@ -111,3 +111,33 @@ void wait_TC_boot(){
     }
     TCB1_OFF();
 }
+
+void TCB2_init(){
+    TCB2.CTRLA = TCB_CLKSEL_DIV2_gc;   
+    TCB2.CTRLB = TCB_CNTMODE_INT_gc;
+}
+
+void TCB2_OFF(){
+    TCB2.CTRLA &= ~TCB_ENABLE_bm;
+}
+
+void TCB2_ON(uint16_t period_ms){ // not fully true ms counter
+    TCB2_ms.set_value = period_ms; //write ms value
+    uint16_t ticks = (F_CPU / 2UL) / 1000; //set as long as possible (to 1ms at 24Mhz)
+    TCB2.CCMP = ticks;
+    TCB2.CNT = 0;
+    TCB2.CTRLA |=  TCB_ENABLE_bm;
+}
+
+bool TCB2_Checker(){
+    if (TCB2.INTFLAGS & TCB_CAPT_bm){
+        TCB2.INTFLAGS = TCB_CAPT_bm;
+        if(TCB2_ms.mili_seconds_ticks < TCB2_ms.set_value) //count until reach 0
+            TCB2_ms.mili_seconds_ticks++;
+        else{
+            TCB2_ms.mili_seconds_ticks = TCB2_ms.set_value; //if reached set as goal is reached
+            return false;
+        }
+    }       
+    return true;
+}

@@ -841,7 +841,7 @@ END GROUP
 .rela.plt
  *(.rela.plt)
 
-.text           0x0000000000000000      0x120
+.text           0x0000000000000000      0x12c
  *(.vectors)
  .vectors       0x0000000000000000       0x90 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
                 0x0000000000000000                __vector_default
@@ -849,45 +849,45 @@ END GROUP
  *(.vectors)
  *(.progmem.gcc*)
  *(.dinit)
- .dinit         0x0000000000000090       0x29 data_init
-                0x00000000000000ba                . = ALIGN (0x2)
- *fill*         0x00000000000000b9        0x1 
-                0x00000000000000ba                __trampolines_start = .
+ .dinit         0x0000000000000090       0x35 data_init
+                0x00000000000000c6                . = ALIGN (0x2)
+ *fill*         0x00000000000000c5        0x1 
+                0x00000000000000c6                __trampolines_start = .
  *(.trampolines)
- .trampolines   0x00000000000000ba        0x0 linker stubs
+ .trampolines   0x00000000000000c6        0x0 linker stubs
  *(.trampolines*)
-                0x00000000000000ba                __trampolines_end = .
+                0x00000000000000c6                __trampolines_end = .
  *libprintf_flt.a:*(.progmem.data)
  *libc.a:*(.progmem.data)
-                0x00000000000000ba                . = ALIGN (0x2)
+                0x00000000000000c6                . = ALIGN (0x2)
  *(.jumptables)
  *(.jumptables*)
  *(.lowtext)
  *(.lowtext*)
-                0x00000000000000ba                __ctors_start = .
+                0x00000000000000c6                __ctors_start = .
  *(.ctors)
-                0x00000000000000ba                __ctors_end = .
-                0x00000000000000ba                __dtors_start = .
+                0x00000000000000c6                __ctors_end = .
+                0x00000000000000c6                __dtors_start = .
  *(.dtors)
-                0x00000000000000ba                __dtors_end = .
+                0x00000000000000c6                __dtors_end = .
  SORT(*)(.ctors)
  SORT(*)(.dtors)
  *(.init0)
- .init0         0x00000000000000ba        0x0 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
-                0x00000000000000ba                __init
+ .init0         0x00000000000000c6        0x0 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
+                0x00000000000000c6                __init
  *(.init0)
  *(.init1)
- .init1         0x00000000000000ba       0x12 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
+ .init1         0x00000000000000c6       0x12 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
  *(.init1)
  *(.init2)
- .init2         0x00000000000000cc        0xc C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
+ .init2         0x00000000000000d8        0xc C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
  *(.init2)
  *(.init3)
  *(.init3)
  *(.init4)
- .init4         0x00000000000000d8       0x3c c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_copy_data.o)
-                0x00000000000000d8                __do_copy_data
-                0x0000000000000106                __do_clear_bss
+ .init4         0x00000000000000e4       0x3c c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_copy_data.o)
+                0x00000000000000e4                __do_copy_data
+                0x0000000000000112                __do_clear_bss
  *(.init4)
  *(.init5)
  *(.init5)
@@ -898,12 +898,12 @@ END GROUP
  *(.init8)
  *(.init8)
  *(.init9)
- .init9         0x0000000000000114        0x8 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
+ .init9         0x0000000000000120        0x8 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
  *(.init9)
-                0x000000000000011c                . = ALIGN (0x2)
+                0x0000000000000128                . = ALIGN (0x2)
  *(.fini9)
- .fini9         0x000000000000011c        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_exit.o)
-                0x000000000000011c                _exit
+ .fini9         0x0000000000000128        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_exit.o)
+                0x0000000000000128                _exit
  *(.fini9)
  *(.fini8)
  *(.fini8)
@@ -922,11 +922,11 @@ END GROUP
  *(.fini1)
  *(.fini1)
  *(.fini0)
- .fini0         0x000000000000011c        0x4 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_exit.o)
+ .fini0         0x0000000000000128        0x4 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_exit.o)
  *(.fini0)
-                0x0000000000000120                _etext = .
+                0x000000000000012c                _etext = .
 
-.data           0x0000000000806000        0x0 load address 0x0000000000000120
+.data           0x0000000000806000        0x0 load address 0x000000000000012c
                 [!provide]                        PROVIDE (__data_start, .)
  *(.gnu.linkonce.d*)
  *(.gnu.linkonce.r*)
@@ -940,8 +940,8 @@ END GROUP
  COMMON         0x0000000000806000        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(errno.o)
                 0x0000000000806000                __errno_val
                 [!provide]                        PROVIDE (__bss_end, .)
-                0x0000000000000120                __data_load_start = LOADADDR (.data)
-                0x0000000000000120                __data_load_end = (__data_load_start + SIZEOF (.data))
+                0x000000000000012c                __data_load_start = LOADADDR (.data)
+                0x000000000000012c                __data_load_end = (__data_load_start + SIZEOF (.data))
 
 .noinit         0x0000000000806002        0x0
                 [!provide]                        PROVIDE (__noinit_start, .)
@@ -1229,7 +1229,7 @@ END GROUP
 .debug_sfnames
  *(.debug_sfnames)
 
-.debug_aranges  0x0000000000000000      0x480
+.debug_aranges  0x0000000000000000      0x4a0
  *(.debug_aranges)
  .debug_aranges
                 0x0000000000000000       0x20 build/default/production/main.o
@@ -1246,83 +1246,83 @@ END GROUP
  .debug_aranges
                 0x0000000000000138       0xb0 build/default/production/motors.o
  .debug_aranges
-                0x00000000000001e8       0x88 build/default/production/timers.o
+                0x00000000000001e8       0xa8 build/default/production/timers.o
  .debug_aranges
-                0x0000000000000270       0x28 build/default/production/Joystick.o
+                0x0000000000000290       0x28 build/default/production/Joystick.o
  .debug_aranges
-                0x0000000000000298       0x48 build/default/production/i2c.o
+                0x00000000000002b8       0x48 build/default/production/i2c.o
  .debug_aranges
-                0x00000000000002e0       0x78 build/default/production/SSD1306.o
+                0x0000000000000300       0x78 build/default/production/SSD1306.o
  .debug_aranges
-                0x0000000000000358       0x30 build/default/production/windows.o
+                0x0000000000000378       0x30 build/default/production/windows.o
  .debug_aranges
-                0x0000000000000388       0x68 build/default/production/Communication.o
+                0x00000000000003a8       0x68 build/default/production/Communication.o
  .debug_aranges
-                0x00000000000003f0       0x70 build/default/production/tracker.o
+                0x0000000000000410       0x70 build/default/production/tracker.o
  .debug_aranges
-                0x0000000000000460       0x20 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped\libavr64dd32.a(ccp_write.o)
+                0x0000000000000480       0x20 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped\libavr64dd32.a(ccp_write.o)
 
 .debug_pubnames
  *(.debug_pubnames)
 
-.debug_info     0x0000000000000000    0x54e3f
+.debug_info     0x0000000000000000    0x5c343
  *(.debug_info .gnu.linkonce.wi.*)
  .debug_info    0x0000000000000000     0x2057 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
- .debug_info    0x0000000000002057     0x7c2f build/default/production/main.o
- .debug_info    0x0000000000009c86      0x7d9 build/default/production/CLK.o
- .debug_info    0x000000000000a45f     0x7c5b build/default/production/crc8.o
- .debug_info    0x00000000000120ba      0xbbf build/default/production/USART.o
- .debug_info    0x0000000000012c79      0x8f0 build/default/production/GPIO.o
- .debug_info    0x0000000000013569     0x8248 build/default/production/ADC.o
- .debug_info    0x000000000001b7b1     0x88e2 build/default/production/motors.o
- .debug_info    0x0000000000024093     0x1af6 build/default/production/timers.o
- .debug_info    0x0000000000025b89     0x7712 build/default/production/Joystick.o
- .debug_info    0x000000000002d29b     0x7ac3 build/default/production/i2c.o
- .debug_info    0x0000000000034d5e     0x7c79 build/default/production/SSD1306.o
- .debug_info    0x000000000003c9d7     0x7d9e build/default/production/windows.o
- .debug_info    0x0000000000044775     0x846a build/default/production/Communication.o
- .debug_info    0x000000000004cbdf     0x819c build/default/production/tracker.o
- .debug_info    0x0000000000054d7b       0xc4 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped\libavr64dd32.a(ccp_write.o)
+ .debug_info    0x0000000000002057     0x7efc build/default/production/main.o
+ .debug_info    0x0000000000009f53      0x7d9 build/default/production/CLK.o
+ .debug_info    0x000000000000a72c     0x7c5b build/default/production/crc8.o
+ .debug_info    0x0000000000012387      0xbbf build/default/production/USART.o
+ .debug_info    0x0000000000012f46      0x8f0 build/default/production/GPIO.o
+ .debug_info    0x0000000000013836     0x8248 build/default/production/ADC.o
+ .debug_info    0x000000000001ba7e     0x88e2 build/default/production/motors.o
+ .debug_info    0x0000000000024360     0x8d69 build/default/production/timers.o
+ .debug_info    0x000000000002d0c9     0x7712 build/default/production/Joystick.o
+ .debug_info    0x00000000000347db     0x7ac3 build/default/production/i2c.o
+ .debug_info    0x000000000003c29e     0x7c79 build/default/production/SSD1306.o
+ .debug_info    0x0000000000043f17     0x7d9e build/default/production/windows.o
+ .debug_info    0x000000000004bcb5     0x846a build/default/production/Communication.o
+ .debug_info    0x000000000005411f     0x8160 build/default/production/tracker.o
+ .debug_info    0x000000000005c27f       0xc4 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped\libavr64dd32.a(ccp_write.o)
 
-.debug_abbrev   0x0000000000000000     0x34c5
+.debug_abbrev   0x0000000000000000     0x3524
  *(.debug_abbrev)
  .debug_abbrev  0x0000000000000000     0x1ea0 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
- .debug_abbrev  0x0000000000001ea0      0x156 build/default/production/main.o
- .debug_abbrev  0x0000000000001ff6       0xda build/default/production/CLK.o
- .debug_abbrev  0x00000000000020d0      0x17c build/default/production/crc8.o
- .debug_abbrev  0x000000000000224c      0x218 build/default/production/USART.o
- .debug_abbrev  0x0000000000002464       0xb1 build/default/production/GPIO.o
- .debug_abbrev  0x0000000000002515      0x1bd build/default/production/ADC.o
- .debug_abbrev  0x00000000000026d2      0x221 build/default/production/motors.o
- .debug_abbrev  0x00000000000028f3      0x1d8 build/default/production/timers.o
- .debug_abbrev  0x0000000000002acb       0xfd build/default/production/Joystick.o
- .debug_abbrev  0x0000000000002bc8      0x173 build/default/production/i2c.o
- .debug_abbrev  0x0000000000002d3b      0x1ad build/default/production/SSD1306.o
- .debug_abbrev  0x0000000000002ee8      0x187 build/default/production/windows.o
- .debug_abbrev  0x000000000000306f      0x247 build/default/production/Communication.o
- .debug_abbrev  0x00000000000032b6      0x1fb build/default/production/tracker.o
- .debug_abbrev  0x00000000000034b1       0x14 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped\libavr64dd32.a(ccp_write.o)
+ .debug_abbrev  0x0000000000001ea0      0x170 build/default/production/main.o
+ .debug_abbrev  0x0000000000002010       0xda build/default/production/CLK.o
+ .debug_abbrev  0x00000000000020ea      0x17c build/default/production/crc8.o
+ .debug_abbrev  0x0000000000002266      0x218 build/default/production/USART.o
+ .debug_abbrev  0x000000000000247e       0xb1 build/default/production/GPIO.o
+ .debug_abbrev  0x000000000000252f      0x1bd build/default/production/ADC.o
+ .debug_abbrev  0x00000000000026ec      0x221 build/default/production/motors.o
+ .debug_abbrev  0x000000000000290d      0x21d build/default/production/timers.o
+ .debug_abbrev  0x0000000000002b2a       0xfd build/default/production/Joystick.o
+ .debug_abbrev  0x0000000000002c27      0x173 build/default/production/i2c.o
+ .debug_abbrev  0x0000000000002d9a      0x1ad build/default/production/SSD1306.o
+ .debug_abbrev  0x0000000000002f47      0x187 build/default/production/windows.o
+ .debug_abbrev  0x00000000000030ce      0x247 build/default/production/Communication.o
+ .debug_abbrev  0x0000000000003315      0x1fb build/default/production/tracker.o
+ .debug_abbrev  0x0000000000003510       0x14 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped\libavr64dd32.a(ccp_write.o)
 
-.debug_line     0x0000000000000000     0x2c30
+.debug_line     0x0000000000000000     0x2d13
  *(.debug_line .debug_line.* .debug_line_end)
  .debug_line    0x0000000000000000      0x1aa C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
- .debug_line    0x00000000000001aa      0x1c0 build/default/production/main.o
- .debug_line    0x000000000000036a      0x177 build/default/production/CLK.o
- .debug_line    0x00000000000004e1      0x252 build/default/production/crc8.o
- .debug_line    0x0000000000000733      0x2ea build/default/production/USART.o
- .debug_line    0x0000000000000a1d      0x162 build/default/production/GPIO.o
- .debug_line    0x0000000000000b7f      0x1f2 build/default/production/ADC.o
- .debug_line    0x0000000000000d71      0x3e8 build/default/production/motors.o
- .debug_line    0x0000000000001159      0x3a3 build/default/production/timers.o
- .debug_line    0x00000000000014fc      0x15d build/default/production/Joystick.o
- .debug_line    0x0000000000001659      0x48f build/default/production/i2c.o
- .debug_line    0x0000000000001ae8      0x491 build/default/production/SSD1306.o
- .debug_line    0x0000000000001f79      0x2cb build/default/production/windows.o
- .debug_line    0x0000000000002244      0x47c build/default/production/Communication.o
- .debug_line    0x00000000000026c0      0x503 build/default/production/tracker.o
- .debug_line    0x0000000000002bc3       0x6d C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped\libavr64dd32.a(ccp_write.o)
+ .debug_line    0x00000000000001aa      0x228 build/default/production/main.o
+ .debug_line    0x00000000000003d2      0x177 build/default/production/CLK.o
+ .debug_line    0x0000000000000549      0x252 build/default/production/crc8.o
+ .debug_line    0x000000000000079b      0x2ea build/default/production/USART.o
+ .debug_line    0x0000000000000a85      0x162 build/default/production/GPIO.o
+ .debug_line    0x0000000000000be7      0x1f2 build/default/production/ADC.o
+ .debug_line    0x0000000000000dd9      0x3e8 build/default/production/motors.o
+ .debug_line    0x00000000000011c1      0x462 build/default/production/timers.o
+ .debug_line    0x0000000000001623      0x15d build/default/production/Joystick.o
+ .debug_line    0x0000000000001780      0x48f build/default/production/i2c.o
+ .debug_line    0x0000000000001c0f      0x491 build/default/production/SSD1306.o
+ .debug_line    0x00000000000020a0      0x2cb build/default/production/windows.o
+ .debug_line    0x000000000000236b      0x47c build/default/production/Communication.o
+ .debug_line    0x00000000000027e7      0x4bf build/default/production/tracker.o
+ .debug_line    0x0000000000002ca6       0x6d C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped\libavr64dd32.a(ccp_write.o)
 
-.debug_frame    0x0000000000000000      0xbd8
+.debug_frame    0x0000000000000000      0xc18
  *(.debug_frame)
  .debug_frame   0x0000000000000000       0x24 build/default/production/main.o
  .debug_frame   0x0000000000000024       0x34 build/default/production/CLK.o
@@ -1331,43 +1331,43 @@ END GROUP
  .debug_frame   0x0000000000000194       0x24 build/default/production/GPIO.o
  .debug_frame   0x00000000000001b8       0x7c build/default/production/ADC.o
  .debug_frame   0x0000000000000234      0x150 build/default/production/motors.o
- .debug_frame   0x0000000000000384      0x1a8 build/default/production/timers.o
- .debug_frame   0x000000000000052c       0x34 build/default/production/Joystick.o
- .debug_frame   0x0000000000000560       0xa8 build/default/production/i2c.o
- .debug_frame   0x0000000000000608      0x16c build/default/production/SSD1306.o
- .debug_frame   0x0000000000000774      0x1b4 build/default/production/windows.o
- .debug_frame   0x0000000000000928      0x1c4 build/default/production/Communication.o
- .debug_frame   0x0000000000000aec       0xec build/default/production/tracker.o
+ .debug_frame   0x0000000000000384      0x1e8 build/default/production/timers.o
+ .debug_frame   0x000000000000056c       0x34 build/default/production/Joystick.o
+ .debug_frame   0x00000000000005a0       0xa8 build/default/production/i2c.o
+ .debug_frame   0x0000000000000648      0x16c build/default/production/SSD1306.o
+ .debug_frame   0x00000000000007b4      0x1b4 build/default/production/windows.o
+ .debug_frame   0x0000000000000968      0x1c4 build/default/production/Communication.o
+ .debug_frame   0x0000000000000b2c       0xec build/default/production/tracker.o
 
-.debug_str      0x0000000000000000     0x110d
+.debug_str      0x0000000000000000     0x1167
  *(.debug_str)
  .debug_str     0x0000000000000000      0xdcd C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
- .debug_str     0x0000000000000dcd       0xa0 build/default/production/main.o
- .debug_str     0x0000000000000e6d        0xd build/default/production/CLK.o
- .debug_str     0x0000000000000e7a        0xe build/default/production/crc8.o
- .debug_str     0x0000000000000e88       0x16 build/default/production/USART.o
- .debug_str     0x0000000000000e9e       0x16 build/default/production/GPIO.o
- .debug_str     0x0000000000000eb4       0x16 build/default/production/ADC.o
- .debug_str     0x0000000000000eca       0x98 build/default/production/motors.o
- .debug_str     0x0000000000000f62       0xa4 build/default/production/timers.o
- .debug_str     0x0000000000001006        0x0 build/default/production/Joystick.o
- .debug_str     0x0000000000001006       0x1e build/default/production/i2c.o
- .debug_str     0x0000000000001024       0x3f build/default/production/SSD1306.o
- .debug_str     0x0000000000001063        0xd build/default/production/windows.o
- .debug_str     0x0000000000001070       0x37 build/default/production/Communication.o
- .debug_str     0x00000000000010a7       0x66 build/default/production/tracker.o
+ .debug_str     0x0000000000000dcd       0xf0 build/default/production/main.o
+ .debug_str     0x0000000000000ebd        0xd build/default/production/CLK.o
+ .debug_str     0x0000000000000eca        0xe build/default/production/crc8.o
+ .debug_str     0x0000000000000ed8       0x16 build/default/production/USART.o
+ .debug_str     0x0000000000000eee       0x16 build/default/production/GPIO.o
+ .debug_str     0x0000000000000f04       0x16 build/default/production/ADC.o
+ .debug_str     0x0000000000000f1a       0x98 build/default/production/motors.o
+ .debug_str     0x0000000000000fb2       0xae build/default/production/timers.o
+ .debug_str     0x0000000000001060        0x0 build/default/production/Joystick.o
+ .debug_str     0x0000000000001060       0x1e build/default/production/i2c.o
+ .debug_str     0x000000000000107e       0x3f build/default/production/SSD1306.o
+ .debug_str     0x00000000000010bd        0xd build/default/production/windows.o
+ .debug_str     0x00000000000010ca       0x37 build/default/production/Communication.o
+ .debug_str     0x0000000000001101       0x66 build/default/production/tracker.o
 
-.debug_loc      0x0000000000000000     0x10ef
+.debug_loc      0x0000000000000000     0x1124
  *(.debug_loc)
  .debug_loc     0x0000000000000000      0x1b3 build/default/production/crc8.o
  .debug_loc     0x00000000000001b3       0xc9 build/default/production/USART.o
  .debug_loc     0x000000000000027c       0x4c build/default/production/ADC.o
  .debug_loc     0x00000000000002c8       0xb1 build/default/production/motors.o
- .debug_loc     0x0000000000000379      0x217 build/default/production/timers.o
- .debug_loc     0x0000000000000590      0x21a build/default/production/i2c.o
- .debug_loc     0x00000000000007aa      0x3d3 build/default/production/SSD1306.o
- .debug_loc     0x0000000000000b7d      0x365 build/default/production/Communication.o
- .debug_loc     0x0000000000000ee2      0x20d build/default/production/tracker.o
+ .debug_loc     0x0000000000000379      0x24c build/default/production/timers.o
+ .debug_loc     0x00000000000005c5      0x21a build/default/production/i2c.o
+ .debug_loc     0x00000000000007df      0x3d3 build/default/production/SSD1306.o
+ .debug_loc     0x0000000000000bb2      0x365 build/default/production/Communication.o
+ .debug_loc     0x0000000000000f17      0x20d build/default/production/tracker.o
 
 .debug_macinfo
  *(.debug_macinfo)
@@ -1387,7 +1387,7 @@ END GROUP
 .debug_pubtypes
  *(.debug_pubtypes)
 
-.debug_ranges   0x0000000000000000      0x3c8
+.debug_ranges   0x0000000000000000      0x3e8
  *(.debug_ranges)
  .debug_ranges  0x0000000000000000       0x10 build/default/production/main.o
  .debug_ranges  0x0000000000000010       0x18 build/default/production/CLK.o
@@ -1396,13 +1396,13 @@ END GROUP
  .debug_ranges  0x00000000000000c8       0x10 build/default/production/GPIO.o
  .debug_ranges  0x00000000000000d8       0x30 build/default/production/ADC.o
  .debug_ranges  0x0000000000000108       0xa0 build/default/production/motors.o
- .debug_ranges  0x00000000000001a8       0x78 build/default/production/timers.o
- .debug_ranges  0x0000000000000220       0x18 build/default/production/Joystick.o
- .debug_ranges  0x0000000000000238       0x38 build/default/production/i2c.o
- .debug_ranges  0x0000000000000270       0x68 build/default/production/SSD1306.o
- .debug_ranges  0x00000000000002d8       0x20 build/default/production/windows.o
- .debug_ranges  0x00000000000002f8       0x70 build/default/production/Communication.o
- .debug_ranges  0x0000000000000368       0x60 build/default/production/tracker.o
+ .debug_ranges  0x00000000000001a8       0x98 build/default/production/timers.o
+ .debug_ranges  0x0000000000000240       0x18 build/default/production/Joystick.o
+ .debug_ranges  0x0000000000000258       0x38 build/default/production/i2c.o
+ .debug_ranges  0x0000000000000290       0x68 build/default/production/SSD1306.o
+ .debug_ranges  0x00000000000002f8       0x20 build/default/production/windows.o
+ .debug_ranges  0x0000000000000318       0x70 build/default/production/Communication.o
+ .debug_ranges  0x0000000000000388       0x60 build/default/production/tracker.o
 
 .debug_macro
  *(.debug_macro)
@@ -1415,24 +1415,28 @@ LOAD data_init
  .note.gnu.avr.deviceinfo
                 0x0000000000000000       0x3c C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
 
+.bss.TCB2_ms    0x000000000080647c        0x4
+ .bss.TCB2_ms   0x000000000080647c        0x4 build/default/production/timers.o
+                0x000000000080647c                TCB2_ms
+
 .bss.Joystick   0x000000000080646d        0x5
  .bss.Joystick  0x000000000080646d        0x5 build/default/production/Joystick.o
                 0x000000000080646d                Joystick
 
-.bss.last_Y.5531
-                0x0000000000806484        0x1
- .bss.last_Y.5531
-                0x0000000000806484        0x1 build/default/production/windows.o
+.bss.last_Y.5541
+                0x0000000000806488        0x1
+ .bss.last_Y.5541
+                0x0000000000806488        0x1 build/default/production/windows.o
 
-.bss.last_X.5530
-                0x0000000000806485        0x1
- .bss.last_X.5530
-                0x0000000000806485        0x1 build/default/production/windows.o
+.bss.last_X.5540
+                0x0000000000806489        0x1
+ .bss.last_X.5540
+                0x0000000000806489        0x1 build/default/production/windows.o
 
-.bss.last_latch.5529
-                0x0000000000806486        0x1
- .bss.last_latch.5529
-                0x0000000000806486        0x1 build/default/production/windows.o
+.bss.last_latch.5539
+                0x000000000080648a        0x1
+ .bss.last_latch.5539
+                0x000000000080648a        0x1 build/default/production/windows.o
 
 .bss.ws_buffer  0x00000000008063d5       0x11
  .bss.ws_buffer
@@ -1446,1018 +1450,1039 @@ LOAD data_init
                 0x00000000008063e6                top_buffer
 
 .rodata.crc8_table
-                0x0000000000808120      0x100 load address 0x0000000000000120
+                0x000000000080812c      0x100 load address 0x000000000000012c
  .rodata.crc8_table
-                0x0000000000808120      0x100 build/default/production/crc8.o
-                0x0000000000808120                crc8_table
+                0x000000000080812c      0x100 build/default/production/crc8.o
+                0x000000000080812c                crc8_table
 
-.rodata         0x0000000000808220       0xa4 load address 0x0000000000000220
- .rodata        0x0000000000808220       0xa4 build/default/production/windows.o
+.rodata         0x000000000080822c       0xa4 load address 0x000000000000022c
+ .rodata        0x000000000080822c       0xa4 build/default/production/windows.o
 
-.rodata         0x00000000008082c4       0x31 load address 0x00000000000002c4
- .rodata        0x00000000008082c4       0x31 build/default/production/Communication.o
+.rodata         0x00000000008082d0       0x31 load address 0x00000000000002d0
+ .rodata        0x00000000008082d0       0x31 build/default/production/Communication.o
 
-.text.__fmt_fp  0x00000000000002f6      0x728
+.text.__fmt_fp  0x0000000000000302      0x728
  .text.__fmt_fp
-                0x00000000000002f6      0x728 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_fp.o)
-                0x00000000000002f6                __fmt_f_needed
-                0x00000000000002f6                __fmt_fp
+                0x0000000000000302      0x728 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_fp.o)
+                0x0000000000000302                __fmt_f_needed
+                0x0000000000000302                __fmt_fp
 
-.text.__fmt_a   0x0000000000000a1e      0x62a
- .text.__fmt_a  0x0000000000000a1e      0x62a c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_a.o)
-                0x0000000000000a1e                __fmt_a_needed
-                0x0000000000000a1e                __fmt_a
+.text.__fmt_a   0x0000000000000a2a      0x62a
+ .text.__fmt_a  0x0000000000000a2a      0x62a c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_a.o)
+                0x0000000000000a2a                __fmt_a_needed
+                0x0000000000000a2a                __fmt_a
 
 .text.vfpfcnvrt
-                0x0000000000001048      0x408
+                0x0000000000001054      0x408
  .text.vfpfcnvrt
-                0x0000000000001048      0x408 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_64bit_arg_support.o)
-                0x0000000000001048                vfpfcnvrt
+                0x0000000000001054      0x408 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_64bit_arg_support.o)
+                0x0000000000001054                vfpfcnvrt
 
 .text.show_window
-                0x0000000000001450      0x36c
+                0x000000000000145c      0x36c
  .text.show_window
-                0x0000000000001450      0x36c build/default/production/windows.o
-                0x0000000000001450                show_window
+                0x000000000000145c      0x36c build/default/production/windows.o
+                0x000000000000145c                show_window
 
-.text.__fmt_x   0x00000000000017bc      0x256
- .text.__fmt_x  0x00000000000017bc      0x256 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_64bit_arg_support.o)
-                0x00000000000017bc                __fmt_x
+.text.__fmt_x   0x00000000000017c8      0x256
+ .text.__fmt_x  0x00000000000017c8      0x256 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_64bit_arg_support.o)
+                0x00000000000017c8                __fmt_x
 
-.text.tracker_control
-                0x0000000000001a12      0x17e
- .text.tracker_control
-                0x0000000000001a12      0x17e build/default/production/tracker.o
-                0x0000000000001a12                tracker_control
-
-.text.__fmt_d   0x0000000000001b90      0x174
- .text.__fmt_d  0x0000000000001b90      0x174 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_64bit_arg_support.o)
-                0x0000000000001b90                __fmt_d
+.text.__fmt_d   0x0000000000001a1e      0x174
+ .text.__fmt_d  0x0000000000001a1e      0x174 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_64bit_arg_support.o)
+                0x0000000000001a1e                __fmt_d
 
 .text.__pop_int
-                0x0000000000001d04      0x172
+                0x0000000000001b92      0x172
  .text.__pop_int
-                0x0000000000001d04      0x172 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_64bit_arg_support.o)
-                0x0000000000001d04                __pop_int
+                0x0000000000001b92      0x172 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_64bit_arg_support.o)
+                0x0000000000001b92                __pop_int
 
-.text.__cvt_u   0x0000000000001e76      0x146
- .text.__cvt_u  0x0000000000001e76      0x146 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_64bit_arg_support.o)
-                0x0000000000001e76                __cvt_u
+.text.__cvt_u   0x0000000000001d04      0x146
+ .text.__cvt_u  0x0000000000001d04      0x146 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_64bit_arg_support.o)
+                0x0000000000001d04                __cvt_u
+
+.text.tracker_control
+                0x0000000000001e4a      0x13e
+ .text.tracker_control
+                0x0000000000001e4a      0x13e build/default/production/tracker.o
+                0x0000000000001e4a                tracker_control
 
 .text.crc8_cdma2000_packer
-                0x0000000000001fbc      0x10a
+                0x0000000000001f88      0x10a
  .text.crc8_cdma2000_packer
-                0x0000000000001fbc      0x10a build/default/production/crc8.o
-                0x0000000000001fbc                crc8_cdma2000_packer
+                0x0000000000001f88      0x10a build/default/production/crc8.o
+                0x0000000000001f88                crc8_cdma2000_packer
 
 .text.SendAnswerToWeatherStation
-                0x00000000000020c6       0xec
+                0x0000000000002092       0xec
  .text.SendAnswerToWeatherStation
-                0x00000000000020c6       0xec build/default/production/Communication.o
-                0x00000000000020c6                SendAnswerToWeatherStation
+                0x0000000000002092       0xec build/default/production/Communication.o
+                0x0000000000002092                SendAnswerToWeatherStation
 
 .text.I2C_address
-                0x00000000000021b2       0xea
+                0x000000000000217e       0xea
  .text.I2C_address
-                0x00000000000021b2       0xea build/default/production/i2c.o
-                0x00000000000021b2                I2C_address
+                0x000000000000217e       0xea build/default/production/i2c.o
+                0x000000000000217e                I2C_address
 
-.text.floorf    0x000000000000229c       0xe8
- .text.floorf   0x000000000000229c       0xe8 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(floorf.o)
-                0x000000000000229c                floorf
+.text.floorf    0x0000000000002268       0xe8
+ .text.floorf   0x0000000000002268       0xe8 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(floorf.o)
+                0x0000000000002268                floorf
 
-.text           0x0000000000002384       0xde
- .text          0x0000000000002384       0xde c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(divsf3x.o)
-                0x0000000000002384                __divsf3x
-                0x00000000000023ac                __divsf3_pse
+.text           0x0000000000002350       0xde
+ .text          0x0000000000002350       0xde c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(divsf3x.o)
+                0x0000000000002350                __divsf3x
+                0x0000000000002378                __divsf3_pse
 
 .text.__pop_ptr
-                0x0000000000002462       0xd8
+                0x000000000000242e       0xd8
  .text.__pop_ptr
-                0x0000000000002462       0xd8 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_64bit_arg_support.o)
-                0x0000000000002462                __pop_ptr
+                0x000000000000242e       0xd8 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_64bit_arg_support.o)
+                0x000000000000242e                __pop_ptr
 
 .text.TCD0_init_stepper_PWM
-                0x000000000000253a       0xd4
+                0x0000000000002506       0xd4
  .text.TCD0_init_stepper_PWM
-                0x000000000000253a       0xd4 build/default/production/timers.o
-                0x000000000000253a                TCD0_init_stepper_PWM
+                0x0000000000002506       0xd4 build/default/production/timers.o
+                0x0000000000002506                TCD0_init_stepper_PWM
 
-.text           0x000000000000260e       0xd4
- .text          0x000000000000260e       0xd4 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(mulsf3x.o)
-                0x000000000000260e                __mulsf3x
-                0x0000000000002634                __mulsf3_pse
+.text           0x00000000000025da       0xd4
+ .text          0x00000000000025da       0xd4 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(mulsf3x.o)
+                0x00000000000025da                __mulsf3x
+                0x0000000000002600                __mulsf3_pse
 
-.text.__fmt_o   0x00000000000026e2       0xd2
- .text.__fmt_o  0x00000000000026e2       0xd2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_64bit_arg_support.o)
-                0x00000000000026e2                __fmt_o
+.text.__fmt_o   0x00000000000026ae       0xd2
+ .text.__fmt_o  0x00000000000026ae       0xd2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_64bit_arg_support.o)
+                0x00000000000026ae                __fmt_o
 
-.text           0x00000000000027b4       0xce
- .text          0x00000000000027b4       0xce c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(addsf3x.o)
-                0x00000000000027b4                __addsf3x
+.text           0x0000000000002780       0xce
+ .text          0x0000000000002780       0xce c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(addsf3x.o)
+                0x0000000000002780                __addsf3x
 
 .text.UART_VerifyCRC
-                0x0000000000002882       0xbe
+                0x000000000000284e       0xbe
  .text.UART_VerifyCRC
-                0x0000000000002882       0xbe build/default/production/Communication.o
-                0x0000000000002882                UART_VerifyCRC
+                0x000000000000284e       0xbe build/default/production/Communication.o
+                0x000000000000284e                UART_VerifyCRC
 
 .text.UART_Receive
-                0x0000000000002940       0xb4
+                0x000000000000290c       0xb4
  .text.UART_Receive
-                0x0000000000002940       0xb4 build/default/production/Communication.o
-                0x0000000000002940                UART_Receive
+                0x000000000000290c       0xb4 build/default/production/Communication.o
+                0x000000000000290c                UART_Receive
 
 .text.I2C_write
-                0x00000000000029f4       0xb0
+                0x00000000000029c0       0xb0
  .text.I2C_write
-                0x00000000000029f4       0xb0 build/default/production/i2c.o
-                0x00000000000029f4                I2C_write
+                0x00000000000029c0       0xb0 build/default/production/i2c.o
+                0x00000000000029c0                I2C_write
 
-.text.__fmt_u   0x0000000000002aa4       0xae
- .text.__fmt_u  0x0000000000002aa4       0xae c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_64bit_arg_support.o)
-                0x0000000000002aa4                __fmt_u
+.text.__fmt_u   0x0000000000002a70       0xae
+ .text.__fmt_u  0x0000000000002a70       0xae c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_64bit_arg_support.o)
+                0x0000000000002a70                __fmt_u
 
 .text.libgcc.div
-                0x0000000000002b52       0xa2
+                0x0000000000002b1e       0xa2
  .text.libgcc.div
-                0x0000000000002b52       0xa2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmod64.o)
-                0x0000000000002b52                __udivmod64
+                0x0000000000002b1e       0xa2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmod64.o)
+                0x0000000000002b1e                __udivmod64
 
 .text.libgcc.mul
-                0x0000000000002bf4       0xa0
+                0x0000000000002bc0       0xa0
  .text.libgcc.mul
-                0x0000000000002bf4       0xa0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3.o)
-                0x0000000000002bf4                __muldi3
+                0x0000000000002bc0       0xa0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3.o)
+                0x0000000000002bc0                __muldi3
 
 .text.TopDataParser
-                0x0000000000002c94       0x9e
+                0x0000000000002c60       0x9e
  .text.TopDataParser
-                0x0000000000002c94       0x9e build/default/production/Communication.o
-                0x0000000000002c94                TopDataParser
+                0x0000000000002c60       0x9e build/default/production/Communication.o
+                0x0000000000002c60                TopDataParser
 
-.text.fputc     0x0000000000002d32       0x98
- .text.fputc    0x0000000000002d32       0x98 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(fputc.o)
-                0x0000000000002d32                fputc
-                0x0000000000002d32                putc
+.text.fputc     0x0000000000002cfe       0x98
+ .text.fputc    0x0000000000002cfe       0x98 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(fputc.o)
+                0x0000000000002cfe                fputc
+                0x0000000000002cfe                putc
 
-.text.TCB0_ON   0x0000000000002dca       0x8a
- .text.TCB0_ON  0x0000000000002dca       0x8a build/default/production/timers.o
-                0x0000000000002dca                TCB0_ON
+.text.main      0x0000000000002d96       0x8a
+ .text.main     0x0000000000002d96       0x8a build/default/production/main.o
+                0x0000000000002d96                main
 
-.text.TCB1_ON   0x0000000000002e54       0x8a
- .text.TCB1_ON  0x0000000000002e54       0x8a build/default/production/timers.o
-                0x0000000000002e54                TCB1_ON
+.text.TCB0_ON   0x0000000000002e20       0x8a
+ .text.TCB0_ON  0x0000000000002e20       0x8a build/default/production/timers.o
+                0x0000000000002e20                TCB0_ON
+
+.text.TCB1_ON   0x0000000000002eaa       0x8a
+ .text.TCB1_ON  0x0000000000002eaa       0x8a build/default/production/timers.o
+                0x0000000000002eaa                TCB1_ON
 
 .text.vsnprintf
-                0x0000000000002ede       0x84
+                0x0000000000002f34       0x84
  .text.vsnprintf
-                0x0000000000002ede       0x84 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vsnprintf.o)
-                0x0000000000002ede                vsnprintf
+                0x0000000000002f34       0x84 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vsnprintf.o)
+                0x0000000000002f34                vsnprintf
 
-.text.I2C_stop  0x0000000000002f62       0x80
+.text.I2C_stop  0x0000000000002fb8       0x80
  .text.I2C_stop
-                0x0000000000002f62       0x80 build/default/production/i2c.o
-                0x0000000000002f62                I2C_stop
+                0x0000000000002fb8       0x80 build/default/production/i2c.o
+                0x0000000000002fb8                I2C_stop
 
 .text.ADC_read_stepper_UI
-                0x0000000000002fe2       0x7e
+                0x0000000000003038       0x7e
  .text.ADC_read_stepper_UI
-                0x0000000000002fe2       0x7e build/default/production/ADC.o
-                0x0000000000002fe2                ADC_read_stepper_UI
+                0x0000000000003038       0x7e build/default/production/ADC.o
+                0x0000000000003038                ADC_read_stepper_UI
 
 .text.ADC_read_linear_UI
-                0x0000000000003060       0x7e
+                0x00000000000030b6       0x7e
  .text.ADC_read_linear_UI
-                0x0000000000003060       0x7e build/default/production/ADC.o
-                0x0000000000003060                ADC_read_linear_UI
+                0x00000000000030b6       0x7e build/default/production/ADC.o
+                0x00000000000030b6                ADC_read_linear_UI
 
 .text.screen_saver
-                0x00000000000030de       0x7c
+                0x0000000000003134       0x7c
  .text.screen_saver
-                0x00000000000030de       0x7c build/default/production/windows.o
-                0x00000000000030de                screen_saver
+                0x0000000000003134       0x7c build/default/production/windows.o
+                0x0000000000003134                screen_saver
 
 .text.WS_RequestParser
-                0x000000000000315a       0x7a
+                0x00000000000031b0       0x7a
  .text.WS_RequestParser
-                0x000000000000315a       0x7a build/default/production/Communication.o
-                0x000000000000315a                WS_RequestParser
+                0x00000000000031b0       0x7a build/default/production/Communication.o
+                0x00000000000031b0                WS_RequestParser
 
-.text           0x00000000000031d4       0x7a
- .text          0x00000000000031d4       0x7a c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(floatsisf.o)
-                0x00000000000031d4                __floatunsisf
-                0x00000000000031d8                __floatsisf
+.text           0x000000000000322a       0x7a
+ .text          0x000000000000322a       0x7a c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(floatsisf.o)
+                0x000000000000322a                __floatunsisf
+                0x000000000000322e                __floatsisf
 
-.text.__pad     0x000000000000324e       0x72
- .text.__pad    0x000000000000324e       0x72 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
-                0x000000000000324e                __pad
+.text.__pad     0x00000000000032a4       0x72
+ .text.__pad    0x00000000000032a4       0x72 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
+                0x00000000000032a4                __pad
 
 .text.Motor_SetEnable
-                0x00000000000032c0       0x6e
+                0x0000000000003316       0x6e
  .text.Motor_SetEnable
-                0x00000000000032c0       0x6e build/default/production/motors.o
-                0x00000000000032c0                Motor_SetEnable
+                0x0000000000003316       0x6e build/default/production/motors.o
+                0x0000000000003316                Motor_SetEnable
 
 .text.GPIO_init
-                0x000000000000332e       0x68
+                0x0000000000003384       0x68
  .text.GPIO_init
-                0x000000000000332e       0x68 build/default/production/GPIO.o
-                0x000000000000332e                GPIO_init
+                0x0000000000003384       0x68 build/default/production/GPIO.o
+                0x0000000000003384                GPIO_init
 
 .text.screen_draw_char
-                0x0000000000003396       0x68
+                0x00000000000033ec       0x68
  .text.screen_draw_char
-                0x0000000000003396       0x68 build/default/production/SSD1306.o
-                0x0000000000003396                screen_draw_char
+                0x00000000000033ec       0x68 build/default/production/SSD1306.o
+                0x00000000000033ec                screen_draw_char
 
 .text.__printf_core
-                0x00000000000033fe       0x68
+                0x0000000000003454       0x68
  .text.__printf_core
-                0x00000000000033fe       0x68 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
-                0x00000000000033fe                __printf_core
+                0x0000000000003454       0x68 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
+                0x0000000000003454                __printf_core
 
 .text.error_found
-                0x0000000000003466       0x64
+                0x00000000000034bc       0x64
  .text.error_found
-                0x0000000000003466       0x64 build/default/production/tracker.o
-                0x0000000000003466                error_found
+                0x00000000000034bc       0x64 build/default/production/tracker.o
+                0x00000000000034bc                error_found
 
 .text.fast_atoi_hex
-                0x00000000000034ca       0x62
+                0x0000000000003520       0x62
  .text.fast_atoi_hex
-                0x00000000000034ca       0x62 build/default/production/Communication.o
-                0x00000000000034ca                fast_atoi_hex
+                0x0000000000003520       0x62 build/default/production/Communication.o
+                0x0000000000003520                fast_atoi_hex
 
-.text           0x000000000000352c       0x5e
- .text          0x000000000000352c       0x5e c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fixunssfsi.o)
-                0x000000000000352c                __fixunssfsi
+.text           0x0000000000003582       0x5e
+ .text          0x0000000000003582       0x5e c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fixunssfsi.o)
+                0x0000000000003582                __fixunssfsi
 
 .text.read_prec_or_width
-                0x000000000000358a       0x5c
+                0x00000000000035e0       0x5c
  .text.read_prec_or_width
-                0x000000000000358a       0x5c c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_64bit_arg_support.o)
+                0x00000000000035e0       0x5c c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_64bit_arg_support.o)
 
-.text.RTC_ON    0x00000000000035e6       0x56
- .text.RTC_ON   0x00000000000035e6       0x56 build/default/production/timers.o
-                0x00000000000035e6                RTC_ON
+.text.RTC_ON    0x000000000000363c       0x56
+ .text.RTC_ON   0x000000000000363c       0x56 build/default/production/timers.o
+                0x000000000000363c                RTC_ON
 
 .text.USART_printf
-                0x000000000000363c       0x54
+                0x0000000000003692       0x54
  .text.USART_printf
-                0x000000000000363c       0x54 build/default/production/USART.o
-                0x000000000000363c                USART_printf
+                0x0000000000003692       0x54 build/default/production/USART.o
+                0x0000000000003692                USART_printf
 
-.text.__fmt_s   0x0000000000003690       0x54
- .text.__fmt_s  0x0000000000003690       0x54 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_s.o)
-                0x0000000000003690                __fmt_s
-                0x0000000000003690                __fmt_0_needed
-                0x0000000000003690                __fmt_s_needed
-
-.text.main      0x00000000000036e4       0x52
- .text.main     0x00000000000036e4       0x52 build/default/production/main.o
-                0x00000000000036e4                main
+.text.__fmt_s   0x00000000000036e6       0x54
+ .text.__fmt_s  0x00000000000036e6       0x54 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_s.o)
+                0x00000000000036e6                __fmt_s
+                0x00000000000036e6                __fmt_0_needed
+                0x00000000000036e6                __fmt_s_needed
 
 .text.Motor_SetDir
-                0x0000000000003736       0x4e
+                0x000000000000373a       0x4e
  .text.Motor_SetDir
-                0x0000000000003736       0x4e build/default/production/motors.o
-                0x0000000000003736                Motor_SetDir
+                0x000000000000373a       0x4e build/default/production/motors.o
+                0x000000000000373a                Motor_SetDir
 
 .text.TCA0_init_linear_PWM
-                0x0000000000003784       0x4e
+                0x0000000000003788       0x4e
  .text.TCA0_init_linear_PWM
-                0x0000000000003784       0x4e build/default/production/timers.o
-                0x0000000000003784                TCA0_init_linear_PWM
+                0x0000000000003788       0x4e build/default/production/timers.o
+                0x0000000000003788                TCA0_init_linear_PWM
 
 .text.screen_write_text
-                0x00000000000037d2       0x4e
+                0x00000000000037d6       0x4e
  .text.screen_write_text
-                0x00000000000037d2       0x4e build/default/production/SSD1306.o
-                0x00000000000037d2                screen_write_text
+                0x00000000000037d6       0x4e build/default/production/SSD1306.o
+                0x00000000000037d6                screen_write_text
 
 .text.below_wakeup_threshold
-                0x0000000000003820       0x4e
+                0x0000000000003824       0x4e
  .text.below_wakeup_threshold
-                0x0000000000003820       0x4e build/default/production/tracker.o
-                0x0000000000003820                below_wakeup_threshold
+                0x0000000000003824       0x4e build/default/production/tracker.o
+                0x0000000000003824                below_wakeup_threshold
 
 .text.above_wakeup_threshold
-                0x000000000000386e       0x4e
+                0x0000000000003872       0x4e
  .text.above_wakeup_threshold
-                0x000000000000386e       0x4e build/default/production/tracker.o
-                0x000000000000386e                above_wakeup_threshold
+                0x0000000000003872       0x4e build/default/production/tracker.o
+                0x0000000000003872                above_wakeup_threshold
 
 .text.screen_sleep_timer_Checker
-                0x00000000000038bc       0x4c
+                0x00000000000038c0       0x4c
  .text.screen_sleep_timer_Checker
-                0x00000000000038bc       0x4c build/default/production/windows.o
-                0x00000000000038bc                screen_sleep_timer_Checker
+                0x00000000000038c0       0x4c build/default/production/windows.o
+                0x00000000000038c0                screen_sleep_timer_Checker
 
 .text.screen_clear
-                0x0000000000003908       0x4a
+                0x000000000000390c       0x4a
  .text.screen_clear
-                0x0000000000003908       0x4a build/default/production/SSD1306.o
-                0x0000000000003908                screen_clear
+                0x000000000000390c       0x4a build/default/production/SSD1306.o
+                0x000000000000390c                screen_clear
 
 .text.calculate_start_pixel
-                0x0000000000003952       0x4a
+                0x0000000000003956       0x4a
  .text.calculate_start_pixel
-                0x0000000000003952       0x4a build/default/production/SSD1306.o
-                0x0000000000003952                calculate_start_pixel
+                0x0000000000003956       0x4a build/default/production/SSD1306.o
+                0x0000000000003956                calculate_start_pixel
 
-.text           0x000000000000399c       0x48
- .text          0x000000000000399c       0x48 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_cmp.o)
-                0x000000000000399c                __fp_cmp
+.text           0x00000000000039a0       0x48
+ .text          0x00000000000039a0       0x48 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_cmp.o)
+                0x00000000000039a0                __fp_cmp
 
 .text.ADC0_read
-                0x00000000000039e4       0x46
+                0x00000000000039e8       0x46
  .text.ADC0_read
-                0x00000000000039e4       0x46 build/default/production/ADC.o
-                0x00000000000039e4                ADC0_read
+                0x00000000000039e8       0x46 build/default/production/ADC.o
+                0x00000000000039e8                ADC0_read
 
-.text           0x0000000000003a2a       0x44
- .text          0x0000000000003a2a       0x44 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_split3.o)
-                0x0000000000003a2a                __fp_split3
-                0x0000000000003a3a                __fp_splitA
+.text           0x0000000000003a2e       0x44
+ .text          0x0000000000003a2e       0x44 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_split3.o)
+                0x0000000000003a2e                __fp_split3
+                0x0000000000003a3e                __fp_splitA
 
 .text.libgcc.div
-                0x0000000000003a6e       0x44
+                0x0000000000003a72       0x44
  .text.libgcc.div
-                0x0000000000003a6e       0x44 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodsi4.o)
-                0x0000000000003a6e                __udivmodsi4
+                0x0000000000003a72       0x44 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodsi4.o)
+                0x0000000000003a72                __udivmodsi4
 
 .text.screen_sleep
-                0x0000000000003ab2       0x42
+                0x0000000000003ab6       0x42
  .text.screen_sleep
-                0x0000000000003ab2       0x42 build/default/production/SSD1306.o
-                0x0000000000003ab2                screen_sleep
+                0x0000000000003ab6       0x42 build/default/production/SSD1306.o
+                0x0000000000003ab6                screen_sleep
 
 .text.__fmt_state
-                0x0000000000003af4       0x40
+                0x0000000000003af8       0x40
  .text.__fmt_state
-                0x0000000000003af4       0x40 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
-                0x0000000000003af4                __fmt_state
+                0x0000000000003af8       0x40 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
+                0x0000000000003af8                __fmt_state
 
 .text.__pop_float
-                0x0000000000003b34       0x40
+                0x0000000000003b38       0x40
  .text.__pop_float
-                0x0000000000003b34       0x40 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_float.o)
-                0x0000000000003b34                __pop_float_needed
-                0x0000000000003b34                __pop_float
+                0x0000000000003b38       0x40 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__pop_float.o)
+                0x0000000000003b38                __pop_float_needed
+                0x0000000000003b38                __pop_float
 
 .text.ADC_read_joystick_XY
-                0x0000000000003b74       0x3e
+                0x0000000000003b78       0x3e
  .text.ADC_read_joystick_XY
-                0x0000000000003b74       0x3e build/default/production/ADC.o
-                0x0000000000003b74                ADC_read_joystick_XY
+                0x0000000000003b78       0x3e build/default/production/ADC.o
+                0x0000000000003b78                ADC_read_joystick_XY
+
+.text.TCB2_Checker
+                0x0000000000003bb6       0x3e
+ .text.TCB2_Checker
+                0x0000000000003bb6       0x3e build/default/production/timers.o
+                0x0000000000003bb6                TCB2_Checker
 
 .text.screen_draw_text
-                0x0000000000003bb2       0x3e
+                0x0000000000003bf4       0x3e
  .text.screen_draw_text
-                0x0000000000003bb2       0x3e build/default/production/SSD1306.o
-                0x0000000000003bb2                screen_draw_text
+                0x0000000000003bf4       0x3e build/default/production/SSD1306.o
+                0x0000000000003bf4                screen_draw_text
 
-.text.strncmp   0x0000000000003bf0       0x3e
- .text.strncmp  0x0000000000003bf0       0x3e c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strncmp.o)
-                0x0000000000003bf0                strncmp
+.text.strncmp   0x0000000000003c32       0x3e
+ .text.strncmp  0x0000000000003c32       0x3e c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strncmp.o)
+                0x0000000000003c32                strncmp
 
 .text.USART0_sendString
-                0x0000000000003c2e       0x3c
+                0x0000000000003c70       0x3c
  .text.USART0_sendString
-                0x0000000000003c2e       0x3c build/default/production/USART.o
-                0x0000000000003c2e                USART0_sendString
+                0x0000000000003c70       0x3c build/default/production/USART.o
+                0x0000000000003c70                USART0_sendString
 
 .text.USART1_sendString
-                0x0000000000003c6a       0x3c
+                0x0000000000003cac       0x3c
  .text.USART1_sendString
-                0x0000000000003c6a       0x3c build/default/production/USART.o
-                0x0000000000003c6a                USART1_sendString
+                0x0000000000003cac       0x3c build/default/production/USART.o
+                0x0000000000003cac                USART1_sendString
 
 .text.screen_write_formatted_text
-                0x0000000000003ca6       0x3c
+                0x0000000000003ce8       0x3c
  .text.screen_write_formatted_text
-                0x0000000000003ca6       0x3c build/default/production/SSD1306.o
-                0x0000000000003ca6                screen_write_formatted_text
+                0x0000000000003ce8       0x3c build/default/production/SSD1306.o
+                0x0000000000003ce8                screen_write_formatted_text
 
 .text.libgcc.builtins
-                0x0000000000003ce2       0x3c
+                0x0000000000003d24       0x3c
  .text.libgcc.builtins
-                0x0000000000003ce2       0x3c c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_ashrdi3.o)
-                0x0000000000003ce2                __ashrdi3
-                0x0000000000003ce6                __lshrdi3
+                0x0000000000003d24       0x3c c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_ashrdi3.o)
+                0x0000000000003d24                __ashrdi3
+                0x0000000000003d28                __lshrdi3
 
 .text.verify_crc8_cdma2000
-                0x0000000000003d1e       0x3a
+                0x0000000000003d60       0x3a
  .text.verify_crc8_cdma2000
-                0x0000000000003d1e       0x3a build/default/production/crc8.o
-                0x0000000000003d1e                verify_crc8_cdma2000
+                0x0000000000003d60       0x3a build/default/production/crc8.o
+                0x0000000000003d60                verify_crc8_cdma2000
 
 .text.target_out_of_range
-                0x0000000000003d58       0x3a
+                0x0000000000003d9a       0x3a
  .text.target_out_of_range
-                0x0000000000003d58       0x3a build/default/production/tracker.o
-                0x0000000000003d58                target_out_of_range
+                0x0000000000003d9a       0x3a build/default/production/tracker.o
+                0x0000000000003d9a                target_out_of_range
 
-.text.__out     0x0000000000003d92       0x3a
- .text.__out    0x0000000000003d92       0x3a c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
-                0x0000000000003d92                __out
+.text.__out     0x0000000000003dd4       0x3a
+ .text.__out    0x0000000000003dd4       0x3a c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
+                0x0000000000003dd4                __out
 
 .text.LatchSwitcher
-                0x0000000000003dcc       0x34
+                0x0000000000003e0e       0x34
  .text.LatchSwitcher
-                0x0000000000003dcc       0x34 build/default/production/Joystick.o
-                0x0000000000003dcc                LatchSwitcher
+                0x0000000000003e0e       0x34 build/default/production/Joystick.o
+                0x0000000000003e0e                LatchSwitcher
 
 .text.libgcc.prologue
-                0x0000000000003e00       0x32
+                0x0000000000003e42       0x32
  .text.libgcc.prologue
-                0x0000000000003e00       0x32 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_prologue.o)
-                0x0000000000003e00                __prologue_saves__
+                0x0000000000003e42       0x32 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_prologue.o)
+                0x0000000000003e42                __prologue_saves__
 
-.text.vfprintf  0x0000000000003e32       0x30
+.text.vfprintf  0x0000000000003e74       0x30
  .text.vfprintf
-                0x0000000000003e32       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vfprintf.o)
-                0x0000000000003e32                vfprintf
+                0x0000000000003e74       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(vfprintf.o)
+                0x0000000000003e74                vfprintf
 
 .text.libgcc.prologue
-                0x0000000000003e62       0x30
+                0x0000000000003ea4       0x30
  .text.libgcc.prologue
-                0x0000000000003e62       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_epilogue.o)
-                0x0000000000003e62                __epilogue_restores__
+                0x0000000000003ea4       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_epilogue.o)
+                0x0000000000003ea4                __epilogue_restores__
 
 .text.screen_init
-                0x0000000000003e92       0x2c
+                0x0000000000003ed4       0x2c
  .text.screen_init
-                0x0000000000003e92       0x2c build/default/production/SSD1306.o
-                0x0000000000003e92                screen_init
+                0x0000000000003ed4       0x2c build/default/production/SSD1306.o
+                0x0000000000003ed4                screen_init
 
 .text.Stepper_Run
-                0x0000000000003ebe       0x2a
+                0x0000000000003f00       0x2a
  .text.Stepper_Run
-                0x0000000000003ebe       0x2a build/default/production/motors.o
-                0x0000000000003ebe                Stepper_Run
+                0x0000000000003f00       0x2a build/default/production/motors.o
+                0x0000000000003f00                Stepper_Run
 
 .text.wait_TC_boot
-                0x0000000000003ee8       0x2a
+                0x0000000000003f2a       0x2a
  .text.wait_TC_boot
-                0x0000000000003ee8       0x2a build/default/production/timers.o
-                0x0000000000003ee8                wait_TC_boot
+                0x0000000000003f2a       0x2a build/default/production/timers.o
+                0x0000000000003f2a                wait_TC_boot
 
 .text.USART0_readChar
-                0x0000000000003f12       0x28
+                0x0000000000003f54       0x28
  .text.USART0_readChar
-                0x0000000000003f12       0x28 build/default/production/USART.o
-                0x0000000000003f12                USART0_readChar
+                0x0000000000003f54       0x28 build/default/production/USART.o
+                0x0000000000003f54                USART0_readChar
 
 .text.USART1_readChar
-                0x0000000000003f3a       0x28
+                0x0000000000003f7c       0x28
  .text.USART1_readChar
-                0x0000000000003f3a       0x28 build/default/production/USART.o
-                0x0000000000003f3a                USART1_readChar
+                0x0000000000003f7c       0x28 build/default/production/USART.o
+                0x0000000000003f7c                USART1_readChar
 
 .text.Stepper_Stop
-                0x0000000000003f62       0x28
+                0x0000000000003fa4       0x28
  .text.Stepper_Stop
-                0x0000000000003f62       0x28 build/default/production/motors.o
-                0x0000000000003f62                Stepper_Stop
+                0x0000000000003fa4       0x28 build/default/production/motors.o
+                0x0000000000003fa4                Stepper_Stop
 
 .text.libgcc.div
-                0x0000000000003f8a       0x28
+                0x0000000000003fcc       0x28
  .text.libgcc.div
-                0x0000000000003f8a       0x28 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_divmodhi4.o)
-                0x0000000000003f8a                _div
-                0x0000000000003f8a                __divmodhi4
+                0x0000000000003fcc       0x28 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_divmodhi4.o)
+                0x0000000000003fcc                _div
+                0x0000000000003fcc                __divmodhi4
 
 .text.libgcc.div
-                0x0000000000003fb2       0x28
+                0x0000000000003ff4       0x28
  .text.libgcc.div
-                0x0000000000003fb2       0x28 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodhi4.o)
-                0x0000000000003fb2                __udivmodhi4
+                0x0000000000003ff4       0x28 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivmodhi4.o)
+                0x0000000000003ff4                __udivmodhi4
 
 .text.crc8_cdma2000
-                0x0000000000003fda       0x24
+                0x000000000000401c       0x24
  .text.crc8_cdma2000
-                0x0000000000003fda       0x24 build/default/production/crc8.o
-                0x0000000000003fda                crc8_cdma2000
+                0x000000000000401c       0x24 build/default/production/crc8.o
+                0x000000000000401c                crc8_cdma2000
 
 .text.Stepper_init
-                0x0000000000003ffe       0x24
+                0x0000000000004040       0x24
  .text.Stepper_init
-                0x0000000000003ffe       0x24 build/default/production/motors.o
-                0x0000000000003ffe                Stepper_init
+                0x0000000000004040       0x24 build/default/production/motors.o
+                0x0000000000004040                Stepper_init
 
 .text.screen_command
-                0x0000000000004022       0x24
+                0x0000000000004064       0x24
  .text.screen_command
-                0x0000000000004022       0x24 build/default/production/SSD1306.o
-                0x0000000000004022                screen_command
+                0x0000000000004064       0x24 build/default/production/SSD1306.o
+                0x0000000000004064                screen_command
 
 .text.screen_data
-                0x0000000000004046       0x24
+                0x0000000000004088       0x24
  .text.screen_data
-                0x0000000000004046       0x24 build/default/production/SSD1306.o
-                0x0000000000004046                screen_data
+                0x0000000000004088       0x24 build/default/production/SSD1306.o
+                0x0000000000004088                screen_data
 
 .text.ADC0_init
-                0x000000000000406a       0x22
+                0x00000000000040ac       0x22
  .text.ADC0_init
-                0x000000000000406a       0x22 build/default/production/ADC.o
-                0x000000000000406a                ADC0_init
+                0x00000000000040ac       0x22 build/default/production/ADC.o
+                0x00000000000040ac                ADC0_init
 
 .text.Linear_Run
-                0x000000000000408c       0x22
+                0x00000000000040ce       0x22
  .text.Linear_Run
-                0x000000000000408c       0x22 build/default/production/motors.o
-                0x000000000000408c                Linear_Run
+                0x00000000000040ce       0x22 build/default/production/motors.o
+                0x00000000000040ce                Linear_Run
 
 .text.screen_write_text_aligned
-                0x00000000000040ae       0x22
+                0x00000000000040f0       0x22
  .text.screen_write_text_aligned
-                0x00000000000040ae       0x22 build/default/production/SSD1306.o
-                0x00000000000040ae                screen_write_text_aligned
+                0x00000000000040f0       0x22 build/default/production/SSD1306.o
+                0x00000000000040f0                screen_write_text_aligned
 
 .text.should_wake_up
-                0x00000000000040d0       0x22
+                0x0000000000004112       0x22
  .text.should_wake_up
-                0x00000000000040d0       0x22 build/default/production/tracker.o
-                0x00000000000040d0                should_wake_up
+                0x0000000000004112       0x22 build/default/production/tracker.o
+                0x0000000000004112                should_wake_up
 
-.text           0x00000000000040f2       0x22
- .text          0x00000000000040f2       0x22 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_round.o)
-                0x00000000000040f2                __fp_round
+.text           0x0000000000004134       0x22
+ .text          0x0000000000004134       0x22 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_round.o)
+                0x0000000000004134                __fp_round
 
 .text.Linear_Stop
-                0x0000000000004114       0x20
+                0x0000000000004156       0x20
  .text.Linear_Stop
-                0x0000000000004114       0x20 build/default/production/motors.o
-                0x0000000000004114                Linear_Stop
+                0x0000000000004156       0x20 build/default/production/motors.o
+                0x0000000000004156                Linear_Stop
 
 .text.Linear_init
-                0x0000000000004134       0x20
+                0x0000000000004176       0x20
  .text.Linear_init
-                0x0000000000004134       0x20 build/default/production/motors.o
-                0x0000000000004134                Linear_init
+                0x0000000000004176       0x20 build/default/production/motors.o
+                0x0000000000004176                Linear_init
 
-.text.libgcc    0x0000000000004154       0x20
- .text.libgcc   0x0000000000004154       0x20 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_negdi2.o)
-                0x0000000000004154                __negdi2
+.text.TCB2_ON   0x0000000000004196       0x20
+ .text.TCB2_ON  0x0000000000004196       0x20 build/default/production/timers.o
+                0x0000000000004196                TCB2_ON
+
+.text.libgcc    0x00000000000041b6       0x20
+ .text.libgcc   0x00000000000041b6       0x20 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_negdi2.o)
+                0x00000000000041b6                __negdi2
 
 .text.CLOCK_INHF_clock_init
-                0x0000000000004174       0x1e
+                0x00000000000041d6       0x1e
  .text.CLOCK_INHF_clock_init
-                0x0000000000004174       0x1e build/default/production/CLK.o
-                0x0000000000004174                CLOCK_INHF_clock_init
+                0x00000000000041d6       0x1e build/default/production/CLK.o
+                0x00000000000041d6                CLOCK_INHF_clock_init
 
 .text.libgcc.mul
-                0x0000000000004192       0x1e
+                0x00000000000041f4       0x1e
  .text.libgcc.mul
-                0x0000000000004192       0x1e c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_umulhisi3.o)
-                0x0000000000004192                __umulhisi3
+                0x00000000000041f4       0x1e c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_umulhisi3.o)
+                0x00000000000041f4                __umulhisi3
 
-.text.az_error  0x00000000000041b0       0x1c
+.text.az_error  0x0000000000004212       0x1c
  .text.az_error
-                0x00000000000041b0       0x1c build/default/production/tracker.o
-                0x00000000000041b0                az_error
+                0x0000000000004212       0x1c build/default/production/tracker.o
+                0x0000000000004212                az_error
 
-.text.el_error  0x00000000000041cc       0x1c
+.text.el_error  0x000000000000422e       0x1c
  .text.el_error
-                0x00000000000041cc       0x1c build/default/production/tracker.o
-                0x00000000000041cc                el_error
+                0x000000000000422e       0x1c build/default/production/tracker.o
+                0x000000000000422e                el_error
 
 .text.libgcc.div
-                0x00000000000041e8       0x1c
+                0x000000000000424a       0x1c
  .text.libgcc.div
-                0x00000000000041e8       0x1c c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivdi3.o)
-                0x00000000000041e8                __umoddi3
-                0x00000000000041ec                __udivdi3
-                0x00000000000041ee                __udivdi3_umoddi3
+                0x000000000000424a       0x1c c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_udivdi3.o)
+                0x000000000000424a                __umoddi3
+                0x000000000000424e                __udivdi3
+                0x0000000000004250                __udivdi3_umoddi3
 
-.text.strlen    0x0000000000004204       0x1c
- .text.strlen   0x0000000000004204       0x1c c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strlen.o)
-                0x0000000000004204                strlen
+.text.strlen    0x0000000000004266       0x1c
+ .text.strlen   0x0000000000004266       0x1c c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strlen.o)
+                0x0000000000004266                strlen
 
 .text.USART0_init
-                0x0000000000004220       0x1a
+                0x0000000000004282       0x1a
  .text.USART0_init
-                0x0000000000004220       0x1a build/default/production/USART.o
-                0x0000000000004220                USART0_init
+                0x0000000000004282       0x1a build/default/production/USART.o
+                0x0000000000004282                USART0_init
 
 .text.WS_Filter
-                0x000000000000423a       0x18
+                0x000000000000429c       0x18
  .text.WS_Filter
-                0x000000000000423a       0x18 build/default/production/Communication.o
-                0x000000000000423a                WS_Filter
+                0x000000000000429c       0x18 build/default/production/Communication.o
+                0x000000000000429c                WS_Filter
 
 .text.USART1_init
-                0x0000000000004252       0x16
+                0x00000000000042b4       0x16
  .text.USART1_init
-                0x0000000000004252       0x16 build/default/production/USART.o
-                0x0000000000004252                USART1_init
+                0x00000000000042b4       0x16 build/default/production/USART.o
+                0x00000000000042b4                USART1_init
 
 .text.RTC_Checker
-                0x0000000000004268       0x16
+                0x00000000000042ca       0x16
  .text.RTC_Checker
-                0x0000000000004268       0x16 build/default/production/timers.o
-                0x0000000000004268                RTC_Checker
+                0x00000000000042ca       0x16 build/default/production/timers.o
+                0x00000000000042ca                RTC_Checker
 
 .text.TCB0_Checker
-                0x000000000000427e       0x16
+                0x00000000000042e0       0x16
  .text.TCB0_Checker
-                0x000000000000427e       0x16 build/default/production/timers.o
-                0x000000000000427e                TCB0_Checker
+                0x00000000000042e0       0x16 build/default/production/timers.o
+                0x00000000000042e0                TCB0_Checker
 
 .text.TCB1_Checker
-                0x0000000000004294       0x16
+                0x00000000000042f6       0x16
  .text.TCB1_Checker
-                0x0000000000004294       0x16 build/default/production/timers.o
-                0x0000000000004294                TCB1_Checker
+                0x00000000000042f6       0x16 build/default/production/timers.o
+                0x00000000000042f6                TCB1_Checker
 
-.text.exit      0x00000000000042aa       0x16
- .text.exit     0x00000000000042aa       0x16 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(exit.o)
-                0x00000000000042aa                exit
+.text.exit      0x000000000000430c       0x16
+ .text.exit     0x000000000000430c       0x16 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(exit.o)
+                0x000000000000430c                exit
 
-.text.RTC_OFF   0x00000000000042c0       0x14
- .text.RTC_OFF  0x00000000000042c0       0x14 build/default/production/timers.o
-                0x00000000000042c0                RTC_OFF
+.text.RTC_OFF   0x0000000000004322       0x14
+ .text.RTC_OFF  0x0000000000004322       0x14 build/default/production/timers.o
+                0x0000000000004322                RTC_OFF
 
-.text.I2C_init  0x00000000000042d4       0x14
+.text.I2C_init  0x0000000000004336       0x14
  .text.I2C_init
-                0x00000000000042d4       0x14 build/default/production/i2c.o
-                0x00000000000042d4                I2C_init
+                0x0000000000004336       0x14 build/default/production/i2c.o
+                0x0000000000004336                I2C_init
 
 .text.Read_Stepper_PEND
-                0x00000000000042e8       0x12
+                0x000000000000434a       0x12
  .text.Read_Stepper_PEND
-                0x00000000000042e8       0x12 build/default/production/motors.o
-                0x00000000000042e8                Read_Stepper_PEND
+                0x000000000000434a       0x12 build/default/production/motors.o
+                0x000000000000434a                Read_Stepper_PEND
 
 .text.libgcc.mul
-                0x00000000000042fa       0x12
+                0x000000000000435c       0x12
  .text.libgcc.mul
-                0x00000000000042fa       0x12 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3_6.o)
-                0x00000000000042fa                __muldi3_6
+                0x000000000000435c       0x12 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_muldi3_6.o)
+                0x000000000000435c                __muldi3_6
 
-.text.memset    0x000000000000430c       0x12
- .text.memset   0x000000000000430c       0x12 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(memset.o)
-                0x000000000000430c                memset
+.text.memset    0x000000000000436e       0x12
+ .text.memset   0x000000000000436e       0x12 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(memset.o)
+                0x000000000000436e                memset
 
-.text.toupper   0x000000000000431e       0x12
- .text.toupper  0x000000000000431e       0x12 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(toupper.o)
-                0x000000000000431e                toupper
+.text.toupper   0x0000000000004380       0x12
+ .text.toupper  0x0000000000004380       0x12 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(toupper.o)
+                0x0000000000004380                toupper
 
-.text.libgcc    0x0000000000004330       0x12
- .text.libgcc   0x0000000000004330       0x12 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_cmpdi2_with_0.o)
-                0x0000000000004330                __cmpdi2_with_0
+.text.libgcc    0x0000000000004392       0x12
+ .text.libgcc   0x0000000000004392       0x12 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrxmega2/memx-const/mapped\libgcc.a(_cmpdi2_with_0.o)
+                0x0000000000004392                __cmpdi2_with_0
 
 .text.Read_Stepper_ALM
-                0x0000000000004342       0x10
+                0x00000000000043a4       0x10
  .text.Read_Stepper_ALM
-                0x0000000000004342       0x10 build/default/production/motors.o
-                0x0000000000004342                Read_Stepper_ALM
+                0x00000000000043a4       0x10 build/default/production/motors.o
+                0x00000000000043a4                Read_Stepper_ALM
 
-.text.strcpy    0x0000000000004352       0x10
- .text.strcpy   0x0000000000004352       0x10 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strcpy.o)
-                0x0000000000004352                strcpy
+.text.strcpy    0x00000000000043b4       0x10
+ .text.strcpy   0x00000000000043b4       0x10 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(strcpy.o)
+                0x00000000000043b4                strcpy
 
-.text.tolower   0x0000000000004362       0x10
- .text.tolower  0x0000000000004362       0x10 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(tolower.o)
-                0x0000000000004362                tolower
+.text.tolower   0x00000000000043c4       0x10
+ .text.tolower  0x00000000000043c4       0x10 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(tolower.o)
+                0x00000000000043c4                tolower
 
 .text.USART0_sendChar
-                0x0000000000004372        0xe
+                0x00000000000043d4        0xe
  .text.USART0_sendChar
-                0x0000000000004372        0xe build/default/production/USART.o
-                0x0000000000004372                USART0_sendChar
+                0x00000000000043d4        0xe build/default/production/USART.o
+                0x00000000000043d4                USART0_sendChar
 
 .text.USART1_sendChar
-                0x0000000000004380        0xe
+                0x00000000000043e2        0xe
  .text.USART1_sendChar
-                0x0000000000004380        0xe build/default/production/USART.o
-                0x0000000000004380                USART1_sendChar
+                0x00000000000043e2        0xe build/default/production/USART.o
+                0x00000000000043e2                USART1_sendChar
 
 .text.ReadButton
-                0x000000000000438e        0xe
+                0x00000000000043f0        0xe
  .text.ReadButton
-                0x000000000000438e        0xe build/default/production/Joystick.o
-                0x000000000000438e                ReadButton
+                0x00000000000043f0        0xe build/default/production/Joystick.o
+                0x00000000000043f0                ReadButton
 
-.text           0x000000000000439c        0xe
- .text          0x000000000000439c        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(addsf3.o)
-                0x000000000000439c                __subsf3
-                0x000000000000439e                __addsf3
+.text           0x00000000000043fe        0xe
+ .text          0x00000000000043fe        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(addsf3.o)
+                0x00000000000043fe                __subsf3
+                0x0000000000004400                __addsf3
 
-.text           0x00000000000043aa        0xe
- .text          0x00000000000043aa        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_pscA.o)
-                0x00000000000043aa                __fp_pscA
+.text           0x000000000000440c        0xe
+ .text          0x000000000000440c        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_pscA.o)
+                0x000000000000440c                __fp_pscA
 
-.text           0x00000000000043b8        0xe
- .text          0x00000000000043b8        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_pscB.o)
-                0x00000000000043b8                __fp_pscB
+.text           0x000000000000441a        0xe
+ .text          0x000000000000441a        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_pscB.o)
+                0x000000000000441a                __fp_pscB
 
-.text           0x00000000000043c6        0xe
- .text          0x00000000000043c6        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_zero.o)
-                0x00000000000043c6                __fp_zero
-                0x00000000000043c8                __fp_szero
+.text           0x0000000000004428        0xe
+ .text          0x0000000000004428        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_zero.o)
+                0x0000000000004428                __fp_zero
+                0x000000000000442a                __fp_szero
 
-.text           0x00000000000043d4        0xe
- .text          0x00000000000043d4        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fixsfsi.o)
-                0x00000000000043d4                __fixsfsi
+.text           0x0000000000004436        0xe
+ .text          0x0000000000004436        0xe c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fixsfsi.o)
+                0x0000000000004436                __fixsfsi
 
 .text.Stepper_Enable
-                0x00000000000043e2        0xc
+                0x0000000000004444        0xc
  .text.Stepper_Enable
-                0x00000000000043e2        0xc build/default/production/motors.o
-                0x00000000000043e2                Stepper_Enable
+                0x0000000000004444        0xc build/default/production/motors.o
+                0x0000000000004444                Stepper_Enable
 
 .text.Stepper_Disable
-                0x00000000000043ee        0xc
+                0x0000000000004450        0xc
  .text.Stepper_Disable
-                0x00000000000043ee        0xc build/default/production/motors.o
-                0x00000000000043ee                Stepper_Disable
+                0x0000000000004450        0xc build/default/production/motors.o
+                0x0000000000004450                Stepper_Disable
 
 .text.Linear_Enable
-                0x00000000000043fa        0xc
+                0x000000000000445c        0xc
  .text.Linear_Enable
-                0x00000000000043fa        0xc build/default/production/motors.o
-                0x00000000000043fa                Linear_Enable
+                0x000000000000445c        0xc build/default/production/motors.o
+                0x000000000000445c                Linear_Enable
 
 .text.Linear_Disable
-                0x0000000000004406        0xc
+                0x0000000000004468        0xc
  .text.Linear_Disable
-                0x0000000000004406        0xc build/default/production/motors.o
-                0x0000000000004406                Linear_Disable
+                0x0000000000004468        0xc build/default/production/motors.o
+                0x0000000000004468                Linear_Disable
 
 .text.Stepper_Set_Dir_F
-                0x0000000000004412        0xc
+                0x0000000000004474        0xc
  .text.Stepper_Set_Dir_F
-                0x0000000000004412        0xc build/default/production/motors.o
-                0x0000000000004412                Stepper_Set_Dir_F
+                0x0000000000004474        0xc build/default/production/motors.o
+                0x0000000000004474                Stepper_Set_Dir_F
 
 .text.Stepper_Set_Dir_B
-                0x000000000000441e        0xc
+                0x0000000000004480        0xc
  .text.Stepper_Set_Dir_B
-                0x000000000000441e        0xc build/default/production/motors.o
-                0x000000000000441e                Stepper_Set_Dir_B
+                0x0000000000004480        0xc build/default/production/motors.o
+                0x0000000000004480                Stepper_Set_Dir_B
 
 .text.Linear_Set_Dir_F
-                0x000000000000442a        0xc
+                0x000000000000448c        0xc
  .text.Linear_Set_Dir_F
-                0x000000000000442a        0xc build/default/production/motors.o
-                0x000000000000442a                Linear_Set_Dir_F
+                0x000000000000448c        0xc build/default/production/motors.o
+                0x000000000000448c                Linear_Set_Dir_F
 
 .text.Linear_Set_Dir_B
-                0x0000000000004436        0xc
+                0x0000000000004498        0xc
  .text.Linear_Set_Dir_B
-                0x0000000000004436        0xc build/default/production/motors.o
-                0x0000000000004436                Linear_Set_Dir_B
+                0x0000000000004498        0xc build/default/production/motors.o
+                0x0000000000004498                Linear_Set_Dir_B
 
 .text.TCB0_init
-                0x0000000000004442        0xc
+                0x00000000000044a4        0xc
  .text.TCB0_init
-                0x0000000000004442        0xc build/default/production/timers.o
-                0x0000000000004442                TCB0_init
+                0x00000000000044a4        0xc build/default/production/timers.o
+                0x00000000000044a4                TCB0_init
 
-.text.TCB0_OFF  0x000000000000444e        0xc
+.text.TCB0_OFF  0x00000000000044b0        0xc
  .text.TCB0_OFF
-                0x000000000000444e        0xc build/default/production/timers.o
-                0x000000000000444e                TCB0_OFF
+                0x00000000000044b0        0xc build/default/production/timers.o
+                0x00000000000044b0                TCB0_OFF
 
 .text.TCB1_init
-                0x000000000000445a        0xc
+                0x00000000000044bc        0xc
  .text.TCB1_init
-                0x000000000000445a        0xc build/default/production/timers.o
-                0x000000000000445a                TCB1_init
+                0x00000000000044bc        0xc build/default/production/timers.o
+                0x00000000000044bc                TCB1_init
 
-.text.TCB1_OFF  0x0000000000004466        0xc
+.text.TCB1_OFF  0x00000000000044c8        0xc
  .text.TCB1_OFF
-                0x0000000000004466        0xc build/default/production/timers.o
-                0x0000000000004466                TCB1_OFF
+                0x00000000000044c8        0xc build/default/production/timers.o
+                0x00000000000044c8                TCB1_OFF
 
-.text           0x0000000000004472        0xc
- .text          0x0000000000004472        0xc c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_inf.o)
-                0x0000000000004472                __fp_inf
+.text.TCB2_init
+                0x00000000000044d4        0xc
+ .text.TCB2_init
+                0x00000000000044d4        0xc build/default/production/timers.o
+                0x00000000000044d4                TCB2_init
 
-.text.avrlibc   0x000000000000447e        0xc
- .text.avrlibc  0x000000000000447e        0xc C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped\libavr64dd32.a(ccp_write.o)
-                0x000000000000447e                ccp_write_io
+.text.TCB2_OFF  0x00000000000044e0        0xc
+ .text.TCB2_OFF
+                0x00000000000044e0        0xc build/default/production/timers.o
+                0x00000000000044e0                TCB2_OFF
+
+.text           0x00000000000044ec        0xc
+ .text          0x00000000000044ec        0xc c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_inf.o)
+                0x00000000000044ec                __fp_inf
+
+.text.avrlibc   0x00000000000044f8        0xc
+ .text.avrlibc  0x00000000000044f8        0xc C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped\libavr64dd32.a(ccp_write.o)
+                0x00000000000044f8                ccp_write_io
 
 .text.Read_LinearMotor_EF
-                0x000000000000448a        0xa
+                0x0000000000004504        0xa
  .text.Read_LinearMotor_EF
-                0x000000000000448a        0xa build/default/production/motors.o
-                0x000000000000448a                Read_LinearMotor_EF
+                0x0000000000004504        0xa build/default/production/motors.o
+                0x0000000000004504                Read_LinearMotor_EF
 
-.text           0x0000000000004494        0xa
- .text          0x0000000000004494        0xa c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(cmpsf2.o)
-                0x0000000000004494                __nesf2
-                0x0000000000004494                __eqsf2
-                0x0000000000004494                __cmpsf2
-                0x0000000000004494                __ltsf2
-                0x0000000000004494                __lesf2
+.text           0x000000000000450e        0xa
+ .text          0x000000000000450e        0xa c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(cmpsf2.o)
+                0x000000000000450e                __nesf2
+                0x000000000000450e                __eqsf2
+                0x000000000000450e                __cmpsf2
+                0x000000000000450e                __ltsf2
+                0x000000000000450e                __lesf2
 
-.text           0x000000000000449e        0xa
- .text          0x000000000000449e        0xa c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(gesf2.o)
-                0x000000000000449e                __gesf2
-                0x000000000000449e                __gtsf2
+.text           0x0000000000004518        0xa
+ .text          0x0000000000004518        0xa c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(gesf2.o)
+                0x0000000000004518                __gesf2
+                0x0000000000004518                __gtsf2
 
 .text.WS_OnStart
-                0x00000000000044a8        0x8
+                0x0000000000004522        0x8
  .text.WS_OnStart
-                0x00000000000044a8        0x8 build/default/production/Communication.o
-                0x00000000000044a8                WS_OnStart
+                0x0000000000004522        0x8 build/default/production/Communication.o
+                0x0000000000004522                WS_OnStart
 
-.text.WS_OnEnd  0x00000000000044b0        0x8
+.text.WS_OnEnd  0x000000000000452a        0x8
  .text.WS_OnEnd
-                0x00000000000044b0        0x8 build/default/production/Communication.o
-                0x00000000000044b0                WS_OnEnd
+                0x000000000000452a        0x8 build/default/production/Communication.o
+                0x000000000000452a                WS_OnEnd
 
-.text           0x00000000000044b8        0x8
- .text          0x00000000000044b8        0x8 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(divsf3.o)
-                0x00000000000044b8                __divsf3
+.text           0x0000000000004532        0x8
+ .text          0x0000000000004532        0x8 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(divsf3.o)
+                0x0000000000004532                __divsf3
 
-.text           0x00000000000044c0        0x8
- .text          0x00000000000044c0        0x8 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(mulsf3.o)
-                0x00000000000044c0                __mulsf3
+.text           0x000000000000453a        0x8
+ .text          0x000000000000453a        0x8 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(mulsf3.o)
+                0x000000000000453a                __mulsf3
 
-.text           0x00000000000044c8        0x6
- .text          0x00000000000044c8        0x6 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_nan.o)
-                0x00000000000044c8                __fp_nan
+.text           0x0000000000004542        0x6
+ .text          0x0000000000004542        0x6 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libm.a(fp_nan.o)
+                0x0000000000004542                __fp_nan
 
-.text           0x00000000000044ce        0x4
- .text          0x00000000000044ce        0x4 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
-                0x00000000000044ce                __vector_22
-                0x00000000000044ce                __vector_28
-                0x00000000000044ce                __vector_1
-                0x00000000000044ce                __vector_32
-                0x00000000000044ce                __vector_34
-                0x00000000000044ce                __vector_24
-                0x00000000000044ce                __vector_12
-                0x00000000000044ce                __bad_interrupt
-                0x00000000000044ce                __vector_6
-                0x00000000000044ce                __vector_31
-                0x00000000000044ce                __vector_35
-                0x00000000000044ce                __vector_3
-                0x00000000000044ce                __vector_23
-                0x00000000000044ce                __vector_30
-                0x00000000000044ce                __vector_25
-                0x00000000000044ce                __vector_11
-                0x00000000000044ce                __vector_13
-                0x00000000000044ce                __vector_17
-                0x00000000000044ce                __vector_19
-                0x00000000000044ce                __vector_7
-                0x00000000000044ce                __vector_27
-                0x00000000000044ce                __vector_5
-                0x00000000000044ce                __vector_33
-                0x00000000000044ce                __vector_4
-                0x00000000000044ce                __vector_9
-                0x00000000000044ce                __vector_2
-                0x00000000000044ce                __vector_21
-                0x00000000000044ce                __vector_15
-                0x00000000000044ce                __vector_29
-                0x00000000000044ce                __vector_8
-                0x00000000000044ce                __vector_26
-                0x00000000000044ce                __vector_14
-                0x00000000000044ce                __vector_10
-                0x00000000000044ce                __vector_16
-                0x00000000000044ce                __vector_18
-                0x00000000000044ce                __vector_20
+.text           0x0000000000004548        0x4
+ .text          0x0000000000004548        0x4 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/AVR-Dx_DFP/2.8.343/xc8/avr/lib/avrxmega2/memx-const/mapped/crtavr64dd32.o
+                0x0000000000004548                __vector_22
+                0x0000000000004548                __vector_28
+                0x0000000000004548                __vector_1
+                0x0000000000004548                __vector_32
+                0x0000000000004548                __vector_34
+                0x0000000000004548                __vector_24
+                0x0000000000004548                __vector_12
+                0x0000000000004548                __bad_interrupt
+                0x0000000000004548                __vector_6
+                0x0000000000004548                __vector_31
+                0x0000000000004548                __vector_35
+                0x0000000000004548                __vector_3
+                0x0000000000004548                __vector_23
+                0x0000000000004548                __vector_30
+                0x0000000000004548                __vector_25
+                0x0000000000004548                __vector_11
+                0x0000000000004548                __vector_13
+                0x0000000000004548                __vector_17
+                0x0000000000004548                __vector_19
+                0x0000000000004548                __vector_7
+                0x0000000000004548                __vector_27
+                0x0000000000004548                __vector_5
+                0x0000000000004548                __vector_33
+                0x0000000000004548                __vector_4
+                0x0000000000004548                __vector_9
+                0x0000000000004548                __vector_2
+                0x0000000000004548                __vector_21
+                0x0000000000004548                __vector_15
+                0x0000000000004548                __vector_29
+                0x0000000000004548                __vector_8
+                0x0000000000004548                __vector_26
+                0x0000000000004548                __vector_14
+                0x0000000000004548                __vector_10
+                0x0000000000004548                __vector_16
+                0x0000000000004548                __vector_18
+                0x0000000000004548                __vector_20
 
 .text.Top_Filter
-                0x00000000000044d2        0x4
+                0x000000000000454c        0x4
  .text.Top_Filter
-                0x00000000000044d2        0x4 build/default/production/Communication.o
-                0x00000000000044d2                Top_Filter
+                0x000000000000454c        0x4 build/default/production/Communication.o
+                0x000000000000454c                Top_Filter
 
-.text._Exit     0x00000000000044d6        0x4
- .text._Exit    0x00000000000044d6        0x4 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(_Exit.o)
-                0x00000000000044d6                _Exit
+.text._Exit     0x0000000000004550        0x4
+ .text._Exit    0x0000000000004550        0x4 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(_Exit.o)
+                0x0000000000004550                _Exit
 
 .text.__dummy_fini
-                0x00000000000044da        0x2
+                0x0000000000004554        0x2
  .text.__dummy_fini
-                0x00000000000044da        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(exit.o)
-                0x00000000000044da                _fini
+                0x0000000000004554        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(exit.o)
+                0x0000000000004554                _fini
 
 .text.__dummy_funcs_on_exit
-                0x00000000000044dc        0x2
+                0x0000000000004556        0x2
  .text.__dummy_funcs_on_exit
-                0x00000000000044dc        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(exit.o)
-                0x00000000000044dc                __funcs_on_exit
+                0x0000000000004556        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(exit.o)
+                0x0000000000004556                __funcs_on_exit
 
 .text.__dummy_simulator_exit
-                0x00000000000044de        0x2
+                0x0000000000004558        0x2
  .text.__dummy_simulator_exit
-                0x00000000000044de        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(exit.o)
-                0x00000000000044de                __simulator_exit
+                0x0000000000004558        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(exit.o)
+                0x0000000000004558                __simulator_exit
 
-.data.font      0x0000000000806002      0x325 load address 0x00000000000044e0
+.data.font      0x0000000000806002      0x325 load address 0x000000000000455a
  .data.font     0x0000000000806002      0x325 build/default/production/SSD1306.o
                 0x0000000000806002                font
 
-.data.linear    0x0000000000806327       0x2a load address 0x0000000000004805
+.data.linear    0x0000000000806327       0x2a load address 0x000000000000487f
  .data.linear   0x0000000000806327       0x2a build/default/production/motors.o
                 0x0000000000806327                linear
 
-.data.stepper   0x0000000000806351       0x2a load address 0x000000000000482f
+.data.stepper   0x0000000000806351       0x2a load address 0x00000000000048a9
  .data.stepper  0x0000000000806351       0x2a build/default/production/motors.o
                 0x0000000000806351                stepper
 
 .data.ssd1306Commands
-                0x000000000080637b       0x1a load address 0x0000000000004859
+                0x000000000080637b       0x1a load address 0x00000000000048d3
  .data.ssd1306Commands
                 0x000000000080637b       0x1a build/default/production/SSD1306.o
                 0x000000000080637b                ssd1306Commands
 
 .rodata.state_table
-                0x0000000000806395       0x16 load address 0x0000000000004873
+                0x0000000000806395       0x16 load address 0x00000000000048ed
  .rodata.state_table
                 0x0000000000806395       0x16 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_core.o)
 
 .data.weather_station
-                0x00000000008063ab       0x15 load address 0x0000000000004889
+                0x00000000008063ab       0x15 load address 0x0000000000004903
  .data.weather_station
                 0x00000000008063ab       0x15 build/default/production/Communication.o
                 0x00000000008063ab                weather_station
 
 .data.top_controller
-                0x00000000008063c0       0x15 load address 0x000000000000489e
+                0x00000000008063c0       0x15 load address 0x0000000000004918
  .data.top_controller
                 0x00000000008063c0       0x15 build/default/production/Communication.o
                 0x00000000008063c0                top_controller
 
-.rodata         0x00000000008063f6       0x10 load address 0x00000000000048b3
+.rodata         0x00000000008063f6       0x10 load address 0x000000000000492d
  .rodata        0x00000000008063f6       0x10 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_a.o)
 
-.rodata         0x0000000000806406       0x10 load address 0x00000000000048c3
+.rodata         0x0000000000806406       0x10 load address 0x000000000000493d
  .rodata        0x0000000000806406       0x10 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_fp.o)
 
 .data.sensor_data
-                0x0000000000806416        0xc load address 0x00000000000048d3
+                0x0000000000806416        0xc load address 0x000000000000494d
  .data.sensor_data
                 0x0000000000806416        0xc build/default/production/Communication.o
                 0x0000000000806416                sensor_data
 
-.data.ws_data   0x0000000000806422        0xb load address 0x00000000000048df
+.data.ws_data   0x0000000000806422        0xb load address 0x0000000000004959
  .data.ws_data  0x0000000000806422        0xb build/default/production/Communication.o
                 0x0000000000806422                ws_data
 
-.data.tracker   0x000000000080642d        0x9 load address 0x00000000000048ea
+.data.tracker   0x000000000080642d        0x9 load address 0x0000000000004964
  .data.tracker  0x000000000080642d        0x9 build/default/production/tracker.o
                 0x000000000080642d                tracker
 
-.data.LI        0x0000000000806436        0x7 load address 0x00000000000048f3
+.data.LI        0x0000000000806436        0x7 load address 0x000000000000496d
  .data.LI       0x0000000000806436        0x7 build/default/production/ADC.o
                 0x0000000000806436                LI
 
-.data.LU        0x000000000080643d        0x7 load address 0x00000000000048fa
+.data.LU        0x000000000080643d        0x7 load address 0x0000000000004974
  .data.LU       0x000000000080643d        0x7 build/default/production/ADC.o
                 0x000000000080643d                LU
 
-.data.SI        0x0000000000806444        0x7 load address 0x0000000000004901
+.data.SI        0x0000000000806444        0x7 load address 0x000000000000497b
  .data.SI       0x0000000000806444        0x7 build/default/production/ADC.o
                 0x0000000000806444                SI
 
-.data.SU        0x000000000080644b        0x7 load address 0x0000000000004908
+.data.SU        0x000000000080644b        0x7 load address 0x0000000000004982
  .data.SU       0x000000000080644b        0x7 build/default/production/ADC.o
                 0x000000000080644b                SU
 
-.data.JY        0x0000000000806452        0x7 load address 0x000000000000490f
+.data.JY        0x0000000000806452        0x7 load address 0x0000000000004989
  .data.JY       0x0000000000806452        0x7 build/default/production/ADC.o
                 0x0000000000806452                JY
 
-.data.JX        0x0000000000806459        0x7 load address 0x0000000000004916
+.data.JX        0x0000000000806459        0x7 load address 0x0000000000004990
  .data.JX       0x0000000000806459        0x7 build/default/production/ADC.o
                 0x0000000000806459                JX
 
 .rodata.nuls.2781
-                0x0000000000806460        0x7 load address 0x000000000000491d
+                0x0000000000806460        0x7 load address 0x0000000000004997
  .rodata.nuls.2781
                 0x0000000000806460        0x7 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__fmt_s.o)
 
 .rodata.nilstr.3022
-                0x0000000000806467        0x6 load address 0x0000000000004924
+                0x0000000000806467        0x6 load address 0x000000000000499e
  .rodata.nilstr.3022
                 0x0000000000806467        0x6 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrxmega2/memx-const/mapped\libc.a(__printf_64bit_arg_support.o)
 
-.data.I2C       0x0000000000806472        0x5 load address 0x000000000000492a
+.data.I2C       0x0000000000806472        0x5 load address 0x00000000000049a4
  .data.I2C      0x0000000000806472        0x5 build/default/production/i2c.o
                 0x0000000000806472                I2C
 
 .data.screen_timer
-                0x0000000000806477        0x5 load address 0x000000000000492f
+                0x0000000000806477        0x5 load address 0x00000000000049a9
  .data.screen_timer
                 0x0000000000806477        0x5 build/default/production/windows.o
                 0x0000000000806477                screen_timer
 
 .data.ssd1306Wake
-                0x000000000080647c        0x4 load address 0x0000000000004934
+                0x0000000000806480        0x4 load address 0x00000000000049ae
  .data.ssd1306Wake
-                0x000000000080647c        0x4 build/default/production/SSD1306.o
-                0x000000000080647c                ssd1306Wake
+                0x0000000000806480        0x4 build/default/production/SSD1306.o
+                0x0000000000806480                ssd1306Wake
 
 .data.ssd1306Sleep
-                0x0000000000806480        0x4 load address 0x0000000000004938
+                0x0000000000806484        0x4 load address 0x00000000000049b2
  .data.ssd1306Sleep
-                0x0000000000806480        0x4 build/default/production/SSD1306.o
-                0x0000000000806480                ssd1306Sleep
+                0x0000000000806484        0x4 build/default/production/SSD1306.o
+                0x0000000000806484                ssd1306Sleep

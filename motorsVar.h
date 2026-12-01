@@ -36,9 +36,9 @@ both_motor_t stepper = {
         .stop = Stepper_Stop,
         .read_error = Read_Stepper_ALM, //not used but still i keep it
         .read_position = Read_Stepper_PEND, //not used but still i keep it
-        .timer_set = RTC_ON, //use ms timer
-        .time_checker = RTC_Checker,
-        .time_stop = RTC_OFF,
+        .timer_set = TCB2_ON, //use partial real ms timer
+        .time_checker = TCB2_Checker,
+        .time_stop = TCB2_OFF,
         .read_UI = ADC_read_stepper_UI
     },
 
