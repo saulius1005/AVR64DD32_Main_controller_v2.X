@@ -14,7 +14,7 @@ extern "C" {
 
 analog_t JX = {
     JX_ch,
-    ADC_MUXPOS_AIN30_gc,//adc channel PC1
+    ADC_MUXPOS_AIN30_gc,//adc channel PC1//wiring diagram keep swaped value and now i fix them before in circuit AIN30 was "7"pin and AIN29 "8"... past me should get some slap!
     VREF_REFSEL_VDD_gc,//reference
     0, //result
     0, //output for weather station
@@ -55,13 +55,6 @@ analog_t LI = {
     0, //result
     0, //output for weather station
 };     
-analog_t MCU = {
-    MCU_ch,
-    ADC_MUXPOS_VDDDIV10_gc,
-    VREF_REFSEL_1V024_gc,
-    5000, //as default MCU voltage is 5.00V
-    0,
-};
 
 #ifdef	__cplusplus
 }

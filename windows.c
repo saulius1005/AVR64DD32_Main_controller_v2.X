@@ -38,7 +38,8 @@ void show_window(){
     if(screen_timer.sleep)//ignore if screen sleeping
         return;
     
-    screen_write_formatted_text("%d", 0, ALIGN_LEFT, screen_timer.seconds); //keeping sleep timer
+    screen_write_formatted_text("%2d%2d", 0, ALIGN_LEFT, Joystick.X_Axis, Joystick.Y_Axis); //keeping sleep timer
+    //screen_write_formatted_text("%d", 0, ALIGN_LEFT, screen_timer.seconds); //keeping sleep timer
     
     screen_write_formatted_text("%s  ID%s", 0, ALIGN_RIGHT, Joystick.ModeSelect ? "Manual mode": " Auto mode ", ws_data.Device_ID);
 

@@ -34,6 +34,15 @@ typedef enum {
     DIR_DONE            
 }ChangeDirState_t;
 
+typedef enum {    
+    T_SLEEP = 0,
+    T_ENABLE,
+    T_DIR_PREP,
+    T_SPIN,
+    T_STOP,
+    T_DISABLE
+}TrackingStates_t; 
+
 typedef struct { //calback for both motors are the same
     void (*init)(void);
     void (*enable)(void);
@@ -55,6 +64,8 @@ typedef struct {
     uint16_t wait_time;    
     MotorEnablingState_t enstate;
     ChangeDirState_t dirstate;
+    TrackingStates_t TrackerState;
+    int8_t *JoysticAxis;
     
     PORT_t *port;
     uint8_t enable_pin;
@@ -74,6 +85,7 @@ extern both_motor_t linear;
 
 void Stepper_init();
 void Stepper_Enable();
+void Stepper_Disable();
 void Stepper_Set_Dir_F();
 void Stepper_Set_Dir_B();
 void Stepper_Run();
@@ -83,6 +95,7 @@ bool Read_Stepper_PEND();
 
 void Linear_init();
 void Linear_Enable();
+void Linear_Disable();
 void Linear_Set_Dir_F();
 void Linear_Set_Dir_B();
 void Linear_Run();

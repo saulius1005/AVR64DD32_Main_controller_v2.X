@@ -19,19 +19,8 @@ extern "C" {
 #define MIN_ELEVATION 500 //5.00
 #define MAX_ELEVATION 6000 //60.00   
 
-typedef enum {    
-    T_SLEEP = 0,
-    T_ENABLE,
-    T_DIR_PREP,
-    T_SPIN,
-    T_STOP,
-    T_DISABLE
-}tracking_states_t;    
-    
-    
 typedef struct{
-    uint8_t error_code;
-    tracking_states_t State;
+    uint8_t error_code; //for raport to ws
     uint16_t *CurrentAZ;
     int16_t *CurrentEL;
     uint16_t *TargetAZ;

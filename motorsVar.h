@@ -10,7 +10,6 @@
 
 #include "motors.h"
 
-
 #ifdef	__cplusplus
 extern "C" {
 #endif
@@ -20,6 +19,8 @@ both_motor_t stepper = {
     .wait_time = 300, //200ms at least according to datasheet
     .enstate = EN_SET,
     .dirstate = DIR_SET,
+    .TrackerState = T_SLEEP,
+    .JoysticAxis = &Joystick.X_Axis,
 
     .port = &PORTF,
     .enable_pin = PIN1_bm,
@@ -28,7 +29,7 @@ both_motor_t stepper = {
     .callbacks = {
         .init = Stepper_init,
         .enable = Stepper_Enable,
-        .disable = Stepper_Enable,
+        .disable = Stepper_Disable,
         .dir_forward = Stepper_Set_Dir_F,
         .dir_backward = Stepper_Set_Dir_B,
         .run = Stepper_Run,
@@ -53,6 +54,8 @@ both_motor_t linear = {
     .wait_time = 5000, //5ms
     .enstate = EN_SET,
     .dirstate = DIR_SET,
+    .TrackerState = T_SLEEP,
+    .JoysticAxis = &Joystick.Y_Axis,
     
     .port = &PORTD,
     .enable_pin = PIN2_bm,
@@ -61,7 +64,7 @@ both_motor_t linear = {
     .callbacks = {
         .init = Linear_init,
         .enable = Linear_Enable,
-        .disable = Linear_Enable,
+        .disable = Linear_Disable,
         .dir_forward = Linear_Set_Dir_F,
         .dir_backward = Linear_Set_Dir_B,              
         .run = Linear_Run,

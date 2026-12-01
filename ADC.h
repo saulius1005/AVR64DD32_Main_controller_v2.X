@@ -19,10 +19,8 @@ typedef enum {
     LU_ch,
     SI_ch,
     LI_ch,
-    MCU_ch,
 }ADC_CH_name_t;
     
-
 typedef struct {
     ADC_CH_name_t ch_name;
     ADC_MUXPOS_t adc_channel;
@@ -37,7 +35,6 @@ extern analog_t SU; //Stepper Voltage
 extern analog_t SI; //Stepper Current
 extern analog_t LU; //Linear Voltage
 extern analog_t LI; //Linear Current
-extern analog_t MCU;
 
 void ADC0_init(); //adc settings
 void ADC0_read(analog_t *read_device);
